@@ -1,7 +1,7 @@
 {
   "game": "炉石传说",
   "source": "https://hs.blizzard.cn/news",
-  "fetchedAt": "2026-11-29T15:31:48.912081+08:00",
+  "fetchedAt": "2026-11-30T04:33:02.361509+08:00",
   "timezone": "Asia/Shanghai",
   "pending": false,
   "count": 2,
@@ -16,11 +16,11 @@
       "start": "2026-11-04T11:02:00+08:00",
       "end": "2026-12-02T11:02:00+08:00",
       "status": "进行中",
-      "remain": "剩2天19时",
-      "progress": 90.0,
+      "remain": "剩2天6时",
+      "progress": 91.9,
       "days": {
-        "elapsedDays": 25.2,
-        "remainDays": 2.8,
+        "elapsedDays": 25.7,
+        "remainDays": 2.3,
         "totalDays": 28.0
       },
       "hasSchedule": true,
@@ -50,7 +50,7 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 44.5,
+        "remainDays": 44.0,
         "totalDays": 13.8
       },
       "hasSchedule": true,

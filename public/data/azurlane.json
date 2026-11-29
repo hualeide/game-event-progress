@@ -1,8 +1,8 @@
 {
   "game": "碧蓝航线",
   "pending": false,
-  "fetchedAt": "2026-11-29T15:29:09.143850+08:00",
-  "count": 8,
+  "fetchedAt": "2026-11-30T04:31:35.437421+08:00",
+  "count": 7,
   "events": [
     {
       "id": "al-信标META萨拉托加META-0904",
@@ -13,11 +13,11 @@
       "start": "2026-09-04T15:00:00+08:00",
       "end": "2026-12-10T10:00:00+08:00",
       "status": "进行中",
-      "remain": "剩10天18时",
-      "progress": 88.9,
+      "remain": "剩10天5时",
+      "progress": 89.4,
       "days": {
-        "elapsedDays": 86.0,
-        "remainDays": 10.8,
+        "elapsedDays": 86.6,
+        "remainDays": 10.2,
         "totalDays": 96.8
       },
       "hasSchedule": true,
@@ -36,11 +36,11 @@
       "start": "2026-11-01T00:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
       "status": "进行中",
-      "remain": "剩1天8时",
-      "progress": 95.5,
+      "remain": "剩19小时",
+      "progress": 97.3,
       "days": {
-        "elapsedDays": 28.6,
-        "remainDays": 1.4,
+        "elapsedDays": 29.2,
+        "remainDays": 0.8,
         "totalDays": 30.0
       },
       "hasSchedule": true,
@@ -59,11 +59,11 @@
       "start": "2026-12-01T00:00:00+08:00",
       "end": "2026-12-31T23:59:00+08:00",
       "status": "即将开始",
-      "remain": "1天后",
+      "remain": "19小时后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 32.4,
+        "remainDays": 31.8,
         "totalDays": 31.0
       },
       "hasSchedule": true,
@@ -82,11 +82,11 @@
       "start": "2026-10-01T00:00:00+08:00",
       "end": "2026-11-30T23:59:00+08:00",
       "status": "进行中",
-      "remain": "剩1天8时",
-      "progress": 97.8,
+      "remain": "剩19小时",
+      "progress": 98.7,
       "days": {
-        "elapsedDays": 59.6,
-        "remainDays": 1.4,
+        "elapsedDays": 60.2,
+        "remainDays": 0.8,
         "totalDays": 61.0
       },
       "hasSchedule": true,
@@ -105,11 +105,11 @@
       "start": "2026-11-19T15:00:00+08:00",
       "end": "2026-12-03T10:00:00+08:00",
       "status": "进行中",
-      "remain": "剩3天18时",
-      "progress": 72.7,
+      "remain": "剩3天5时",
+      "progress": 76.6,
       "days": {
-        "elapsedDays": 10.0,
-        "remainDays": 3.8,
+        "elapsedDays": 10.6,
+        "remainDays": 3.2,
         "totalDays": 13.8
       },
       "hasSchedule": true,
@@ -128,35 +128,12 @@
       "start": "2026-11-24T16:00:00+08:00",
       "end": "2026-12-10T10:00:00+08:00",
       "status": "进行中",
-      "remain": "剩10天18时",
-      "progress": 31.6,
+      "remain": "剩10天5时",
+      "progress": 35.1,
       "days": {
-        "elapsedDays": 5.0,
-        "remainDays": 10.8,
+        "elapsedDays": 5.5,
+        "remainDays": 10.2,
         "totalDays": 15.8
-      },
-      "hasSchedule": true,
-      "kind": "live",
-      "fuzzy": false,
-      "category": "event",
-      "allRanges": [],
-      "summary": "2026年11月24日10:00港区改建"
-    },
-    {
-      "id": "al-港区时尚特刊美丽水世界-1124",
-      "title": "港区时尚特刊：美丽水世界",
-      "header": "开启限时活动·港区时尚特刊：美丽水世界",
-      "banner": "./covers/al-21425180de-9c22b090.jpg",
-      "link": "https://wiki.biligame.com/blhx/2026%E5%B9%B411%E6%9C%8824%E6%97%A510%3A00%E6%B8%AF%E5%8C%BA%E6%94%B9%E5%BB%BA",
-      "start": "2026-11-24T16:00:00+08:00",
-      "end": "2026-11-29T23:59:00+08:00",
-      "status": "进行中",
-      "remain": "剩8小时",
-      "progress": 93.4,
-      "days": {
-        "elapsedDays": 5.0,
-        "remainDays": 0.4,
-        "totalDays": 5.3
       },
       "hasSchedule": true,
       "kind": "live",
@@ -174,11 +151,11 @@
       "start": "2026-12-01T00:00:00+08:00",
       "end": "2027-01-31T23:59:00+08:00",
       "status": "即将开始",
-      "remain": "1天后",
+      "remain": "19小时后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 63.4,
+        "remainDays": 62.8,
         "totalDays": 62.0
       },
       "hasSchedule": true,
