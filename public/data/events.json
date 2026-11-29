@@ -1,7 +1,7 @@
 {
   "game": "明日方舟",
   "source": "https://ak-webview.hypergryph.com/api/game/bulletinList?target=Android",
-  "fetchedAt": "2026-11-29T04:01:35.665115+08:00",
+  "fetchedAt": "2026-11-29T15:27:41.335450+08:00",
   "timezone": "Asia/Shanghai",
   "count": 10,
   "notes": [
@@ -42,7 +42,7 @@
       "type": "寻访",
       "banner": "",
       "link": "https://ak.hypergryph.com/",
-      "updatedAt": "2026-11-29T04:01:35.665115+08:00",
+      "updatedAt": "2026-11-29T15:27:41.335450+08:00",
       "primaryLabel": "活动时间·寻访",
       "allRanges": [
         {
@@ -57,11 +57,11 @@
       "start": "2026-11-16T16:00:00+08:00",
       "end": "2026-11-30T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩23小时",
-      "progress": 92.6,
+      "remain": "剩12小时",
+      "progress": 96.1,
       "days": {
-        "elapsedDays": 12.5,
-        "remainDays": 1.0,
+        "elapsedDays": 13.0,
+        "remainDays": 0.5,
         "totalDays": 13.5
       },
       "hasSchedule": true,
@@ -91,11 +91,11 @@
       "start": "2026-11-19T16:00:00+08:00",
       "end": "2026-12-03T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩3天23时",
-      "progress": 70.4,
+      "remain": "剩3天12时",
+      "progress": 73.9,
       "days": {
-        "elapsedDays": 9.5,
-        "remainDays": 4.0,
+        "elapsedDays": 10.0,
+        "remainDays": 3.5,
         "totalDays": 13.5
       },
       "hasSchedule": true,
@@ -133,11 +133,11 @@
       "start": "2026-11-22T04:00:00+08:00",
       "end": "2026-12-06T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩6天23时",
-      "progress": 50.0,
+      "remain": "剩6天12时",
+      "progress": 53.4,
       "days": {
-        "elapsedDays": 7.0,
-        "remainDays": 7.0,
+        "elapsedDays": 7.5,
+        "remainDays": 6.5,
         "totalDays": 14.0
       },
       "hasSchedule": true,
@@ -168,11 +168,11 @@
       "start": "2026-11-26T16:00:00+08:00",
       "end": "2026-12-10T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩10天23时",
-      "progress": 18.5,
+      "remain": "剩10天12时",
+      "progress": 22.1,
       "days": {
-        "elapsedDays": 2.5,
-        "remainDays": 11.0,
+        "elapsedDays": 3.0,
+        "remainDays": 10.5,
         "totalDays": 13.5
       },
       "hasSchedule": true,
@@ -208,9 +208,9 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0,
-        "remainDays": 2.5,
+        "remainDays": 2.0,
         "totalDays": 8.0,
-        "untilStartDays": 2.5
+        "untilStartDays": 2.0
       },
       "hasSchedule": true,
       "kind": "preview",
@@ -225,7 +225,7 @@
       "type": "寻访",
       "banner": "",
       "link": "https://ak.hypergryph.com/",
-      "updatedAt": "2026-11-29T04:01:35.665115+08:00",
+      "updatedAt": "2026-11-29T15:27:41.335450+08:00",
       "primaryLabel": "活动时间·寻访",
       "allRanges": [
         {
@@ -240,13 +240,13 @@
       "start": "2026-12-02T12:00:00+08:00",
       "end": "2026-12-16T03:59:00+08:00",
       "status": "即将开始",
-      "remain": "3天后",
+      "remain": "2天后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0,
-        "remainDays": 3.3,
+        "remainDays": 2.9,
         "totalDays": 13.7,
-        "untilStartDays": 3.3
+        "untilStartDays": 2.9
       },
       "hasSchedule": true,
       "kind": "preview",
@@ -279,9 +279,9 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0,
-        "remainDays": 12.5,
+        "remainDays": 12.0,
         "totalDays": 8.0,
-        "untilStartDays": 12.5
+        "untilStartDays": 12.0
       },
       "hasSchedule": true,
       "kind": "preview",
@@ -323,13 +323,13 @@
       "start": "2026-12-02T12:00:00+08:00",
       "end": "2026-12-23T03:59:00+08:00",
       "status": "即将开始",
-      "remain": "3天后",
+      "remain": "2天后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0,
-        "remainDays": 3.3,
+        "remainDays": 2.9,
         "totalDays": 20.7,
-        "untilStartDays": 3.3
+        "untilStartDays": 2.9
       },
       "hasSchedule": true,
       "kind": "preview",
