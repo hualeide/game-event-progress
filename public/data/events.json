@@ -1,10 +1,11 @@
 {
   "game": "明日方舟",
   "source": "https://ak-webview.hypergryph.com/api/game/bulletinList?target=Android",
-  "fetchedAt": "2026-11-30T04:31:09.719563+08:00",
+  "fetchedAt": "2026-11-30T16:22:22.022410+08:00",
   "timezone": "Asia/Shanghai",
   "count": 8,
   "notes": [
+    "2929 跳过无时段：12月02日 版本更新公告",
     "0492 解析寻访「惊奇幻想夜」时段",
     "4834 跳过：时间啊，向前！ 历程报告",
     "6768 通讯正文 992 字",
@@ -54,11 +55,11 @@
       "start": "2026-11-19T16:00:00+08:00",
       "end": "2026-12-03T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩2天23时",
-      "progress": 77.9,
+      "remain": "剩2天11时",
+      "progress": 81.6,
       "days": {
-        "elapsedDays": 10.5,
-        "remainDays": 3.0,
+        "elapsedDays": 11.0,
+        "remainDays": 2.5,
         "totalDays": 13.5
       },
       "hasSchedule": true,
@@ -96,11 +97,11 @@
       "start": "2026-11-22T04:00:00+08:00",
       "end": "2026-12-06T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩5天23时",
-      "progress": 57.3,
+      "remain": "剩5天11时",
+      "progress": 60.8,
       "days": {
-        "elapsedDays": 8.0,
-        "remainDays": 6.0,
+        "elapsedDays": 8.5,
+        "remainDays": 5.5,
         "totalDays": 14.0
       },
       "hasSchedule": true,
@@ -131,11 +132,11 @@
       "start": "2026-11-26T16:00:00+08:00",
       "end": "2026-12-10T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩9天23时",
-      "progress": 26.1,
+      "remain": "剩9天11时",
+      "progress": 29.7,
       "days": {
-        "elapsedDays": 3.5,
-        "remainDays": 10.0,
+        "elapsedDays": 4.0,
+        "remainDays": 9.5,
         "totalDays": 13.5
       },
       "hasSchedule": true,
@@ -167,13 +168,13 @@
       "start": "2026-12-01T16:00:00+08:00",
       "end": "2026-12-09T16:00:00+08:00",
       "status": "即将开始",
-      "remain": "1天后",
+      "remain": "23小时后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0,
-        "remainDays": 1.5,
+        "remainDays": 1.0,
         "totalDays": 8.0,
-        "untilStartDays": 1.5
+        "untilStartDays": 1.0
       },
       "hasSchedule": true,
       "kind": "preview",
@@ -188,7 +189,7 @@
       "type": "寻访",
       "banner": "",
       "link": "https://ak.hypergryph.com/",
-      "updatedAt": "2026-11-30T04:31:09.719563+08:00",
+      "updatedAt": "2026-11-30T16:22:22.022410+08:00",
       "primaryLabel": "活动时间·寻访",
       "allRanges": [
         {
@@ -203,13 +204,13 @@
       "start": "2026-12-02T12:00:00+08:00",
       "end": "2026-12-16T03:59:00+08:00",
       "status": "即将开始",
-      "remain": "2天后",
+      "remain": "1天后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0,
-        "remainDays": 2.3,
+        "remainDays": 1.8,
         "totalDays": 13.7,
-        "untilStartDays": 2.3
+        "untilStartDays": 1.8
       },
       "hasSchedule": true,
       "kind": "preview",
@@ -238,13 +239,13 @@
       "start": "2026-12-11T16:00:00+08:00",
       "end": "2026-12-19T16:00:00+08:00",
       "status": "即将开始",
-      "remain": "11天后",
+      "remain": "10天后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0,
-        "remainDays": 11.5,
+        "remainDays": 11.0,
         "totalDays": 8.0,
-        "untilStartDays": 11.5
+        "untilStartDays": 11.0
       },
       "hasSchedule": true,
       "kind": "preview",
@@ -286,13 +287,13 @@
       "start": "2026-12-02T12:00:00+08:00",
       "end": "2026-12-23T03:59:00+08:00",
       "status": "即将开始",
-      "remain": "2天后",
+      "remain": "1天后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0,
-        "remainDays": 2.3,
+        "remainDays": 1.8,
         "totalDays": 20.7,
-        "untilStartDays": 2.3
+        "untilStartDays": 1.8
       },
       "hasSchedule": true,
       "kind": "preview",
