@@ -1,12 +1,13 @@
 {
   "game": "绝区零",
   "source": "https://announcement-api.mihoyo.com/common/nap_cn/announcement/api/getAnnList",
-  "fetchedAt": "2026-11-30T04:31:27.390977+08:00",
+  "fetchedAt": "2026-12-01T10:03:07.474618+08:00",
   "timezone": "Asia/Shanghai",
-  "count": 6,
+  "count": 5,
   "notes": [
     "跳过 3.3版本「重返天空的旅程」更新公告",
     "跳过 已知问题及游戏优化说明",
+    "跳过 3.4版本「长日终尽」预下载开启&更新通知",
     "跳过 《绝区零》PC端视觉体验升级功能使用FAQ（7月29日更新）",
     "跳过 《绝区零》谨防诈骗提醒",
     "常驻跳过 绳网认证分部一览",
@@ -16,29 +17,6 @@
   ],
   "events": [
     {
-      "id": "1332",
-      "title": "「全新放送」活动说明",
-      "header": "「「全新放送」活动说明」",
-      "banner": "./covers/zzz-1332-9870ef37.png",
-      "link": "https://zzz.mihoyo.com/",
-      "start": "2026-10-20T14:15:00+08:00",
-      "end": "2026-12-01T03:59:59+08:00",
-      "status": "进行中",
-      "remain": "剩23小时",
-      "progress": 97.6,
-      "days": {
-        "elapsedDays": 40.6,
-        "remainDays": 1.0,
-        "totalDays": 41.6
-      },
-      "hasSchedule": true,
-      "kind": "live",
-      "fuzzy": false,
-      "category": "combat",
-      "allRanges": [],
-      "summary": "「全新放送」活动说明"
-    },
-    {
       "id": "1348",
       "title": "《绝区零》对iPhone Duo机型的适配说明",
       "header": "「iPhone Duo适配说明」",
@@ -47,11 +25,11 @@
       "start": "2026-11-05T14:00:00+08:00",
       "end": "2026-12-02T06:00:00+08:00",
       "status": "进行中",
-      "remain": "剩2天1时",
-      "progress": 92.3,
+      "remain": "剩19小时",
+      "progress": 96.9,
       "days": {
-        "elapsedDays": 24.6,
-        "remainDays": 2.1,
+        "elapsedDays": 25.8,
+        "remainDays": 0.8,
         "totalDays": 26.7
       },
       "hasSchedule": true,
@@ -62,29 +40,6 @@
       "summary": "iPhone Duo适配说明"
     },
     {
-      "id": "1344",
-      "title": "「『嗯呢』从天降」活动说明",
-      "header": "「「『嗯呢』从天降」活动说明」",
-      "banner": "./covers/zzz-1344-644f3a55.jpg",
-      "link": "https://zzz.mihoyo.com/",
-      "start": "2026-11-09T14:30:00+08:00",
-      "end": "2026-12-01T03:59:00+08:00",
-      "status": "进行中",
-      "remain": "剩23小时",
-      "progress": 95.5,
-      "days": {
-        "elapsedDays": 20.6,
-        "remainDays": 1.0,
-        "totalDays": 21.6
-      },
-      "hasSchedule": true,
-      "kind": "live",
-      "fuzzy": false,
-      "category": "combat",
-      "allRanges": [],
-      "summary": "「『嗯呢』从天降」活动说明"
-    },
-    {
       "id": "1343",
       "title": "3.3版本「商城」上新说明",
       "header": "「3.3版本「商城」上新说明」",
@@ -93,11 +48,11 @@
       "start": "2026-11-10T12:00:00+08:00",
       "end": "2026-12-02T05:59:00+08:00",
       "status": "进行中",
-      "remain": "剩2天1时",
-      "progress": 90.5,
+      "remain": "剩19小时",
+      "progress": 96.2,
       "days": {
-        "elapsedDays": 19.7,
-        "remainDays": 2.1,
+        "elapsedDays": 20.9,
+        "remainDays": 0.8,
         "totalDays": 21.7
       },
       "hasSchedule": true,
@@ -116,11 +71,11 @@
       "start": "2026-11-21T13:00:00+08:00",
       "end": "2026-12-01T23:59:59+08:00",
       "status": "进行中",
-      "remain": "剩1天19时",
-      "progress": 82.7,
+      "remain": "剩13小时",
+      "progress": 94.4,
       "days": {
-        "elapsedDays": 8.6,
-        "remainDays": 1.8,
+        "elapsedDays": 9.9,
+        "remainDays": 0.6,
         "totalDays": 10.5
       },
       "hasSchedule": true,
@@ -131,6 +86,29 @@
       "summary": "挽昼&知更鸟养成材料预告"
     },
     {
+      "id": "1359",
+      "title": "3.4版本「商城」上新说明",
+      "header": "「3.4版本「商城」上新说明」",
+      "banner": "./covers/zzz-1359-6a88e17c.jpg",
+      "link": "https://zzz.mihoyo.com/",
+      "start": "2026-11-30T19:00:00+08:00",
+      "end": "2027-01-13T05:59:59+08:00",
+      "status": "进行中",
+      "remain": "剩42天19时",
+      "progress": 1.4,
+      "days": {
+        "elapsedDays": 0.6,
+        "remainDays": 42.8,
+        "totalDays": 43.5
+      },
+      "hasSchedule": true,
+      "kind": "live",
+      "fuzzy": false,
+      "category": "combat",
+      "allRanges": [],
+      "summary": "3.4版本「商城」上新说明"
+    },
+    {
       "id": "1375",
       "title": "新品情报丨《绝区零》2026 FES周边线上开售",
       "header": "「新品情报丨《绝区零》2026 FES周边线上开售」",
@@ -139,11 +117,11 @@
       "start": "2026-11-27T12:30:00+08:00",
       "end": "2026-12-24T23:59:59+08:00",
       "status": "进行中",
-      "remain": "剩24天19时",
-      "progress": 9.7,
+      "remain": "剩23天13时",
+      "progress": 14.2,
       "days": {
-        "elapsedDays": 2.7,
-        "remainDays": 24.8,
+        "elapsedDays": 3.9,
+        "remainDays": 23.6,
         "totalDays": 27.5
       },
       "hasSchedule": true,

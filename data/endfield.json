@@ -1,7 +1,7 @@
 {
   "game": "终末地",
   "source": "https://endfield.hypergryph.com/news",
-  "fetchedAt": "2026-11-30T16:22:31.822309+08:00",
+  "fetchedAt": "2026-12-01T10:02:53.298582+08:00",
   "timezone": "Asia/Shanghai",
   "count": 18,
   "notes": [
@@ -23,11 +23,11 @@
       "start": "2026-11-25T12:00:00+08:00",
       "end": "2026-12-16T11:59:00+08:00",
       "status": "进行中",
-      "remain": "剩15天19时",
-      "progress": 24.7,
+      "remain": "剩15天1时",
+      "progress": 28.2,
       "days": {
-        "elapsedDays": 5.2,
-        "remainDays": 15.8,
+        "elapsedDays": 5.9,
+        "remainDays": 15.1,
         "totalDays": 21.0
       },
       "hasSchedule": true,
@@ -56,11 +56,11 @@
       "start": "2026-11-25T12:00:00+08:00",
       "end": "2026-12-23T11:59:00+08:00",
       "status": "进行中",
-      "remain": "剩22天19时",
-      "progress": 18.5,
+      "remain": "剩22天1时",
+      "progress": 21.1,
       "days": {
-        "elapsedDays": 5.2,
-        "remainDays": 22.8,
+        "elapsedDays": 5.9,
+        "remainDays": 22.1,
         "totalDays": 28.0
       },
       "hasSchedule": true,
@@ -90,11 +90,11 @@
       "start": "2026-11-25T12:00:00+08:00",
       "end": "2026-12-19T12:00:00+08:00",
       "status": "进行中",
-      "remain": "剩18天19时",
-      "progress": 21.6,
+      "remain": "剩18天1时",
+      "progress": 24.7,
       "days": {
-        "elapsedDays": 5.2,
-        "remainDays": 18.8,
+        "elapsedDays": 5.9,
+        "remainDays": 18.1,
         "totalDays": 24.0
       },
       "hasSchedule": true,
@@ -127,7 +127,7 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 29.8,
+        "remainDays": 29.1,
         "totalDays": 14.0
       },
       "hasSchedule": true,
@@ -159,7 +159,7 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 29.8,
+        "remainDays": 29.1,
         "totalDays": 14.0
       },
       "hasSchedule": true,
@@ -192,7 +192,7 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 29.8,
+        "remainDays": 29.1,
         "totalDays": 14.0
       },
       "hasSchedule": true,
@@ -225,7 +225,7 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 22.5,
+        "remainDays": 21.7,
         "totalDays": 20.7
       },
       "hasSchedule": true,
@@ -248,7 +248,7 @@
       "id": "5979-combat-密境行者",
       "title": "「密境行者」",
       "header": "「密境行者」",
-      "banner": "./covers/ef-combat-5979-b2994f37d8-5b368cef.jpg",
+      "banner": "./covers/ef-combat-5979-b2994f37d8-437de50e.jpg",
       "link": "https://endfield.hypergryph.com/news/5979",
       "start": "2026-12-27T12:00:00+08:00",
       "end": "2027-01-10T12:00:00+08:00",
@@ -257,7 +257,7 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 40.8,
+        "remainDays": 40.1,
         "totalDays": 14.0
       },
       "hasSchedule": true,
@@ -286,11 +286,11 @@
       "start": "2026-11-25T12:00:00+08:00",
       "end": "2026-12-23T11:59:00+08:00",
       "status": "进行中",
-      "remain": "剩22天19时",
-      "progress": 18.5,
+      "remain": "剩22天1时",
+      "progress": 21.1,
       "days": {
-        "elapsedDays": 5.2,
-        "remainDays": 22.8,
+        "elapsedDays": 5.9,
+        "remainDays": 22.1,
         "totalDays": 28.0
       },
       "hasSchedule": true,
@@ -314,16 +314,16 @@
       "id": "5979-event-蘑菇蕈类真菌",
       "title": "「蘑菇！蕈类！真菌！」",
       "header": "「蘑菇！蕈类！真菌！」",
-      "banner": "./covers/ef-event-5979-60a9034be8-d90e50a9.png",
+      "banner": "./covers/ef-event-5979-60a9034be8-e5a4e6e0.jpg",
       "link": "https://endfield.hypergryph.com/news/5979",
       "start": "2026-11-25T12:00:00+08:00",
       "end": "2026-12-23T12:00:00+08:00",
       "status": "进行中",
-      "remain": "剩22天19时",
-      "progress": 18.5,
+      "remain": "剩22天1时",
+      "progress": 21.1,
       "days": {
-        "elapsedDays": 5.2,
-        "remainDays": 22.8,
+        "elapsedDays": 5.9,
+        "remainDays": 22.1,
         "totalDays": 28.0
       },
       "hasSchedule": true,
@@ -347,16 +347,16 @@
       "id": "5979-event-游离赛季",
       "title": "「游离赛季」",
       "header": "「游离赛季」",
-      "banner": "./covers/ef-event-5979-6770828948-2f647625.png",
+      "banner": "./covers/ef-event-5979-6770828948-cc77a215.jpg",
       "link": "https://endfield.hypergryph.com/news/5979",
       "start": "2026-11-25T12:00:00+08:00",
       "end": "2026-12-16T11:59:00+08:00",
       "status": "进行中",
-      "remain": "剩15天19时",
-      "progress": 24.7,
+      "remain": "剩15天1时",
+      "progress": 28.2,
       "days": {
-        "elapsedDays": 5.2,
-        "remainDays": 15.8,
+        "elapsedDays": 5.9,
+        "remainDays": 15.1,
         "totalDays": 21.0
       },
       "hasSchedule": true,
@@ -385,11 +385,11 @@
       "start": "2026-11-25T12:00:00+08:00",
       "end": "2026-12-23T12:00:00+08:00",
       "status": "进行中",
-      "remain": "剩22天19时",
-      "progress": 18.5,
+      "remain": "剩22天1时",
+      "progress": 21.1,
       "days": {
-        "elapsedDays": 5.2,
-        "remainDays": 22.8,
+        "elapsedDays": 5.9,
+        "remainDays": 22.1,
         "totalDays": 28.0
       },
       "hasSchedule": true,
@@ -501,16 +501,16 @@
       "id": "5979-event-理智补给",
       "title": "「理智补给」",
       "header": "「理智补给」",
-      "banner": "./covers/ef-event-5979-d28a6e48da-84c8da3a.png",
+      "banner": "./covers/ef-event-5979-d28a6e48da-5ef1768a.png",
       "link": "https://endfield.hypergryph.com/news/5979",
       "start": "2026-12-09T04:00:00+08:00",
       "end": "2026-12-16T04:00:00+08:00",
       "status": "即将开始",
-      "remain": "8天后",
+      "remain": "7天后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 15.5,
+        "remainDays": 14.7,
         "totalDays": 7.0
       },
       "hasSchedule": true,
@@ -540,7 +540,7 @@
       "id": "5979-event-方兴竞技大会",
       "title": "「方兴！竞技大会！」",
       "header": "「方兴！竞技大会！」",
-      "banner": "./covers/ef-event-5979-a6cc392409-7da71715.png",
+      "banner": "./covers/ef-event-5979-a6cc392409-acbafa33.png",
       "link": "https://endfield.hypergryph.com/news/5979",
       "start": "2026-12-16T12:00:00+08:00",
       "end": "2026-12-30T12:00:00+08:00",
@@ -549,7 +549,7 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 29.8,
+        "remainDays": 29.1,
         "totalDays": 14.0
       },
       "hasSchedule": true,
@@ -573,7 +573,7 @@
       "id": "5979-event-幸运萝卜的妙趣游乐",
       "title": "「“幸运萝卜”的妙趣游乐」",
       "header": "「“幸运萝卜”的妙趣游乐」",
-      "banner": "./covers/ef-event-5979-9975c7f9c9-e5a4e6e0.jpg",
+      "banner": "./covers/ef-event-5979-9975c7f9c9-2f647625.png",
       "link": "https://endfield.hypergryph.com/news/5979",
       "start": "2026-12-16T12:00:00+08:00",
       "end": "2026-12-30T12:00:00+08:00",
@@ -582,7 +582,7 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 29.8,
+        "remainDays": 29.1,
         "totalDays": 14.0
       },
       "hasSchedule": true,
@@ -606,7 +606,7 @@
       "id": "5979-event-行军者的报到",
       "title": "「行军者的报到」",
       "header": "「行军者的报到」",
-      "banner": "./covers/ef-event-5979-f7ec7f6886-5ef1768a.png",
+      "banner": "./covers/ef-event-5979-f7ec7f6886-7f973a48.jpg",
       "link": "https://endfield.hypergryph.com/news/5979",
       "start": "2026-12-16T12:00:00+08:00",
       "end": "2026-12-30T12:00:00+08:00",
@@ -615,7 +615,7 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 29.8,
+        "remainDays": 29.1,
         "totalDays": 14.0
       },
       "hasSchedule": true,
@@ -639,7 +639,7 @@
       "id": "5979-event-警觉赛季",
       "title": "「警觉赛季」",
       "header": "「警觉赛季」",
-      "banner": "./covers/ef-event-5979-233c078baa-7f973a48.jpg",
+      "banner": "./covers/ef-event-5979-233c078baa-5b368cef.jpg",
       "link": "https://endfield.hypergryph.com/news/5979",
       "start": "2026-12-16T12:00:00+08:00",
       "end": "2026-12-30T12:00:00+08:00",
@@ -648,7 +648,7 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 29.8,
+        "remainDays": 29.1,
         "totalDays": 14.0
       },
       "hasSchedule": true,
@@ -672,7 +672,7 @@
       "id": "5979-event-分拣吧管礼员",
       "title": "「分拣吧！管礼员」",
       "header": "「分拣吧！管礼员」",
-      "banner": "./covers/ef-event-5979-9b5ec96282-acbafa33.png",
+      "banner": "./covers/ef-event-5979-9b5ec96282-2ce84c1c.jpg",
       "link": "https://endfield.hypergryph.com/news/5979",
       "start": "2026-12-23T12:00:00+08:00",
       "end": "2027-01-06T12:00:00+08:00",
@@ -681,7 +681,7 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 36.8,
+        "remainDays": 36.1,
         "totalDays": 14.0
       },
       "hasSchedule": true,
