@@ -1,10 +1,10 @@
 {
   "game": "炉石传说",
   "source": "https://hs.blizzard.cn/news",
-  "fetchedAt": "2026-12-01T10:04:36.698274+08:00",
+  "fetchedAt": "2026-12-02T10:31:05.673296+08:00",
   "timezone": "Asia/Shanghai",
   "pending": false,
-  "count": 2,
+  "count": 3,
   "notes": [],
   "events": [
     {
@@ -16,11 +16,11 @@
       "start": "2026-11-04T11:02:00+08:00",
       "end": "2026-12-02T11:02:00+08:00",
       "status": "进行中",
-      "remain": "剩1天",
-      "progress": 96.3,
+      "remain": "将结束",
+      "progress": 99.9,
       "days": {
-        "elapsedDays": 27.0,
-        "remainDays": 1.0,
+        "elapsedDays": 28.0,
+        "remainDays": 0.0,
         "totalDays": 28.0
       },
       "hasSchedule": true,
@@ -38,6 +38,48 @@
       "summary": "37.0.2补丁说明"
     },
     {
+      "id": "66928398",
+      "title": "37.2补丁现已上线：酒馆战棋第15赛季、全新活动以及更多精彩内容！",
+      "header": "37.2补丁现已上线：酒馆战棋第15赛季、全新活动以及更多精彩内容！",
+      "banner": "./covers/hs-66928398-7d81a9b3.jpg",
+      "link": "https://hs.blizzard.cn/news/24315645/index.html",
+      "start": "2026-12-30T10:00:00+08:00",
+      "end": "2027-01-13T04:00:00+08:00",
+      "status": "即将开始",
+      "remain": "27天后",
+      "progress": 0.0,
+      "days": {
+        "elapsedDays": 0.0,
+        "remainDays": 41.7,
+        "totalDays": 13.8
+      },
+      "hasSchedule": true,
+      "kind": "preview",
+      "fuzzy": false,
+      "category": "combat",
+      "allRanges": [
+        {
+          "label": "活动时间",
+          "start": "2026-12-30T10:00:00+08:00",
+          "end": "2027-01-13T04:00:00+08:00",
+          "raw": "：12月30日至1月13日"
+        },
+        {
+          "label": "活动时间",
+          "start": "2026-12-09T10:00:00+08:00",
+          "end": "2027-01-06T04:00:00+08:00",
+          "raw": "：12月9日至1月6日"
+        },
+        {
+          "label": "活动时间",
+          "start": "2026-12-16T10:00:00+08:00",
+          "end": "2027-01-13T04:00:00+08:00",
+          "raw": "：12月16日至1月13日"
+        }
+      ],
+      "summary": "37.2补丁现已上线：酒馆战棋第15赛季、全新活动以及更多精彩内容！"
+    },
+    {
       "id": "5ff9c6d2",
       "title": "37.2补丁预览：酒馆战棋第15赛季、乱斗模式双打以及更多内容",
       "header": "37.2补丁预览：酒馆战棋第15赛季、乱斗模式双打以及更多内容",
@@ -46,11 +88,11 @@
       "start": "2026-12-30T10:00:00+08:00",
       "end": "2027-01-13T04:00:00+08:00",
       "status": "即将开始",
-      "remain": "28天后",
+      "remain": "27天后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 42.7,
+        "remainDays": 41.7,
         "totalDays": 13.8
       },
       "hasSchedule": true,

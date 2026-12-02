@@ -1,8 +1,8 @@
 {
   "game": "碧蓝航线",
   "pending": false,
-  "fetchedAt": "2026-11-30T04:31:35.437421+08:00",
-  "count": 7,
+  "fetchedAt": "2026-12-02T10:29:45.562740+08:00",
+  "count": 5,
   "events": [
     {
       "id": "al-信标META萨拉托加META-0904",
@@ -13,11 +13,11 @@
       "start": "2026-09-04T15:00:00+08:00",
       "end": "2026-12-10T10:00:00+08:00",
       "status": "进行中",
-      "remain": "剩10天5时",
-      "progress": 89.4,
+      "remain": "剩7天23时",
+      "progress": 91.8,
       "days": {
-        "elapsedDays": 86.6,
-        "remainDays": 10.2,
+        "elapsedDays": 88.8,
+        "remainDays": 8.0,
         "totalDays": 96.8
       },
       "hasSchedule": true,
@@ -28,73 +28,27 @@
       "summary": "2026年9月4日10:00港区改建"
     },
     {
-      "id": "al-限界挑战天蝎座-1101",
-      "title": "限界挑战：天蝎座",
-      "header": "开启限时复刻活动·限界挑战：天蝎座",
-      "banner": "./covers/al-daf6eff23e-ad510def.jpg",
-      "link": "https://wiki.biligame.com/blhx/2026%E5%B9%B410%E6%9C%8822%E6%97%A510%3A00%E6%B8%AF%E5%8C%BA%E6%94%B9%E5%BB%BA",
-      "start": "2026-11-01T00:00:00+08:00",
-      "end": "2026-11-30T23:59:00+08:00",
-      "status": "进行中",
-      "remain": "剩19小时",
-      "progress": 97.3,
-      "days": {
-        "elapsedDays": 29.2,
-        "remainDays": 0.8,
-        "totalDays": 30.0
-      },
-      "hasSchedule": true,
-      "kind": "live",
-      "fuzzy": false,
-      "category": "combat",
-      "allRanges": [],
-      "summary": "2026年10月22日10:00港区改建"
-    },
-    {
       "id": "al-限界挑战射手座-1201",
       "title": "限界挑战：射手座",
       "header": "开启限时复刻活动·限界挑战：射手座",
-      "banner": "",
+      "banner": "./covers/al-539824074b-ad510def.jpg",
       "link": "https://wiki.biligame.com/blhx/2026%E5%B9%B411%E6%9C%8824%E6%97%A510%3A00%E6%B8%AF%E5%8C%BA%E6%94%B9%E5%BB%BA",
       "start": "2026-12-01T00:00:00+08:00",
       "end": "2026-12-31T23:59:00+08:00",
-      "status": "即将开始",
-      "remain": "19小时后",
-      "progress": 0.0,
+      "status": "进行中",
+      "remain": "剩29天13时",
+      "progress": 4.6,
       "days": {
-        "elapsedDays": 0.0,
-        "remainDays": 31.8,
+        "elapsedDays": 1.4,
+        "remainDays": 29.6,
         "totalDays": 31.0
       },
       "hasSchedule": true,
-      "kind": "preview",
+      "kind": "live",
       "fuzzy": false,
       "category": "combat",
       "allRanges": [],
       "summary": "2026年11月24日10:00港区改建"
-    },
-    {
-      "id": "al-世界巡游-1001",
-      "title": "世界巡游",
-      "header": "开启新一期·世界巡游",
-      "banner": "./covers/al-388105d19f-2854d911.png",
-      "link": "https://wiki.biligame.com/blhx/2026%E5%B9%B49%E6%9C%8824%E6%97%A510%3A00%E6%B8%AF%E5%8C%BA%E6%94%B9%E5%BB%BA",
-      "start": "2026-10-01T00:00:00+08:00",
-      "end": "2026-11-30T23:59:00+08:00",
-      "status": "进行中",
-      "remain": "剩19小时",
-      "progress": 98.7,
-      "days": {
-        "elapsedDays": 60.2,
-        "remainDays": 0.8,
-        "totalDays": 61.0
-      },
-      "hasSchedule": true,
-      "kind": "live",
-      "fuzzy": false,
-      "category": "event",
-      "allRanges": [],
-      "summary": "2026年9月24日10:00港区改建"
     },
     {
       "id": "al-主线打捞支援-1119",
@@ -105,11 +59,11 @@
       "start": "2026-11-19T15:00:00+08:00",
       "end": "2026-12-03T10:00:00+08:00",
       "status": "进行中",
-      "remain": "剩3天5时",
-      "progress": 76.6,
+      "remain": "剩23小时",
+      "progress": 92.9,
       "days": {
-        "elapsedDays": 10.6,
-        "remainDays": 3.2,
+        "elapsedDays": 12.8,
+        "remainDays": 1.0,
         "totalDays": 13.8
       },
       "hasSchedule": true,
@@ -128,11 +82,11 @@
       "start": "2026-11-24T16:00:00+08:00",
       "end": "2026-12-10T10:00:00+08:00",
       "status": "进行中",
-      "remain": "剩10天5时",
-      "progress": 35.1,
+      "remain": "剩7天23时",
+      "progress": 49.3,
       "days": {
-        "elapsedDays": 5.5,
-        "remainDays": 10.2,
+        "elapsedDays": 7.8,
+        "remainDays": 8.0,
         "totalDays": 15.8
       },
       "hasSchedule": true,
@@ -146,20 +100,20 @@
       "id": "al-世界巡游-1201",
       "title": "世界巡游",
       "header": "开启新一期·世界巡游",
-      "banner": "./covers/al-388105d19f-19a9867a.png",
+      "banner": "./covers/al-388105d19f-2854d911.png",
       "link": "https://wiki.biligame.com/blhx/2026%E5%B9%B411%E6%9C%8824%E6%97%A510%3A00%E6%B8%AF%E5%8C%BA%E6%94%B9%E5%BB%BA",
       "start": "2026-12-01T00:00:00+08:00",
       "end": "2027-01-31T23:59:00+08:00",
-      "status": "即将开始",
-      "remain": "19小时后",
-      "progress": 0.0,
+      "status": "进行中",
+      "remain": "剩60天13时",
+      "progress": 2.3,
       "days": {
-        "elapsedDays": 0.0,
-        "remainDays": 62.8,
+        "elapsedDays": 1.4,
+        "remainDays": 60.6,
         "totalDays": 62.0
       },
       "hasSchedule": true,
-      "kind": "preview",
+      "kind": "live",
       "fuzzy": false,
       "category": "event",
       "allRanges": [],
@@ -170,7 +124,6 @@
   "notes": [
     "可能漏抓：含「自动步兵」的进行中活动",
     "可能漏抓：含「特别竞拍」的进行中活动",
-    "可能漏抓：含「怪谈纪实」的进行中活动",
-    "无配图：限界挑战：射手座"
+    "可能漏抓：含「怪谈纪实」的进行中活动"
   ]
 }
