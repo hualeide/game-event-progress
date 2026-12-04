@@ -1,11 +1,13 @@
 {
   "game": "绝区零",
   "source": "https://announcement-api.mihoyo.com/common/nap_cn/announcement/api/getAnnList",
-  "fetchedAt": "2026-12-02T10:29:30.467343+08:00",
+  "fetchedAt": "2026-12-05T04:51:31.847601+08:00",
   "timezone": "Asia/Shanghai",
-  "count": 8,
+  "count": 10,
   "notes": [
+    "跳过 3.4版本「长日终尽」更新公告",
     "跳过 已知问题及游戏优化说明",
+    "跳过 战绩更新 | 战绩新增「启幕编演」作战记录，快来查看吧！",
     "常驻跳过 「特别访客」活动说明",
     "跳过 《绝区零》PC端视觉体验升级功能使用FAQ（7月29日更新）",
     "跳过 《绝区零》谨防诈骗提醒",
@@ -24,11 +26,11 @@
       "start": "2026-11-30T19:00:00+08:00",
       "end": "2027-01-13T05:59:59+08:00",
       "status": "进行中",
-      "remain": "剩41天19时",
-      "progress": 3.8,
+      "remain": "剩39天1时",
+      "progress": 10.1,
       "days": {
-        "elapsedDays": 1.6,
-        "remainDays": 41.8,
+        "elapsedDays": 4.4,
+        "remainDays": 39.0,
         "totalDays": 43.5
       },
       "hasSchedule": true,
@@ -47,11 +49,11 @@
       "start": "2026-12-01T11:00:00+08:00",
       "end": "2026-12-14T23:59:59+08:00",
       "status": "进行中",
-      "remain": "剩12天13时",
-      "progress": 7.2,
+      "remain": "剩9天19时",
+      "progress": 27.6,
       "days": {
-        "elapsedDays": 1.0,
-        "remainDays": 12.6,
+        "elapsedDays": 3.7,
+        "remainDays": 9.8,
         "totalDays": 13.5
       },
       "hasSchedule": true,
@@ -70,11 +72,11 @@
       "start": "2026-12-01T16:10:00+08:00",
       "end": "2027-01-12T03:59:59+08:00",
       "status": "进行中",
-      "remain": "剩40天17时",
-      "progress": 1.8,
+      "remain": "剩37天23时",
+      "progress": 8.5,
       "days": {
-        "elapsedDays": 0.8,
-        "remainDays": 40.7,
+        "elapsedDays": 3.5,
+        "remainDays": 38.0,
         "totalDays": 41.5
       },
       "hasSchedule": true,
@@ -93,11 +95,11 @@
       "start": "2026-12-01T16:20:00+08:00",
       "end": "2027-01-11T03:59:59+08:00",
       "status": "进行中",
-      "remain": "剩39天17时",
-      "progress": 1.9,
+      "remain": "剩36天23时",
+      "progress": 8.7,
       "days": {
-        "elapsedDays": 0.8,
-        "remainDays": 39.7,
+        "elapsedDays": 3.5,
+        "remainDays": 37.0,
         "totalDays": 40.5
       },
       "hasSchedule": true,
@@ -116,11 +118,11 @@
       "start": "2026-12-01T16:40:00+08:00",
       "end": "2027-01-13T05:59:59+08:00",
       "status": "进行中",
-      "remain": "剩41天19时",
-      "progress": 1.7,
+      "remain": "剩39天1时",
+      "progress": 8.2,
       "days": {
-        "elapsedDays": 0.7,
-        "remainDays": 41.8,
+        "elapsedDays": 3.5,
+        "remainDays": 39.0,
         "totalDays": 42.6
       },
       "hasSchedule": true,
@@ -139,11 +141,11 @@
       "start": "2026-12-02T10:00:00+08:00",
       "end": "2027-01-13T05:59:59+08:00",
       "status": "进行中",
-      "remain": "剩41天19时",
-      "progress": 0.0,
+      "remain": "剩39天1时",
+      "progress": 6.7,
       "days": {
-        "elapsedDays": 0.0,
-        "remainDays": 41.8,
+        "elapsedDays": 2.8,
+        "remainDays": 39.0,
         "totalDays": 41.8
       },
       "hasSchedule": true,
@@ -154,6 +156,29 @@
       "summary": "「回归丽都 梦现新生」活动说明"
     },
     {
+      "id": "1385",
+      "title": "「启幕编演：骑士初临」部分羁绊命名的修改说明",
+      "header": "「「启幕编演：骑士初临」部分羁绊命名的修改说明」",
+      "banner": "./covers/zzz-1385-d4c1068d.png",
+      "link": "https://zzz.mihoyo.com/",
+      "start": "2026-12-03T00:00:00+08:00",
+      "end": "2026-12-24T23:59:00+08:00",
+      "status": "进行中",
+      "remain": "剩19天19时",
+      "progress": 10.0,
+      "days": {
+        "elapsedDays": 2.2,
+        "remainDays": 19.8,
+        "totalDays": 22.0
+      },
+      "hasSchedule": true,
+      "kind": "live",
+      "fuzzy": false,
+      "category": "combat",
+      "allRanges": [],
+      "summary": "「启幕编演：骑士初临」部分羁绊命名的修改说明"
+    },
+    {
       "id": "1357",
       "title": "「卓越搭档」上新说明",
       "header": "「「卓越搭档」上新说明」",
@@ -162,11 +187,11 @@
       "start": "2026-12-01T16:30:00+08:00",
       "end": "2027-01-13T05:59:59+08:00",
       "status": "进行中",
-      "remain": "剩41天19时",
-      "progress": 1.8,
+      "remain": "剩39天1时",
+      "progress": 8.3,
       "days": {
-        "elapsedDays": 0.7,
-        "remainDays": 41.8,
+        "elapsedDays": 3.5,
+        "remainDays": 39.0,
         "totalDays": 42.6
       },
       "hasSchedule": true,
@@ -185,11 +210,11 @@
       "start": "2026-11-27T12:30:00+08:00",
       "end": "2026-12-24T23:59:59+08:00",
       "status": "进行中",
-      "remain": "剩22天13时",
-      "progress": 17.9,
+      "remain": "剩19天19时",
+      "progress": 28.0,
       "days": {
-        "elapsedDays": 4.9,
-        "remainDays": 22.6,
+        "elapsedDays": 7.7,
+        "remainDays": 19.8,
         "totalDays": 27.5
       },
       "hasSchedule": true,
@@ -198,6 +223,29 @@
       "category": "event",
       "allRanges": [],
       "summary": "新品情报丨《绝区零》2026 FES周边线上开售"
+    },
+    {
+      "id": "1382",
+      "title": "购买挽昼时装「晴夜闲游」相关问题说明&处理方案",
+      "header": "「挽昼时装相关问题说明&处理方案」",
+      "banner": "./covers/zzz-1382-5b7001af.png",
+      "link": "https://zzz.mihoyo.com/",
+      "start": "2026-12-02T00:00:00+08:00",
+      "end": "2027-01-13T06:00:00+08:00",
+      "status": "进行中",
+      "remain": "剩39天1时",
+      "progress": 7.6,
+      "days": {
+        "elapsedDays": 3.2,
+        "remainDays": 39.0,
+        "totalDays": 42.2
+      },
+      "hasSchedule": true,
+      "kind": "live",
+      "fuzzy": false,
+      "category": "event",
+      "allRanges": [],
+      "summary": "挽昼时装相关问题说明&处理方案"
     }
   ]
 }

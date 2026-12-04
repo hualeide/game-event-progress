@@ -1,7 +1,7 @@
 {
   "game": "碧蓝航线",
   "pending": false,
-  "fetchedAt": "2026-12-04T15:56:59.998015+08:00",
+  "fetchedAt": "2026-12-05T04:51:41.956688+08:00",
   "count": 6,
   "events": [
     {
@@ -13,11 +13,11 @@
       "start": "2026-09-04T15:00:00+08:00",
       "end": "2026-12-10T10:00:00+08:00",
       "status": "进行中",
-      "remain": "剩5天18时",
-      "progress": 94.1,
+      "remain": "剩5天5时",
+      "progress": 94.6,
       "days": {
-        "elapsedDays": 91.0,
-        "remainDays": 5.8,
+        "elapsedDays": 91.6,
+        "remainDays": 5.2,
         "totalDays": 96.8
       },
       "hasSchedule": true,
@@ -36,11 +36,11 @@
       "start": "2026-12-01T00:00:00+08:00",
       "end": "2026-12-31T23:59:00+08:00",
       "status": "进行中",
-      "remain": "剩27天7时",
-      "progress": 11.8,
+      "remain": "剩26天19时",
+      "progress": 13.6,
       "days": {
-        "elapsedDays": 3.7,
-        "remainDays": 27.3,
+        "elapsedDays": 4.2,
+        "remainDays": 26.8,
         "totalDays": 31.0
       },
       "hasSchedule": true,
@@ -59,11 +59,11 @@
       "start": "2026-12-03T15:00:00+08:00",
       "end": "2026-12-10T10:00:00+08:00",
       "status": "进行中",
-      "remain": "剩5天18时",
-      "progress": 15.3,
+      "remain": "剩5天5时",
+      "progress": 23.2,
       "days": {
-        "elapsedDays": 1.0,
-        "remainDays": 5.8,
+        "elapsedDays": 1.6,
+        "remainDays": 5.2,
         "totalDays": 6.8
       },
       "hasSchedule": true,
@@ -82,11 +82,11 @@
       "start": "2026-11-24T16:00:00+08:00",
       "end": "2026-12-10T10:00:00+08:00",
       "status": "进行中",
-      "remain": "剩5天18时",
-      "progress": 63.5,
+      "remain": "剩5天5时",
+      "progress": 66.9,
       "days": {
-        "elapsedDays": 10.0,
-        "remainDays": 5.8,
+        "elapsedDays": 10.5,
+        "remainDays": 5.2,
         "totalDays": 15.8
       },
       "hasSchedule": true,
@@ -105,11 +105,11 @@
       "start": "2026-12-01T00:00:00+08:00",
       "end": "2027-01-31T23:59:00+08:00",
       "status": "进行中",
-      "remain": "剩58天7时",
-      "progress": 5.9,
+      "remain": "剩57天19时",
+      "progress": 6.8,
       "days": {
-        "elapsedDays": 3.7,
-        "remainDays": 58.3,
+        "elapsedDays": 4.2,
+        "remainDays": 57.8,
         "totalDays": 62.0
       },
       "hasSchedule": true,
@@ -128,11 +128,11 @@
       "start": "2026-12-03T15:00:00+08:00",
       "end": "2026-12-24T10:00:00+08:00",
       "status": "进行中",
-      "remain": "剩19天18时",
-      "progress": 5.0,
+      "remain": "剩19天5时",
+      "progress": 7.6,
       "days": {
-        "elapsedDays": 1.0,
-        "remainDays": 19.8,
+        "elapsedDays": 1.6,
+        "remainDays": 19.2,
         "totalDays": 20.8
       },
       "hasSchedule": true,
