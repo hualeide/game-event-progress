@@ -1,10 +1,10 @@
 {
   "site": "活动进度",
-  "updatedAt": "2026-12-05T04:52:48.020011+08:00",
+  "updatedAt": "2026-12-05T15:53:29.838993+08:00",
   "timezone": "Asia/Shanghai",
   "fetchOk": false,
   "auditHard": 0,
   "auditSoft": 0,
-  "durationSec": 98.5,
+  "durationSec": 460.1,
   "message": "部分失败，见 audit-report"
 }
