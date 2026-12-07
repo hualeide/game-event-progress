@@ -1,7 +1,7 @@
 {
   "game": "明日方舟",
   "source": "https://ak-webview.hypergryph.com/api/game/bulletinList?target=Android",
-  "fetchedAt": "2026-12-07T04:31:13.862096+08:00",
+  "fetchedAt": "2026-12-07T16:11:17.240470+08:00",
   "timezone": "Asia/Shanghai",
   "count": 5,
   "notes": [
@@ -54,11 +54,11 @@
       "start": "2026-11-26T16:00:00+08:00",
       "end": "2026-12-10T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩2天23时",
-      "progress": 77.9,
+      "remain": "剩2天11时",
+      "progress": 81.5,
       "days": {
-        "elapsedDays": 10.5,
-        "remainDays": 3.0,
+        "elapsedDays": 11.0,
+        "remainDays": 2.5,
         "totalDays": 13.5
       },
       "hasSchedule": true,
@@ -90,11 +90,11 @@
       "start": "2026-12-02T12:00:00+08:00",
       "end": "2026-12-16T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩8天23时",
-      "progress": 34.3,
+      "remain": "剩8天11时",
+      "progress": 37.9,
       "days": {
-        "elapsedDays": 4.7,
-        "remainDays": 9.0,
+        "elapsedDays": 5.2,
+        "remainDays": 8.5,
         "totalDays": 13.7
       },
       "hasSchedule": true,
@@ -126,11 +126,11 @@
       "start": "2026-12-03T16:00:00+08:00",
       "end": "2026-12-17T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩9天23时",
-      "progress": 26.1,
+      "remain": "剩9天11时",
+      "progress": 29.7,
       "days": {
-        "elapsedDays": 3.5,
-        "remainDays": 10.0,
+        "elapsedDays": 4.0,
+        "remainDays": 9.5,
         "totalDays": 13.5
       },
       "hasSchedule": true,
@@ -174,11 +174,11 @@
       "start": "2026-12-02T12:00:00+08:00",
       "end": "2026-12-23T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩15天23时",
-      "progress": 22.7,
+      "remain": "剩15天11时",
+      "progress": 25.0,
       "days": {
-        "elapsedDays": 4.7,
-        "remainDays": 16.0,
+        "elapsedDays": 5.2,
+        "remainDays": 15.5,
         "totalDays": 20.7
       },
       "hasSchedule": true,
@@ -209,13 +209,13 @@
       "start": "2026-12-11T16:00:00+08:00",
       "end": "2026-12-19T16:00:00+08:00",
       "status": "即将开始",
-      "remain": "4天后",
+      "remain": "3天后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0,
-        "remainDays": 4.5,
+        "remainDays": 4.0,
         "totalDays": 8.0,
-        "untilStartDays": 4.5
+        "untilStartDays": 4.0
       },
       "hasSchedule": true,
       "kind": "preview",
