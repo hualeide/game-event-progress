@@ -1,42 +1,12 @@
 {
   "game": "少女前线2：追放",
   "source": "https://gf2-web-preregister-api.sunborngame.com/website/news_list",
-  "fetchedAt": "2026-12-08T10:01:03.783323+08:00",
+  "fetchedAt": "2026-12-09T02:27:11.041037+08:00",
   "timezone": "Asia/Shanghai",
   "pending": false,
-  "count": 3,
+  "count": 2,
   "notes": [],
   "events": [
-    {
-      "id": "2306",
-      "title": "【限时活动】「战前补给」七日签到活动即将开启！",
-      "header": "【限时活动】「战前补给」七日签到活动即将开启！",
-      "banner": "./covers/gfl2-2306-42a61868.jpg",
-      "link": "https://gf2-cn.sunborngame.com/news/2306",
-      "start": "2026-12-08T05:00:00+08:00",
-      "end": "2026-12-18T04:59:00+08:00",
-      "status": "进行中",
-      "remain": "剩9天18时",
-      "progress": 2.1,
-      "days": {
-        "elapsedDays": 0.2,
-        "remainDays": 9.8,
-        "totalDays": 10.0
-      },
-      "hasSchedule": true,
-      "kind": "live",
-      "fuzzy": false,
-      "category": "event",
-      "allRanges": [
-        {
-          "label": "活动时间",
-          "start": "2026-12-08T05:00:00+08:00",
-          "end": "2026-12-18T04:59:00+08:00",
-          "raw": "12月8日05:00~12月18日04:59"
-        }
-      ],
-      "summary": "【限时活动】「战前补给」七日签到活动即将开启！"
-    },
     {
       "id": "2308",
       "title": "【限时活动】「裂变·决策构象」即将开启！",
@@ -46,11 +16,11 @@
       "start": "2026-12-09T05:00:00+08:00",
       "end": "2026-12-15T04:59:00+08:00",
       "status": "即将开始",
-      "remain": "18小时后",
+      "remain": "2小时后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 6.8,
+        "remainDays": 6.1,
         "totalDays": 6.0
       },
       "hasSchedule": true,
@@ -80,7 +50,7 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 8.8,
+        "remainDays": 8.1,
         "totalDays": 5.0
       },
       "hasSchedule": true,

@@ -1,7 +1,7 @@
 {
   "game": "炉石传说",
   "source": "https://hs.blizzard.cn/news",
-  "fetchedAt": "2026-12-08T10:02:08.632655+08:00",
+  "fetchedAt": "2026-12-09T02:27:41.844623+08:00",
   "timezone": "Asia/Shanghai",
   "pending": false,
   "count": 2,
@@ -20,7 +20,7 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 35.7,
+        "remainDays": 35.1,
         "totalDays": 13.8
       },
       "hasSchedule": true,
@@ -62,7 +62,7 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 35.7,
+        "remainDays": 35.1,
         "totalDays": 13.8
       },
       "hasSchedule": true,
