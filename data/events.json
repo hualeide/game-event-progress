@@ -1,9 +1,9 @@
 {
   "game": "明日方舟",
   "source": "https://ak-webview.hypergryph.com/api/game/bulletinList?target=Android",
-  "fetchedAt": "2026-12-09T02:25:59.851445+08:00",
+  "fetchedAt": "2026-12-09T19:22:12.248701+08:00",
   "timezone": "Asia/Shanghai",
-  "count": 5,
+  "count": 6,
   "notes": [
     "6766 跳过：星星不愿入睡 战绩查询上线",
     "1055 跳过：星星不愿入睡 限时任务",
@@ -54,11 +54,11 @@
       "start": "2026-11-26T16:00:00+08:00",
       "end": "2026-12-10T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩1天1时",
-      "progress": 92.1,
+      "remain": "剩8小时",
+      "progress": 97.3,
       "days": {
-        "elapsedDays": 12.4,
-        "remainDays": 1.1,
+        "elapsedDays": 13.1,
+        "remainDays": 0.4,
         "totalDays": 13.5
       },
       "hasSchedule": true,
@@ -90,11 +90,11 @@
       "start": "2026-12-02T12:00:00+08:00",
       "end": "2026-12-16T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩7天1时",
-      "progress": 48.3,
+      "remain": "剩6天8时",
+      "progress": 53.5,
       "days": {
-        "elapsedDays": 6.6,
-        "remainDays": 7.1,
+        "elapsedDays": 7.3,
+        "remainDays": 6.4,
         "totalDays": 13.7
       },
       "hasSchedule": true,
@@ -126,11 +126,11 @@
       "start": "2026-12-03T16:00:00+08:00",
       "end": "2026-12-17T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩8天1时",
-      "progress": 40.3,
+      "remain": "剩7天8时",
+      "progress": 45.5,
       "days": {
-        "elapsedDays": 5.4,
-        "remainDays": 8.1,
+        "elapsedDays": 6.1,
+        "remainDays": 7.4,
         "totalDays": 13.5
       },
       "hasSchedule": true,
@@ -174,11 +174,11 @@
       "start": "2026-12-02T12:00:00+08:00",
       "end": "2026-12-23T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩14天1时",
-      "progress": 31.9,
+      "remain": "剩13天8时",
+      "progress": 35.4,
       "days": {
-        "elapsedDays": 6.6,
-        "remainDays": 14.1,
+        "elapsedDays": 7.3,
+        "remainDays": 13.4,
         "totalDays": 20.7
       },
       "hasSchedule": true,
@@ -209,19 +209,47 @@
       "start": "2026-12-11T16:00:00+08:00",
       "end": "2026-12-19T16:00:00+08:00",
       "status": "即将开始",
-      "remain": "2天后",
+      "remain": "1天后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0,
-        "remainDays": 2.6,
+        "remainDays": 1.9,
         "totalDays": 8.0,
-        "untilStartDays": 2.6
+        "untilStartDays": 1.9
       },
       "hasSchedule": true,
       "kind": "preview",
       "playable": true,
       "category": "combat",
       "fuzzy": true
+    },
+    {
+      "id": "9118",
+      "title": "12月09日 闪断更新公告",
+      "header": "12月09日16:00闪断更新公告",
+      "type": "活动",
+      "banner": "./covers/9118.png",
+      "link": "https://ak.hypergryph.com/",
+      "updatedAt": "2026-12-08T21:51:12+08:00",
+      "primaryLabel": null,
+      "allRanges": [],
+      "summary": "",
+      "textPreview": "感谢您对《明日方舟》的关注与支持。《明日方舟》计划将于 2026年12月09日16:00 ~ 16:10 期间进行服务器闪断更新。届时将造成玩家强制掉线，无法登录等问题。为确保您的游戏内账号数据正常，请在本次闪断更新时提前结束关卡。本次更新给各位玩家带来的不便，敬请谅解！\n \n 闪断更新时间： \n 2026年12月09日16:00 ~ 16:10 期间\n \n 更新内容： \n ◆SideStory「星星不愿入睡」活动关卡第二段开启\n ◆12月16日04:00【保全派驻】派驻周期「追溯安保派驻」开启，奖励进度更新\n ◆12月16日04:00 SideStory「未许之地」限时复刻资源预载，详情请参照后续官方公告\n ◆12月23日04:00【出苍白海】记录修复资源预载\n ◆家具商店新增常驻售卖家具【“宝宝摇篮”号船舱】（12月23日04:00起）\n ◆12月10日04:00【中坚寻访】更新资源预载\n ◆12月10日04:00【采购中心-通用凭证区&高级凭证区】更新（可兑换干员：嵯峨、守林人）资源预载\n ◆12月17日04:00常驻【标准寻访】更新资源预载\n ◆12月17日04:00【采购中心-高级凭证区】更新（可兑换干员：维娜·维多利亚、火哨）资源预载\n ◆修复SideStory「星星不愿入睡」中，特定情况下干员无法被【“梦境通讯”】连接的问题\n ◆部分UI美术切图特效优化和修复\n \n 闪断补偿： 合成玉*200\n 补偿范围： 2026年12月09日16:00更新前所有注册并创建角色的玩家\n \n *本次维护不排除延迟开启的可能，如若延迟则请关注官方发布的具体开服时间*\n \n 【明日方舟】运营组\n 2026年12月09日",
+      "start": null,
+      "end": null,
+      "status": "进行中",
+      "remain": "时间未知",
+      "progress": 0.0,
+      "days": {
+        "elapsedDays": 0,
+        "remainDays": 0,
+        "totalDays": 0
+      },
+      "hasSchedule": false,
+      "kind": "live",
+      "bannerRemote": "https://web.hycdn.cn/announce/images/20190501/d7d37158f351f6ed75323418564c6782.png",
+      "playable": true,
+      "category": "combat"
     }
   ]
 }
