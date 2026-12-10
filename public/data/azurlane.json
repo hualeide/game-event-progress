@@ -1,32 +1,9 @@
 {
   "game": "碧蓝航线",
   "pending": false,
-  "fetchedAt": "2026-12-05T15:51:34.770040+08:00",
-  "count": 6,
+  "fetchedAt": "2026-12-10T11:01:58.686706+08:00",
+  "count": 8,
   "events": [
-    {
-      "id": "al-信标META萨拉托加META-0904",
-      "title": "信标·META：萨拉托加·META",
-      "header": "信标·META·信标·META：萨拉托加·META",
-      "banner": "./covers/al--META-MET-0ca01140d0-845c3393.png",
-      "link": "https://wiki.biligame.com/blhx/2026%E5%B9%B49%E6%9C%884%E6%97%A510%3A00%E6%B8%AF%E5%8C%BA%E6%94%B9%E5%BB%BA",
-      "start": "2026-09-04T15:00:00+08:00",
-      "end": "2026-12-10T10:00:00+08:00",
-      "status": "进行中",
-      "remain": "剩4天18时",
-      "progress": 95.1,
-      "days": {
-        "elapsedDays": 92.0,
-        "remainDays": 4.8,
-        "totalDays": 96.8
-      },
-      "hasSchedule": true,
-      "kind": "live",
-      "fuzzy": false,
-      "category": "combat",
-      "allRanges": [],
-      "summary": "2026年9月4日10:00港区改建"
-    },
     {
       "id": "al-限界挑战射手座-1201",
       "title": "限界挑战：射手座",
@@ -36,11 +13,11 @@
       "start": "2026-12-01T00:00:00+08:00",
       "end": "2026-12-31T23:59:00+08:00",
       "status": "进行中",
-      "remain": "剩26天8时",
-      "progress": 15.0,
+      "remain": "剩21天12时",
+      "progress": 30.5,
       "days": {
-        "elapsedDays": 4.7,
-        "remainDays": 26.3,
+        "elapsedDays": 9.5,
+        "remainDays": 21.5,
         "totalDays": 31.0
       },
       "hasSchedule": true,
@@ -51,50 +28,50 @@
       "summary": "2026年11月24日10:00港区改建"
     },
     {
-      "id": "al-自选轻量复刻-1203",
-      "title": "自选轻量复刻",
-      "header": "开启限时活动·自选轻量复刻",
-      "banner": "./covers/al-8c0a27d4b6-ec2f7404.png",
-      "link": "https://wiki.biligame.com/blhx/2026%E5%B9%B412%E6%9C%883%E6%97%A510%3A00%E6%B8%AF%E5%8C%BA%E6%94%B9%E5%BB%BA",
-      "start": "2026-12-03T15:00:00+08:00",
-      "end": "2026-12-10T10:00:00+08:00",
-      "status": "进行中",
-      "remain": "剩4天18时",
-      "progress": 30.0,
+      "id": "al-作战准备黑日-1210",
+      "title": "作战准备：黑日",
+      "header": "开启限时活动·作战准备：黑日",
+      "banner": "./covers/al-5ffc0c2151-d85b8125.jpg",
+      "link": "https://wiki.biligame.com/blhx/2026%E5%B9%B412%E6%9C%8810%E6%97%A510%3A00%E6%B8%AF%E5%8C%BA%E6%94%B9%E5%BB%BA",
+      "start": "2026-12-10T17:00:00+08:00",
+      "end": "2027-01-07T10:00:00+08:00",
+      "status": "即将开始",
+      "remain": "5小时后",
+      "progress": 0.0,
       "days": {
-        "elapsedDays": 2.0,
-        "remainDays": 4.8,
-        "totalDays": 6.8
+        "elapsedDays": 0.0,
+        "remainDays": 28.0,
+        "totalDays": 27.7
       },
       "hasSchedule": true,
-      "kind": "live",
+      "kind": "preview",
       "fuzzy": false,
       "category": "combat",
       "allRanges": [],
-      "summary": "2026年12月3日10:00港区改建"
+      "summary": "2026年12月10日10:00港区改建"
     },
     {
-      "id": "al-真理学院的转校生-1124",
-      "title": "真理学院的转校生",
-      "header": "开启限时活动·真理学院的转校生",
-      "banner": "./covers/al-bba24dcd47-1865b18d.png",
-      "link": "https://wiki.biligame.com/blhx/2026%E5%B9%B411%E6%9C%8824%E6%97%A510%3A00%E6%B8%AF%E5%8C%BA%E6%94%B9%E5%BB%BA",
-      "start": "2026-11-24T16:00:00+08:00",
-      "end": "2026-12-10T10:00:00+08:00",
-      "status": "进行中",
-      "remain": "剩4天18时",
-      "progress": 69.8,
+      "id": "al-信标META可怖META-1210",
+      "title": "信标·META：可怖·META",
+      "header": "信标·META·信标·META：可怖·META",
+      "banner": "./covers/al--META-META-c1edc71d17-845c3393.png",
+      "link": "https://wiki.biligame.com/blhx/2026%E5%B9%B412%E6%9C%8810%E6%97%A510%3A00%E6%B8%AF%E5%8C%BA%E6%94%B9%E5%BB%BA",
+      "start": "2026-12-10T17:00:00+08:00",
+      "end": "2027-03-11T10:00:00+08:00",
+      "status": "即将开始",
+      "remain": "5小时后",
+      "progress": 0.0,
       "days": {
-        "elapsedDays": 11.0,
-        "remainDays": 4.8,
-        "totalDays": 15.8
+        "elapsedDays": 0.0,
+        "remainDays": 91.0,
+        "totalDays": 90.7
       },
       "hasSchedule": true,
-      "kind": "live",
+      "kind": "preview",
       "fuzzy": false,
-      "category": "event",
+      "category": "combat",
       "allRanges": [],
-      "summary": "2026年11月24日10:00港区改建"
+      "summary": "2026年12月10日10:00港区改建"
     },
     {
       "id": "al-世界巡游-1201",
@@ -105,11 +82,11 @@
       "start": "2026-12-01T00:00:00+08:00",
       "end": "2027-01-31T23:59:00+08:00",
       "status": "进行中",
-      "remain": "剩57天8时",
-      "progress": 7.5,
+      "remain": "剩52天12时",
+      "progress": 15.3,
       "days": {
-        "elapsedDays": 4.7,
-        "remainDays": 57.3,
+        "elapsedDays": 9.5,
+        "remainDays": 52.5,
         "totalDays": 62.0
       },
       "hasSchedule": true,
@@ -123,16 +100,16 @@
       "id": "al-人气投票心意回礼-1203",
       "title": "人气投票·心意回礼",
       "header": "开启限时活动·人气投票·心意回礼",
-      "banner": "",
+      "banner": "./covers/al-b35c212bb0-ec2f7404.png",
       "link": "https://wiki.biligame.com/blhx/2026%E5%B9%B412%E6%9C%883%E6%97%A510%3A00%E6%B8%AF%E5%8C%BA%E6%94%B9%E5%BB%BA",
       "start": "2026-12-03T15:00:00+08:00",
       "end": "2026-12-24T10:00:00+08:00",
       "status": "进行中",
-      "remain": "剩18天18时",
-      "progress": 9.8,
+      "remain": "剩13天22时",
+      "progress": 32.9,
       "days": {
-        "elapsedDays": 2.0,
-        "remainDays": 18.8,
+        "elapsedDays": 6.8,
+        "remainDays": 14.0,
         "totalDays": 20.8
       },
       "hasSchedule": true,
@@ -141,6 +118,75 @@
       "category": "event",
       "allRanges": [],
       "summary": "2026年12月3日10:00港区改建"
+    },
+    {
+      "id": "al-匣中序幕-1210",
+      "title": "匣中序幕",
+      "header": "开启限时活动·匣中序幕",
+      "banner": "",
+      "link": "https://wiki.biligame.com/blhx/2026%E5%B9%B412%E6%9C%8810%E6%97%A510%3A00%E6%B8%AF%E5%8C%BA%E6%94%B9%E5%BB%BA",
+      "start": "2026-12-10T17:00:00+08:00",
+      "end": "2027-01-07T10:00:00+08:00",
+      "status": "即将开始",
+      "remain": "5小时后",
+      "progress": 0.0,
+      "days": {
+        "elapsedDays": 0.0,
+        "remainDays": 28.0,
+        "totalDays": 27.7
+      },
+      "hasSchedule": true,
+      "kind": "preview",
+      "fuzzy": false,
+      "category": "event",
+      "allRanges": [],
+      "summary": "2026年12月10日10:00港区改建"
+    },
+    {
+      "id": "al-归航献礼-1210",
+      "title": "归航献礼",
+      "header": "开启限时活动·归航献礼",
+      "banner": "",
+      "link": "https://wiki.biligame.com/blhx/2026%E5%B9%B412%E6%9C%8810%E6%97%A510%3A00%E6%B8%AF%E5%8C%BA%E6%94%B9%E5%BB%BA",
+      "start": "2026-12-10T17:00:00+08:00",
+      "end": "2026-12-30T23:59:00+08:00",
+      "status": "即将开始",
+      "remain": "5小时后",
+      "progress": 0.0,
+      "days": {
+        "elapsedDays": 0.0,
+        "remainDays": 20.5,
+        "totalDays": 20.3
+      },
+      "hasSchedule": true,
+      "kind": "preview",
+      "fuzzy": false,
+      "category": "event",
+      "allRanges": [],
+      "summary": "2026年12月10日10:00港区改建"
+    },
+    {
+      "id": "al-特别巡游冬日赠礼-1210",
+      "title": "特别巡游 冬日赠礼",
+      "header": "开启限时活动·特别巡游 冬日赠礼",
+      "banner": "",
+      "link": "https://wiki.biligame.com/blhx/2026%E5%B9%B412%E6%9C%8810%E6%97%A510%3A00%E6%B8%AF%E5%8C%BA%E6%94%B9%E5%BB%BA",
+      "start": "2026-12-10T17:00:00+08:00",
+      "end": "2026-12-30T23:59:00+08:00",
+      "status": "即将开始",
+      "remain": "5小时后",
+      "progress": 0.0,
+      "days": {
+        "elapsedDays": 0.0,
+        "remainDays": 20.5,
+        "totalDays": 20.3
+      },
+      "hasSchedule": true,
+      "kind": "preview",
+      "fuzzy": false,
+      "category": "event",
+      "allRanges": [],
+      "summary": "2026年12月10日10:00港区改建"
     }
   ],
   "source": "wiki.biligame.com/blhx 港区改建",
@@ -148,6 +194,8 @@
     "可能漏抓：含「自动步兵」的进行中活动",
     "可能漏抓：含「特别竞拍」的进行中活动",
     "可能漏抓：含「怪谈纪实」的进行中活动",
-    "无配图：人气投票·心意回礼"
+    "无配图：匣中序幕",
+    "无配图：归航献礼",
+    "无配图：特别巡游 冬日赠礼"
   ]
 }

@@ -1,7 +1,7 @@
 {
   "game": "明日方舟",
   "source": "https://ak-webview.hypergryph.com/api/game/bulletinList?target=Android",
-  "fetchedAt": "2026-12-09T19:22:12.248701+08:00",
+  "fetchedAt": "2026-12-10T11:01:05.715148+08:00",
   "timezone": "Asia/Shanghai",
   "count": 6,
   "notes": [
@@ -17,9 +17,9 @@
     "2087 跳过：生息演算 使用声明",
     "2037 跳过：个人信息保护 双清单查询指引",
     "7738 跳过：《明日方舟》 公平运营申明",
+    "7573 寻访「中坚寻访」用展示日估时",
     "5682 寻访「常驻标准寻访」用展示日估时",
-    "8204 寻访「惊奇幻想夜」对齐长公告时段",
-    "0491 寻访「中坚寻访」用展示日估时"
+    "8204 寻访「惊奇幻想夜」对齐长公告时段"
   ],
   "analysis": {
     "method": "官方游戏内公告 API + 正则抽取活动时间段",
@@ -32,42 +32,6 @@
     ]
   },
   "events": [
-    {
-      "id": "0491",
-      "title": "中坚寻访 干员出率上升",
-      "header": "「中坚寻访」限时寻访",
-      "type": "寻访",
-      "banner": "./covers/gacha-0491.jpg",
-      "link": "uniwebview://move?target=recruit&param1=CLASSIC_DOUBLE_79_0_2",
-      "updatedAt": "2026-11-25T21:00:39+08:00",
-      "primaryLabel": "估时（纯图公告）",
-      "allRanges": [
-        {
-          "label": "估时（纯图公告）",
-          "start": "2026-11-26T16:00:00+08:00",
-          "end": "2026-12-10T03:59:00+08:00",
-          "raw": "displayTime=2026-11-26"
-        }
-      ],
-      "summary": "卡池「中坚寻访」",
-      "textPreview": "",
-      "start": "2026-11-26T16:00:00+08:00",
-      "end": "2026-12-10T03:59:00+08:00",
-      "status": "进行中",
-      "remain": "剩8小时",
-      "progress": 97.3,
-      "days": {
-        "elapsedDays": 13.1,
-        "remainDays": 0.4,
-        "totalDays": 13.5
-      },
-      "hasSchedule": true,
-      "kind": "live",
-      "bannerRemote": "https://web.hycdn.cn/announce/images/20261125/9b7449e6685b6ada2b9bcb5eca1980bc.jpg",
-      "playable": false,
-      "category": "gacha",
-      "fuzzy": true
-    },
     {
       "id": "8204",
       "title": "【惊奇幻想夜】 限时寻访开启",
@@ -90,11 +54,11 @@
       "start": "2026-12-02T12:00:00+08:00",
       "end": "2026-12-16T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩6天8时",
-      "progress": 53.5,
+      "remain": "剩5天16时",
+      "progress": 58.2,
       "days": {
-        "elapsedDays": 7.3,
-        "remainDays": 6.4,
+        "elapsedDays": 8.0,
+        "remainDays": 5.7,
         "totalDays": 13.7
       },
       "hasSchedule": true,
@@ -126,11 +90,11 @@
       "start": "2026-12-03T16:00:00+08:00",
       "end": "2026-12-17T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩7天8时",
-      "progress": 45.5,
+      "remain": "剩6天16时",
+      "progress": 50.3,
       "days": {
-        "elapsedDays": 6.1,
-        "remainDays": 7.4,
+        "elapsedDays": 6.8,
+        "remainDays": 6.7,
         "totalDays": 13.5
       },
       "hasSchedule": true,
@@ -174,11 +138,11 @@
       "start": "2026-12-02T12:00:00+08:00",
       "end": "2026-12-23T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩13天8时",
-      "progress": 35.4,
+      "remain": "剩12天16时",
+      "progress": 38.5,
       "days": {
-        "elapsedDays": 7.3,
-        "remainDays": 13.4,
+        "elapsedDays": 8.0,
+        "remainDays": 12.7,
         "totalDays": 20.7
       },
       "hasSchedule": true,
@@ -213,14 +177,51 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0,
-        "remainDays": 1.9,
+        "remainDays": 1.2,
         "totalDays": 8.0,
-        "untilStartDays": 1.9
+        "untilStartDays": 1.2
       },
       "hasSchedule": true,
       "kind": "preview",
       "playable": true,
       "category": "combat",
+      "fuzzy": true
+    },
+    {
+      "id": "7573",
+      "title": "中坚寻访 干员出率上升",
+      "header": "「中坚寻访」限时寻访",
+      "type": "寻访",
+      "banner": "./covers/gacha-7573.png",
+      "link": "uniwebview://move?target=recruit&param1=CLASSIC_DOUBLE_80_0_1",
+      "updatedAt": "2026-12-09T22:40:03+08:00",
+      "primaryLabel": "估时（纯图公告）",
+      "allRanges": [
+        {
+          "label": "估时（纯图公告）",
+          "start": "2026-12-10T16:00:00+08:00",
+          "end": "2026-12-24T03:59:00+08:00",
+          "raw": "displayTime=2026-12-10"
+        }
+      ],
+      "summary": "卡池「中坚寻访」",
+      "textPreview": "",
+      "start": "2026-12-10T16:00:00+08:00",
+      "end": "2026-12-24T03:59:00+08:00",
+      "status": "即将开始",
+      "remain": "4小时后",
+      "progress": 0.0,
+      "days": {
+        "elapsedDays": 0,
+        "remainDays": 0.2,
+        "totalDays": 13.5,
+        "untilStartDays": 0.2
+      },
+      "hasSchedule": true,
+      "kind": "preview",
+      "bannerRemote": "https://web.hycdn.cn/announce/images/20261209/4b2cdee2aa477ba05407d1d10e80c626.png",
+      "playable": false,
+      "category": "gacha",
       "fuzzy": true
     },
     {
