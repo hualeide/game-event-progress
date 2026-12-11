@@ -1,10 +1,15 @@
 {
   "game": "蔚蓝档案",
   "source": "https://bluearchive-cn.com/api/news/list",
-  "fetchedAt": "2026-12-11T06:44:37.593411+08:00",
+  "fetchedAt": "2026-12-11T23:05:45.458640+08:00",
   "timezone": "Asia/Shanghai",
-  "count": 12,
+  "count": 19,
   "notes": [
+    "2047 跳过：魔法少女Heavy Caliber～",
+    "2039 跳过：【预告】全新礼包上架",
+    "2038 跳过：【预告】档案自选招募",
+    "2041 跳过：【预告】综合战术测试：防御 • 弹力装甲",
+    "2037 跳过：【预告】家具互动即将更新",
     "2035 跳过：阿洛娜的日程笔记（第33期）",
     "2034 跳过：【预告】主线故事即将更新",
     "2030 跳过：【预告】综合战术测试：射击 • 轻装甲",
@@ -39,12 +44,7 @@
     "1992 已过期：【预告】限时招募：艾利",
     "1991 已过期：【预告】限时招募：庚",
     "1990 已过期：【预告】总力战：佩洛洛斯拉 • 野外战",
-    "1989 已过期：【预告】大决战：切赛德 • 野外战",
-    "1988 已过期：【预告】无限制决战：获刻玛 • 特殊装甲",
-    "1987 跳过：【预告】全新礼包上架",
-    "1986 跳过：【预告】家具互动即将更新",
-    "1985 已过期：【预告】掉落量2倍活动即将开启！",
-    "1983 已过期：【预告】限时活动：Say-Bing!"
+    "1989 已过期：【预告】大决战：切赛德 • 野外战"
   ],
   "events": [
     {
@@ -56,11 +56,11 @@
       "start": "2026-11-27T14:00:00+08:00",
       "end": "2026-12-17T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩5天21时",
-      "progress": 69.9,
+      "remain": "剩5天4时",
+      "progress": 73.4,
       "days": {
-        "elapsedDays": 13.7,
-        "remainDays": 5.9,
+        "elapsedDays": 14.4,
+        "remainDays": 5.2,
         "totalDays": 19.6
       },
       "hasSchedule": true,
@@ -86,11 +86,11 @@
       "start": "2026-12-03T04:00:00+08:00",
       "end": "2026-12-17T13:59:00+08:00",
       "status": "进行中",
-      "remain": "剩6天7时",
-      "progress": 56.3,
+      "remain": "剩5天14时",
+      "progress": 61.0,
       "days": {
-        "elapsedDays": 8.1,
-        "remainDays": 6.3,
+        "elapsedDays": 8.8,
+        "remainDays": 5.6,
         "totalDays": 14.4
       },
       "hasSchedule": true,
@@ -122,11 +122,11 @@
       "start": "2026-12-04T00:00:00+08:00",
       "end": "2026-12-17T13:59:00+08:00",
       "status": "进行中",
-      "remain": "剩6天7时",
-      "progress": 53.6,
+      "remain": "剩5天14时",
+      "progress": 58.6,
       "days": {
-        "elapsedDays": 7.3,
-        "remainDays": 6.3,
+        "elapsedDays": 8.0,
+        "remainDays": 5.6,
         "totalDays": 13.6
       },
       "hasSchedule": true,
@@ -158,11 +158,11 @@
       "start": "2026-12-10T04:00:00+08:00",
       "end": "2026-12-14T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩2天21时",
-      "progress": 27.9,
+      "remain": "剩2天4时",
+      "progress": 44.9,
       "days": {
-        "elapsedDays": 1.1,
-        "remainDays": 2.9,
+        "elapsedDays": 1.8,
+        "remainDays": 2.2,
         "totalDays": 4.0
       },
       "hasSchedule": true,
@@ -194,11 +194,11 @@
       "start": "2026-12-10T13:59:00+08:00",
       "end": "2026-12-17T13:59:00+08:00",
       "status": "进行中",
-      "remain": "剩6天7时",
-      "progress": 10.0,
+      "remain": "剩5天14时",
+      "progress": 19.7,
       "days": {
-        "elapsedDays": 0.7,
-        "remainDays": 6.3,
+        "elapsedDays": 1.4,
+        "remainDays": 5.6,
         "totalDays": 7.0
       },
       "hasSchedule": true,
@@ -224,11 +224,11 @@
       "start": "2026-12-10T13:59:00+08:00",
       "end": "2026-12-17T13:59:00+08:00",
       "status": "进行中",
-      "remain": "剩6天7时",
-      "progress": 10.0,
+      "remain": "剩5天14时",
+      "progress": 19.7,
       "days": {
-        "elapsedDays": 0.7,
-        "remainDays": 6.3,
+        "elapsedDays": 1.4,
+        "remainDays": 5.6,
         "totalDays": 7.0
       },
       "hasSchedule": true,
@@ -254,11 +254,11 @@
       "start": "2026-12-10T13:59:00+08:00",
       "end": "2026-12-17T13:59:00+08:00",
       "status": "进行中",
-      "remain": "剩6天7时",
-      "progress": 10.0,
+      "remain": "剩5天14时",
+      "progress": 19.7,
       "days": {
-        "elapsedDays": 0.7,
-        "remainDays": 6.3,
+        "elapsedDays": 1.4,
+        "remainDays": 5.6,
         "totalDays": 7.0
       },
       "hasSchedule": true,
@@ -284,11 +284,11 @@
       "start": "2026-12-10T13:59:00+08:00",
       "end": "2026-12-17T13:59:00+08:00",
       "status": "进行中",
-      "remain": "剩6天7时",
-      "progress": 10.0,
+      "remain": "剩5天14时",
+      "progress": 19.7,
       "days": {
-        "elapsedDays": 0.7,
-        "remainDays": 6.3,
+        "elapsedDays": 1.4,
+        "remainDays": 5.6,
         "totalDays": 7.0
       },
       "hasSchedule": true,
@@ -314,11 +314,11 @@
       "start": "2026-12-10T14:00:00+08:00",
       "end": "2026-12-17T13:59:00+08:00",
       "status": "进行中",
-      "remain": "剩6天7时",
-      "progress": 10.0,
+      "remain": "剩5天14时",
+      "progress": 19.7,
       "days": {
-        "elapsedDays": 0.7,
-        "remainDays": 6.3,
+        "elapsedDays": 1.4,
+        "remainDays": 5.6,
         "totalDays": 7.0
       },
       "hasSchedule": true,
@@ -344,11 +344,11 @@
       "start": "2026-12-10T14:00:00+08:00",
       "end": "2026-12-17T13:59:00+08:00",
       "status": "进行中",
-      "remain": "剩6天7时",
-      "progress": 10.0,
+      "remain": "剩5天14时",
+      "progress": 19.7,
       "days": {
-        "elapsedDays": 0.7,
-        "remainDays": 6.3,
+        "elapsedDays": 1.4,
+        "remainDays": 5.6,
         "totalDays": 7.0
       },
       "hasSchedule": true,
@@ -374,11 +374,11 @@
       "start": "2026-12-10T14:00:00+08:00",
       "end": "2026-12-17T13:59:00+08:00",
       "status": "进行中",
-      "remain": "剩6天7时",
-      "progress": 10.0,
+      "remain": "剩5天14时",
+      "progress": 19.7,
       "days": {
-        "elapsedDays": 0.7,
-        "remainDays": 6.3,
+        "elapsedDays": 1.4,
+        "remainDays": 5.6,
         "totalDays": 7.0
       },
       "hasSchedule": true,
@@ -404,11 +404,11 @@
       "start": "2026-12-11T00:00:00+08:00",
       "end": "2026-12-31T13:59:00+08:00",
       "status": "进行中",
-      "remain": "剩20天7时",
-      "progress": 1.4,
+      "remain": "剩19天14时",
+      "progress": 4.7,
       "days": {
-        "elapsedDays": 0.3,
-        "remainDays": 20.3,
+        "elapsedDays": 1.0,
+        "remainDays": 19.6,
         "totalDays": 20.6
       },
       "hasSchedule": true,
@@ -436,6 +436,228 @@
         }
       ],
       "summary": "许久之前因财政困难而停止营业的游乐园【斯兰匹亚】发生了原因不明的诡异现象。 \n 原本已停止运行的娱乐玩偶和各种娱乐设备竟在夜晚自行启动并开始袭击市民。 \n 娱乐玩偶白和黑自行启动的原因尚未查明，但至少可以明确一点，它们想要重现游乐园昔日华丽的庆典。 \n  \n ■ 活动时间 \n • 赛季持续时间：12月03日 14:00…"
+    },
+    {
+      "id": "2036",
+      "title": "【预告】掉落量2倍活动即将开启！",
+      "header": "「掉落量2倍活动即将开启！」",
+      "banner": "./covers/ba-2036-266a4fb9.jpg",
+      "link": "https://bluearchive-cn.com/news/2036",
+      "start": "2026-12-17T04:00:00+08:00",
+      "end": "2026-12-24T03:59:00+08:00",
+      "status": "即将开始",
+      "remain": "5天后",
+      "progress": 0.0,
+      "days": {
+        "elapsedDays": 0.0,
+        "remainDays": 12.2,
+        "totalDays": 7.0
+      },
+      "hasSchedule": true,
+      "kind": "preview",
+      "fuzzy": false,
+      "category": "event",
+      "allRanges": [
+        {
+          "label": "■ 活动时间",
+          "start": "2026-12-17T04:00:00+08:00",
+          "end": "2026-12-24T03:59:00+08:00",
+          "raw": " ■ 活动时间 \n 12月17日 04:00 ~ 12月24日 03:59"
+        },
+        {
+          "label": "■ 活动时间",
+          "start": "2026-12-24T04:00:00+08:00",
+          "end": "2026-12-31T03:59:00+08:00",
+          "raw": " ■ 活动时间 \n 12月24日 04:00 ~ 12月31日 03:59"
+        }
+      ],
+      "summary": "欢迎连接【什亭之箱】，老师。 \n 【掉落量2倍活动】即将开启！请不要错过哦！ \n  \n 一、【悬赏通缉、日程】道具掉落量2倍 \n ■ 活动时间 \n 12月17日 04:00 ~ 12月24日 03:59 \n  \n 二、【学院交流会】道具掉落量2倍 \n ■ 活动时间 \n 12月24日 04:00 ~ 12月31日 03:…"
+    },
+    {
+      "id": "2040",
+      "title": "【预告】无限制决战：提翡瑞 • 弹力装甲",
+      "header": "「无限制决战：提翡瑞 • 弹力装甲」",
+      "banner": "./covers/ba-2040-cc0e2f94.jpg",
+      "link": "https://bluearchive-cn.com/news/2040",
+      "start": "2026-12-18T14:00:00+08:00",
+      "end": "2027-01-06T03:59:00+08:00",
+      "status": "即将开始",
+      "remain": "6天后",
+      "progress": 0.0,
+      "days": {
+        "elapsedDays": 0.0,
+        "remainDays": 25.2,
+        "totalDays": 18.6
+      },
+      "hasSchedule": true,
+      "kind": "preview",
+      "fuzzy": false,
+      "category": "combat",
+      "allRanges": [
+        {
+          "label": "• 赛季持续时间",
+          "start": "2026-12-18T14:00:00+08:00",
+          "end": "2027-01-06T03:59:00+08:00",
+          "raw": " • 赛季持续时间：12月18日 14:00 ~ 01月06日 03:59"
+        }
+      ],
+      "summary": "\"欢迎连接【什亭之箱】，老师。\" \n 无限制决战\"提翡瑞\"即将开启，参与活动即可获得礼物选择盒、合成石、辅导手册及其他各类养成素材 \n  \n ■ 活动时间 \n • 赛季持续时间：12月18日 14:00 ~ 01月06日 03:59 \n  \n ■ 参加条件 \n • 通关任务（普通难度）5-1 \n  \n ■关于无限制决战…"
+    },
+    {
+      "id": "2042",
+      "title": "【预告】总力战：耶索德 • 街区战",
+      "header": "「总力战·耶索德 • 街区战」",
+      "banner": "./covers/ba-2042-e1abe68c.png",
+      "link": "https://bluearchive-cn.com/news/2042",
+      "start": "2026-12-25T00:00:00+08:00",
+      "end": "2027-01-07T13:59:00+08:00",
+      "status": "即将开始",
+      "remain": "13天后",
+      "progress": 0.0,
+      "days": {
+        "elapsedDays": 0.0,
+        "remainDays": 26.6,
+        "totalDays": 13.6
+      },
+      "hasSchedule": true,
+      "kind": "preview",
+      "fuzzy": false,
+      "category": "combat",
+      "allRanges": [
+        {
+          "label": "• 排名奖励结算时间",
+          "start": "2026-12-24T04:00:00+08:00",
+          "end": "2026-12-24T23:59:00+08:00",
+          "raw": " • 排名奖励结算时间：12月24日 04:00 ~ 12月24日 23:59"
+        },
+        {
+          "label": "• 排名奖励领取时间",
+          "start": "2026-12-25T00:00:00+08:00",
+          "end": "2027-01-07T13:59:00+08:00",
+          "raw": " • 排名奖励领取时间：12月25日 00:00 ~ 01月07日 13:59"
+        }
+      ],
+      "summary": "神名十文字是一个自称为神圣求道者的人工智能系统。追随它的10名先知目前正在基沃托斯各地出没。 \n 耶索德是神名十文字的第9个先知，就从目前掌握的信息而言，它似乎并不存在一个明确的前身。 \n 虽然它的前身与被创造出来的目的都是个谜，但有一点是确凿的事实：决不能放任它不管。 \n  \n ■ 活动简介 \n • 总力战是与极其强…"
+    },
+    {
+      "id": "2046",
+      "title": "【预告】限时招募：玲纱（魔法）",
+      "header": "「限时招募：玲纱（魔法）」",
+      "banner": "./covers/ba-2046-dfb26491.png",
+      "link": "https://bluearchive-cn.com/news/2046",
+      "start": "2026-12-31T13:59:00+08:00",
+      "end": "2027-01-07T13:59:00+08:00",
+      "status": "即将开始",
+      "remain": "19天后",
+      "progress": 0.0,
+      "days": {
+        "elapsedDays": 0.0,
+        "remainDays": 26.6,
+        "totalDays": 7.0
+      },
+      "hasSchedule": true,
+      "kind": "preview",
+      "fuzzy": true,
+      "category": "gacha",
+      "allRanges": [
+        {
+          "label": "估时（仅有开启点）",
+          "start": "2026-12-31T13:59:00+08:00",
+          "end": "2027-01-07T13:59:00+08:00",
+          "raw": "12月31日 13:59"
+        }
+      ],
+      "summary": "欢迎连接【什亭之箱】，老师。 \n 限时限定招募【正义的伙伴啊，我追随着你】即将开启！在本次招募中，全新3★限定成员\"玲纱（魔法）\"登场，且招募概率得到提升！ \n  \n ■ 招募时间 \n 12月17日 维护结束后 ~ 12月31日 13:59 \n  \n ■ 注意事项 \n • 在此招募中，3★成员“玲美（魔法）”、“皋月”…"
+    },
+    {
+      "id": "2045",
+      "title": "【预告】限时招募：铃美（魔法）",
+      "header": "「限时招募：铃美（魔法）」",
+      "banner": "./covers/ba-2045-b75f2eed.png",
+      "link": "https://bluearchive-cn.com/news/2045",
+      "start": "2026-12-31T13:59:00+08:00",
+      "end": "2027-01-07T13:59:00+08:00",
+      "status": "即将开始",
+      "remain": "19天后",
+      "progress": 0.0,
+      "days": {
+        "elapsedDays": 0.0,
+        "remainDays": 26.6,
+        "totalDays": 7.0
+      },
+      "hasSchedule": true,
+      "kind": "preview",
+      "fuzzy": true,
+      "category": "gacha",
+      "allRanges": [
+        {
+          "label": "估时（仅有开启点）",
+          "start": "2026-12-31T13:59:00+08:00",
+          "end": "2027-01-07T13:59:00+08:00",
+          "raw": "12月31日 13:59"
+        }
+      ],
+      "summary": "欢迎连接【什亭之箱】，老师。 \n 限时限定招募【活力的天使啊，你激励了我】即将开启！在本次招募中，全新3★限定成员\"铃美（魔法）\"登场，且招募概率得到提升！ \n  \n ■ 招募时间 \n 12月17日 维护结束后 ~ 12月31日 13:59 \n  \n ■ 注意事项 \n • 在此招募中，3★成员“玲纱（魔法）”、“皋月”…"
+    },
+    {
+      "id": "2044",
+      "title": "【预告】限时招募：皋月",
+      "header": "「限时招募：皋月」",
+      "banner": "./covers/ba-2044-a91a6f69.png",
+      "link": "https://bluearchive-cn.com/news/2044",
+      "start": "2026-12-31T13:59:00+08:00",
+      "end": "2027-01-07T13:59:00+08:00",
+      "status": "即将开始",
+      "remain": "19天后",
+      "progress": 0.0,
+      "days": {
+        "elapsedDays": 0.0,
+        "remainDays": 26.6,
+        "totalDays": 7.0
+      },
+      "hasSchedule": true,
+      "kind": "preview",
+      "fuzzy": true,
+      "category": "gacha",
+      "allRanges": [
+        {
+          "label": "估时（仅有开启点）",
+          "start": "2026-12-31T13:59:00+08:00",
+          "end": "2027-01-07T13:59:00+08:00",
+          "raw": "12月31日 13:59"
+        }
+      ],
+      "summary": "欢迎连接【什亭之箱】，老师。 \n 限时复刻招募【京极皋月绝不放弃】即将开启！在本次招募中，3★成员\"皋月\"的招募概率得到提升！ \n  \n ■ 招募时间 \n 12月17日 维护结束后 ~ 12月31日 13:59 \n  \n ■ 注意事项 \n • 在此招募中，3★成员“玲纱（魔法）”、“铃美（魔法）”、“千秋”也有一定概率…"
+    },
+    {
+      "id": "2043",
+      "title": "【预告】限时招募：千明",
+      "header": "「限时招募：千明」",
+      "banner": "./covers/ba-2043-75635880.png",
+      "link": "https://bluearchive-cn.com/news/2043",
+      "start": "2026-12-31T13:59:00+08:00",
+      "end": "2027-01-07T13:59:00+08:00",
+      "status": "即将开始",
+      "remain": "19天后",
+      "progress": 0.0,
+      "days": {
+        "elapsedDays": 0.0,
+        "remainDays": 26.6,
+        "totalDays": 7.0
+      },
+      "hasSchedule": true,
+      "kind": "preview",
+      "fuzzy": true,
+      "category": "gacha",
+      "allRanges": [
+        {
+          "label": "估时（仅有开启点）",
+          "start": "2026-12-31T13:59:00+08:00",
+          "end": "2027-01-07T13:59:00+08:00",
+          "raw": "12月31日 13:59"
+        }
+      ],
+      "summary": "欢迎连接【什亭之箱】，老师。 \n 限时复刻招募【元宫千明决不错过】即将开启！在本次招募中，3★成员\"千明\"的招募概率得到提升！ \n  \n ■ 招募时间 \n 12月17日 维护结束后 ~ 12月31日 13:59 \n  \n ■ 注意事项 \n • 在此招募中，3★成员“玲纱（魔法）”、“铃美（魔法）”、“皋月”也有一定概率…"
     }
   ]
 }
