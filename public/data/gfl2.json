@@ -1,10 +1,41 @@
 {
   "game": "少女前线2：追放",
   "source": "https://gf2-web-preregister-api.sunborngame.com/website/news_list",
-  "fetchedAt": "2026-12-11T23:07:07.483021+08:00",
+  "fetchedAt": "2026-12-12T17:38:27.949797+08:00",
   "timezone": "Asia/Shanghai",
   "pending": false,
-  "count": 0,
+  "count": 1,
   "notes": [],
-  "events": []
+  "events": [
+    {
+      "id": "2323",
+      "title": "【限时活动】「天命终轨」即将开启！",
+      "header": "【限时活动】「天命终轨」即将开启！",
+      "banner": "./covers/gfl2-2323-a0a89434.jpg",
+      "link": "https://gf2-cn.sunborngame.com/news/2323",
+      "start": "2026-12-12T17:30:00+08:00",
+      "end": "2026-12-26T17:30:00+08:00",
+      "status": "进行中",
+      "remain": "剩13天23时",
+      "progress": 0.0,
+      "days": {
+        "elapsedDays": 0.0,
+        "remainDays": 14.0,
+        "totalDays": 14.0
+      },
+      "hasSchedule": true,
+      "kind": "live",
+      "fuzzy": true,
+      "category": "combat",
+      "allRanges": [
+        {
+          "label": "估时",
+          "start": "2026-12-12T17:30:00+08:00",
+          "end": "2026-12-26T17:30:00+08:00",
+          "raw": "Date+14d"
+        }
+      ],
+      "summary": "【限时活动】「天命终轨」即将开启！"
+    }
+  ]
 }
