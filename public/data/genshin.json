@@ -1,9 +1,9 @@
 {
   "game": "原神",
   "source": "https://hk4e-api.mihoyo.com/common/hk4e_cn/announcement/api/getAnnList",
-  "fetchedAt": "2026-12-13T12:26:14.784369+08:00",
+  "fetchedAt": "2026-12-14T05:35:54.903359+08:00",
   "timezone": "Asia/Shanghai",
-  "count": 18,
+  "count": 13,
   "notes": [
     "跳过总览 全新内容一览：角色·祈愿·武器·地区·剧情等",
     "跳过 「坏灭肇始之时」7.2版本更新说明",
@@ -32,11 +32,11 @@
       "start": "2026-11-02T12:00:00+08:00",
       "end": "2026-12-16T07:00:00+08:00",
       "status": "进行中",
-      "remain": "剩2天18时",
-      "progress": 93.7,
+      "remain": "剩2天1时",
+      "progress": 95.3,
       "days": {
-        "elapsedDays": 41.0,
-        "remainDays": 2.8,
+        "elapsedDays": 41.7,
+        "remainDays": 2.1,
         "totalDays": 43.8
       },
       "hasSchedule": true,
@@ -55,11 +55,11 @@
       "start": "2026-11-02T12:00:00+08:00",
       "end": "2026-12-15T14:59:59+08:00",
       "status": "进行中",
-      "remain": "剩2天2时",
-      "progress": 95.1,
+      "remain": "剩1天9时",
+      "progress": 96.8,
       "days": {
-        "elapsedDays": 41.0,
-        "remainDays": 2.1,
+        "elapsedDays": 41.7,
+        "remainDays": 1.4,
         "totalDays": 43.1
       },
       "hasSchedule": true,
@@ -78,11 +78,11 @@
       "start": "2026-11-02T12:00:00+08:00",
       "end": "2026-12-15T14:59:59+08:00",
       "status": "进行中",
-      "remain": "剩2天2时",
-      "progress": 95.1,
+      "remain": "剩1天9时",
+      "progress": 96.8,
       "days": {
-        "elapsedDays": 41.0,
-        "remainDays": 2.1,
+        "elapsedDays": 41.7,
+        "remainDays": 1.4,
         "totalDays": 43.1
       },
       "hasSchedule": true,
@@ -93,29 +93,6 @@
       "summary": "「相遇·悠久旅途之暇」"
     },
     {
-      "id": "21974",
-      "title": "「灵圣纪行」活动说明",
-      "header": "「「灵圣纪行」」",
-      "banner": "./covers/genshin-21974-00320fc8.png",
-      "link": "https://ys.mihoyo.com/",
-      "start": "2026-11-02T12:00:00+08:00",
-      "end": "2026-12-14T03:59:59+08:00",
-      "status": "进行中",
-      "remain": "剩15小时",
-      "progress": 98.4,
-      "days": {
-        "elapsedDays": 41.0,
-        "remainDays": 0.6,
-        "totalDays": 41.7
-      },
-      "hasSchedule": true,
-      "kind": "live",
-      "fuzzy": false,
-      "category": "combat",
-      "allRanges": [],
-      "summary": "「灵圣纪行」"
-    },
-    {
       "id": "20834",
       "title": "「七圣召唤」铸境研炼：无量疾战",
       "header": "「「七圣召唤」铸境研炼」",
@@ -124,11 +101,11 @@
       "start": "2026-11-02T12:00:00+08:00",
       "end": "2026-12-16T07:00:00+08:00",
       "status": "进行中",
-      "remain": "剩2天18时",
-      "progress": 93.7,
+      "remain": "剩2天1时",
+      "progress": 95.3,
       "days": {
-        "elapsedDays": 41.0,
-        "remainDays": 2.8,
+        "elapsedDays": 41.7,
+        "remainDays": 2.1,
         "totalDays": 43.8
       },
       "hasSchedule": true,
@@ -147,11 +124,11 @@
       "start": "2026-11-02T12:00:00+08:00",
       "end": "2026-12-16T07:00:00+08:00",
       "status": "进行中",
-      "remain": "剩2天18时",
-      "progress": 93.7,
+      "remain": "剩2天1时",
+      "progress": 95.3,
       "days": {
-        "elapsedDays": 41.0,
-        "remainDays": 2.8,
+        "elapsedDays": 41.7,
+        "remainDays": 2.1,
         "totalDays": 43.8
       },
       "hasSchedule": true,
@@ -170,11 +147,11 @@
       "start": "2026-11-02T12:00:00+08:00",
       "end": "2026-12-16T07:00:00+08:00",
       "status": "进行中",
-      "remain": "剩2天18时",
-      "progress": 93.7,
+      "remain": "剩2天1时",
+      "progress": 95.3,
       "days": {
-        "elapsedDays": 41.0,
-        "remainDays": 2.8,
+        "elapsedDays": 41.7,
+        "remainDays": 2.1,
         "totalDays": 43.8
       },
       "hasSchedule": true,
@@ -185,52 +162,6 @@
       "summary": "「绮衣珍赏·赫炽」"
     },
     {
-      "id": "21990",
-      "title": "「奇域秘藏·雪阵霜庭」奇偶装扮上架",
-      "header": "「「奇域秘藏·雪阵霜庭」」",
-      "banner": "./covers/genshin-21990-ede264f8.jpg",
-      "link": "https://ys.mihoyo.com/",
-      "start": "2026-11-02T12:00:00+08:00",
-      "end": "2026-12-14T03:59:59+08:00",
-      "status": "进行中",
-      "remain": "剩15小时",
-      "progress": 98.4,
-      "days": {
-        "elapsedDays": 41.0,
-        "remainDays": 0.6,
-        "totalDays": 41.7
-      },
-      "hasSchedule": true,
-      "kind": "live",
-      "fuzzy": false,
-      "category": "combat",
-      "allRanges": [],
-      "summary": "「奇域秘藏·雪阵霜庭」"
-    },
-    {
-      "id": "21989",
-      "title": "「奇域秘藏·覆音谐度」奇偶装扮上新",
-      "header": "「「奇域秘藏·覆音谐度」」",
-      "banner": "./covers/genshin-21989-be98670d.jpg",
-      "link": "https://ys.mihoyo.com/",
-      "start": "2026-11-02T12:00:00+08:00",
-      "end": "2026-12-14T03:59:59+08:00",
-      "status": "进行中",
-      "remain": "剩15小时",
-      "progress": 98.4,
-      "days": {
-        "elapsedDays": 41.0,
-        "remainDays": 0.6,
-        "totalDays": 41.7
-      },
-      "hasSchedule": true,
-      "kind": "live",
-      "fuzzy": false,
-      "category": "combat",
-      "allRanges": [],
-      "summary": "「奇域秘藏·覆音谐度」"
-    },
-    {
       "id": "21168",
       "title": "「幽境危战」活动：紊乱地脉挑战",
       "header": "「「幽境危战」」",
@@ -239,11 +170,11 @@
       "start": "2026-11-09T12:00:00+08:00",
       "end": "2026-12-15T03:59:59+08:00",
       "status": "进行中",
-      "remain": "剩1天15时",
-      "progress": 95.4,
+      "remain": "剩22小时",
+      "progress": 97.4,
       "days": {
-        "elapsedDays": 34.0,
-        "remainDays": 1.6,
+        "elapsedDays": 34.7,
+        "remainDays": 0.9,
         "totalDays": 35.7
       },
       "hasSchedule": true,
@@ -254,29 +185,6 @@
       "summary": "「幽境危战」"
     },
     {
-      "id": "21992",
-      "title": "「游赏耀星·漫兴」参与获得缤纷惊喜礼盒代币「奇丽凝晶」",
-      "header": "「「游赏耀星·漫兴」」",
-      "banner": "./covers/genshin-21992-a1ea968a.jpg",
-      "link": "https://ys.mihoyo.com/",
-      "start": "2026-11-28T12:00:00+08:00",
-      "end": "2026-12-14T03:59:59+08:00",
-      "status": "进行中",
-      "remain": "剩15小时",
-      "progress": 95.9,
-      "days": {
-        "elapsedDays": 15.0,
-        "remainDays": 0.6,
-        "totalDays": 15.7
-      },
-      "hasSchedule": true,
-      "kind": "live",
-      "fuzzy": false,
-      "category": "combat",
-      "allRanges": [],
-      "summary": "「游赏耀星·漫兴」"
-    },
-    {
       "id": "22062",
       "title": "原神·提瓦特纪念站开启，一起阅览「提瓦特」的点滴切片。",
       "header": "「原神·提瓦特纪念站上线！」",
@@ -285,11 +193,11 @@
       "start": "2026-12-04T20:30:00+08:00",
       "end": "2027-01-14T23:59:59+08:00",
       "status": "进行中",
-      "remain": "剩32天11时",
-      "progress": 21.1,
+      "remain": "剩31天18时",
+      "progress": 22.8,
       "days": {
-        "elapsedDays": 8.7,
-        "remainDays": 32.5,
+        "elapsedDays": 9.4,
+        "remainDays": 31.8,
         "totalDays": 41.1
       },
       "hasSchedule": true,
@@ -300,29 +208,6 @@
       "summary": "原神·提瓦特纪念站上线！"
     },
     {
-      "id": "3364",
-      "title": "「地脉移涌」活动：「藏金之花」「启示之花」双倍掉落！",
-      "header": "「「地脉移涌」」",
-      "banner": "./covers/genshin-3364-856f4328.jpg",
-      "link": "https://ys.mihoyo.com/",
-      "start": "2026-12-05T12:00:00+08:00",
-      "end": "2026-12-14T03:59:59+08:00",
-      "status": "进行中",
-      "remain": "剩15小时",
-      "progress": 92.5,
-      "days": {
-        "elapsedDays": 8.0,
-        "remainDays": 0.6,
-        "totalDays": 8.7
-      },
-      "hasSchedule": true,
-      "kind": "live",
-      "fuzzy": false,
-      "category": "combat",
-      "allRanges": [],
-      "summary": "「地脉移涌」"
-    },
-    {
       "id": "21980",
       "title": "「华黍由仪」祈愿：「驹隙隐泉·兹白(岩)」概率UP！",
       "header": "「「华黍由仪」祈愿」",
@@ -331,11 +216,11 @@
       "start": "2026-11-19T16:00:00+08:00",
       "end": "2026-12-15T14:59:59+08:00",
       "status": "进行中",
-      "remain": "剩2天2时",
-      "progress": 91.9,
+      "remain": "剩1天9时",
+      "progress": 94.6,
       "days": {
-        "elapsedDays": 23.9,
-        "remainDays": 2.1,
+        "elapsedDays": 24.6,
+        "remainDays": 1.4,
         "totalDays": 26.0
       },
       "hasSchedule": true,
@@ -354,11 +239,11 @@
       "start": "2026-11-19T16:00:00+08:00",
       "end": "2026-12-15T14:59:59+08:00",
       "status": "进行中",
-      "remain": "剩2天2时",
-      "progress": 91.9,
+      "remain": "剩1天9时",
+      "progress": 94.6,
       "days": {
-        "elapsedDays": 23.9,
-        "remainDays": 2.1,
+        "elapsedDays": 24.6,
+        "remainDays": 1.4,
         "totalDays": 26.0
       },
       "hasSchedule": true,
@@ -377,11 +262,11 @@
       "start": "2026-11-19T16:00:00+08:00",
       "end": "2026-12-15T14:59:59+08:00",
       "status": "进行中",
-      "remain": "剩2天2时",
-      "progress": 91.9,
+      "remain": "剩1天9时",
+      "progress": 94.6,
       "days": {
-        "elapsedDays": 23.9,
-        "remainDays": 2.1,
+        "elapsedDays": 24.6,
+        "remainDays": 1.4,
         "totalDays": 26.0
       },
       "hasSchedule": true,
@@ -400,11 +285,11 @@
       "start": "2026-11-19T16:00:00+08:00",
       "end": "2026-12-15T14:59:59+08:00",
       "status": "进行中",
-      "remain": "剩2天2时",
-      "progress": 91.9,
+      "remain": "剩1天9时",
+      "progress": 94.6,
       "days": {
-        "elapsedDays": 23.9,
-        "remainDays": 2.1,
+        "elapsedDays": 24.6,
+        "remainDays": 1.4,
         "totalDays": 26.0
       },
       "hasSchedule": true,
@@ -423,11 +308,11 @@
       "start": "2026-12-04T12:00:00+08:00",
       "end": "2026-12-15T23:59:59+08:00",
       "status": "进行中",
-      "remain": "剩2天11时",
-      "progress": 78.4,
+      "remain": "剩1天18时",
+      "progress": 84.6,
       "days": {
-        "elapsedDays": 9.0,
-        "remainDays": 2.5,
+        "elapsedDays": 9.7,
+        "remainDays": 1.8,
         "totalDays": 11.5
       },
       "hasSchedule": true,
