@@ -1,7 +1,7 @@
 {
   "game": "少女前线2：追放",
   "source": "https://gf2-web-preregister-api.sunborngame.com/website/news_list",
-  "fetchedAt": "2026-12-12T17:38:27.949797+08:00",
+  "fetchedAt": "2026-12-13T12:26:43.943753+08:00",
   "timezone": "Asia/Shanghai",
   "pending": false,
   "count": 1,
@@ -16,11 +16,11 @@
       "start": "2026-12-12T17:30:00+08:00",
       "end": "2026-12-26T17:30:00+08:00",
       "status": "进行中",
-      "remain": "剩13天23时",
-      "progress": 0.0,
+      "remain": "剩13天5时",
+      "progress": 5.6,
       "days": {
-        "elapsedDays": 0.0,
-        "remainDays": 14.0,
+        "elapsedDays": 0.8,
+        "remainDays": 13.2,
         "totalDays": 14.0
       },
       "hasSchedule": true,
