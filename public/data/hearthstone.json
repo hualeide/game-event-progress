@@ -1,12 +1,13 @@
 {
   "game": "炉石传说",
   "source": "https://hs.blizzard.cn/news",
-  "fetchedAt": "2026-12-14T22:05:58.221564+08:00",
+  "fetchedAt": "2026-12-15T21:57:27.867547+08:00",
   "timezone": "Asia/Shanghai",
   "pending": false,
   "count": 2,
   "notes": [
-    "https://hs.blizzard.cn/news/24315645/index.html: The read operation timed out"
+    "https://hs.blizzard.cn/news/20261014/40863_1316579.html: IncompleteRead(12140 bytes read)",
+    "https://hs.blizzard.cn/news/24315645/index.html: IncompleteRead(13176 bytes read)"
   ],
   "events": [
     {
@@ -18,11 +19,11 @@
       "start": "2026-12-11T01:00:00+08:00",
       "end": "2027-01-08T01:00:00+08:00",
       "status": "进行中",
-      "remain": "剩24天2时",
-      "progress": 13.9,
+      "remain": "剩23天3时",
+      "progress": 17.4,
       "days": {
-        "elapsedDays": 3.9,
-        "remainDays": 24.1,
+        "elapsedDays": 4.9,
+        "remainDays": 23.1,
         "totalDays": 28.0
       },
       "hasSchedule": true,
@@ -48,11 +49,11 @@
       "start": "2026-12-30T10:00:00+08:00",
       "end": "2027-01-13T04:00:00+08:00",
       "status": "即将开始",
-      "remain": "15天后",
+      "remain": "14天后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 29.2,
+        "remainDays": 28.3,
         "totalDays": 13.8
       },
       "hasSchedule": true,
