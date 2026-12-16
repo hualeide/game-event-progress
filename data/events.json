@@ -1,9 +1,9 @@
 {
   "game": "明日方舟",
   "source": "https://ak-webview.hypergryph.com/api/game/bulletinList?target=Android",
-  "fetchedAt": "2026-12-16T16:33:25.861066+08:00",
+  "fetchedAt": "2026-12-17T05:04:02.201600+08:00",
   "timezone": "Asia/Shanghai",
-  "count": 6,
+  "count": 5,
   "notes": [
     "2927 跳过：星星不愿入睡 历程报告",
     "7574 解析寻访「现实之上六百米」时段",
@@ -18,10 +18,9 @@
     "2087 跳过：生息演算 使用声明",
     "2037 跳过：个人信息保护 双清单查询指引",
     "7738 跳过：《明日方舟》 公平运营申明",
+    "0499 寻访「常驻标准寻访」用展示日估时",
     "4832 寻访「现实之上六百米 复刻」对齐长公告时段",
-    "7573 寻访「中坚寻访」用展示日估时",
-    "5682 寻访「常驻标准寻访」用展示日估时",
-    "补全寻访卡「惊奇幻想夜」（无独立海报公告）"
+    "7573 寻访「中坚寻访」用展示日估时"
   ],
   "analysis": {
     "method": "官方游戏内公告 API + 正则抽取活动时间段",
@@ -34,42 +33,6 @@
     ]
   },
   "events": [
-    {
-      "id": "5682",
-      "title": "常驻标准寻访 限时出率上升",
-      "header": "「常驻标准寻访」限时寻访",
-      "type": "寻访",
-      "banner": "./covers/gacha-5682.jpg",
-      "link": "uniwebview://move?target=recruit&param1=DOUBLE_80_0_2",
-      "updatedAt": "2026-12-01T16:28:24+08:00",
-      "primaryLabel": "估时（纯图公告）",
-      "allRanges": [
-        {
-          "label": "估时（纯图公告）",
-          "start": "2026-12-03T16:00:00+08:00",
-          "end": "2026-12-17T03:59:00+08:00",
-          "raw": "displayTime=2026-12-03"
-        }
-      ],
-      "summary": "卡池「常驻标准寻访」",
-      "textPreview": "",
-      "start": "2026-12-03T16:00:00+08:00",
-      "end": "2026-12-17T03:59:00+08:00",
-      "status": "进行中",
-      "remain": "剩11小时",
-      "progress": 96.5,
-      "days": {
-        "elapsedDays": 13.0,
-        "remainDays": 0.5,
-        "totalDays": 13.5
-      },
-      "hasSchedule": true,
-      "kind": "live",
-      "bannerRemote": "https://web.hycdn.cn/announce/images/20261201/086b6355f3e88c5d74fbe1f53b58e31b.jpg",
-      "playable": false,
-      "category": "gacha",
-      "fuzzy": true
-    },
     {
       "id": "0492",
       "title": "星星不愿入睡 活动即将开启",
@@ -104,11 +67,11 @@
       "start": "2026-12-02T12:00:00+08:00",
       "end": "2026-12-23T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩6天11时",
-      "progress": 68.7,
+      "remain": "剩5天22时",
+      "progress": 71.2,
       "days": {
-        "elapsedDays": 14.2,
-        "remainDays": 6.5,
+        "elapsedDays": 14.7,
+        "remainDays": 6.0,
         "totalDays": 20.7
       },
       "hasSchedule": true,
@@ -139,11 +102,11 @@
       "start": "2026-12-10T16:00:00+08:00",
       "end": "2026-12-24T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩7天11时",
-      "progress": 44.6,
+      "remain": "剩6天22时",
+      "progress": 48.5,
       "days": {
-        "elapsedDays": 6.0,
-        "remainDays": 7.5,
+        "elapsedDays": 6.5,
+        "remainDays": 7.0,
         "totalDays": 13.5
       },
       "hasSchedule": true,
@@ -187,11 +150,11 @@
       "start": "2026-12-16T04:00:00+08:00",
       "end": "2026-12-30T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩13天11时",
-      "progress": 3.7,
+      "remain": "剩12天22时",
+      "progress": 7.5,
       "days": {
-        "elapsedDays": 0.5,
-        "remainDays": 13.5,
+        "elapsedDays": 1.0,
+        "remainDays": 13.0,
         "totalDays": 14.0
       },
       "hasSchedule": true,
@@ -207,7 +170,7 @@
       "type": "寻访",
       "banner": "./covers/gacha-4832.jpg",
       "link": "uniwebview://move?target=recruit&param1=SINGLE_80_0_3",
-      "updatedAt": "2026-12-07T19:22:00+08:00",
+      "updatedAt": "2026-12-16T20:32:58+08:00",
       "primaryLabel": "活动时间·寻访",
       "allRanges": [
         {
@@ -222,53 +185,56 @@
       "start": "2026-12-16T16:00:00+08:00",
       "end": "2026-12-30T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩13天11时",
-      "progress": 0.2,
+      "remain": "剩12天22时",
+      "progress": 4.0,
       "days": {
-        "elapsedDays": 0.0,
-        "remainDays": 13.5,
+        "elapsedDays": 0.5,
+        "remainDays": 13.0,
         "totalDays": 13.5
       },
       "hasSchedule": true,
       "kind": "live",
-      "bannerRemote": "https://web.hycdn.cn/announce/images/20261207/b6da180fb8f1a8556f0d9047c20faa73.jpg",
+      "bannerRemote": "https://web.hycdn.cn/announce/images/20261216/327c47910b7dce0215c903d2fc132825.jpg",
       "playable": false,
       "category": "gacha",
       "fuzzy": false
     },
     {
-      "id": "gacha-ddc6ec1676",
-      "title": "【惊奇幻想夜】限时寻访",
-      "header": "「惊奇幻想夜」限时寻访",
+      "id": "0499",
+      "title": "常驻标准寻访 限时出率上升",
+      "header": "「常驻标准寻访」限时寻访",
       "type": "寻访",
-      "banner": "",
-      "link": "https://ak.hypergryph.com/",
-      "updatedAt": "2026-12-16T16:33:25.861066+08:00",
-      "primaryLabel": "活动时间·寻访",
+      "banner": "./covers/gacha-0499.jpg",
+      "link": "uniwebview://move?target=recruit&param1=DOUBLE_80_0_4",
+      "updatedAt": "2026-12-07T19:28:59+08:00",
+      "primaryLabel": "估时（纯图公告）",
       "allRanges": [
         {
-          "label": "活动时间·寻访",
-          "start": "2026-12-02T12:00:00+08:00",
-          "end": "2026-12-16T03:59:00+08:00",
-          "raw": "【惊奇幻想夜】限时寻访开启 活动时间： 12月02日 12:00 - 12月16日 03:59"
+          "label": "估时（纯图公告）",
+          "start": "2026-12-17T16:00:00+08:00",
+          "end": "2026-12-31T03:59:00+08:00",
+          "raw": "displayTime=2026-12-17"
         }
       ],
-      "summary": "卡池「惊奇幻想夜」",
+      "summary": "卡池「常驻标准寻访」",
       "textPreview": "",
-      "start": "2026-12-02T12:00:00+08:00",
-      "end": "2026-12-16T03:59:00+08:00",
-      "status": "已结束",
-      "remain": "已结束",
-      "progress": 100.0,
+      "start": "2026-12-17T16:00:00+08:00",
+      "end": "2026-12-31T03:59:00+08:00",
+      "status": "即将开始",
+      "remain": "10小时后",
+      "progress": 0.0,
       "days": {
-        "elapsedDays": 13.7,
-        "remainDays": 0,
-        "totalDays": 13.7
+        "elapsedDays": 0,
+        "remainDays": 0.5,
+        "totalDays": 13.5,
+        "untilStartDays": 0.5
       },
       "hasSchedule": true,
-      "kind": "done",
+      "kind": "preview",
+      "bannerRemote": "https://web.hycdn.cn/announce/images/20261207/2daf5baeb42362732159b8122f83f9e4.jpg",
       "playable": false,
-      "category": "gacha"
+      "category": "gacha",
+      "fuzzy": true
     }
   ]
 }

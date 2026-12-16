@@ -1,8 +1,8 @@
 {
   "game": "鸣潮",
   "pending": false,
-  "fetchedAt": "2026-12-14T22:04:33.988834+08:00",
-  "count": 4,
+  "fetchedAt": "2026-12-17T05:04:24.524206+08:00",
+  "count": 3,
   "events": [
     {
       "id": "wuwa-5779-梦野寻奇",
@@ -13,11 +13,11 @@
       "start": "2026-12-03T10:00:00+08:00",
       "end": "2026-12-21T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩6天5时",
-      "progress": 64.8,
+      "remain": "剩3天22时",
+      "progress": 77.7,
       "days": {
-        "elapsedDays": 11.5,
-        "remainDays": 6.2,
+        "elapsedDays": 13.8,
+        "remainDays": 4.0,
         "totalDays": 17.7
       },
       "hasSchedule": true,
@@ -36,11 +36,11 @@
       "start": "2026-11-12T04:00:00+08:00",
       "end": "2026-12-21T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩6天5时",
-      "progress": 84.0,
+      "remain": "剩3天22时",
+      "progress": 89.9,
       "days": {
-        "elapsedDays": 32.8,
-        "remainDays": 6.2,
+        "elapsedDays": 35.0,
+        "remainDays": 4.0,
         "totalDays": 39.0
       },
       "hasSchedule": true,
@@ -59,40 +59,17 @@
       "start": "2026-11-12T04:00:00+08:00",
       "end": "2026-12-21T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩6天5时",
-      "progress": 84.0,
+      "remain": "剩3天22时",
+      "progress": 89.9,
       "days": {
-        "elapsedDays": 32.8,
-        "remainDays": 6.2,
+        "elapsedDays": 35.0,
+        "remainDays": 4.0,
         "totalDays": 39.0
       },
       "hasSchedule": true,
       "kind": "live",
       "fuzzy": true,
       "category": "gacha",
-      "allRanges": [],
-      "summary": ""
-    },
-    {
-      "id": "wuwa-5779-呜呜企划整备",
-      "title": "呜呜企划・整备",
-      "header": "呜呜企划・整备·限时委托活动",
-      "banner": "./covers/wuwa-5779-d15c0c9d6c-c5fb2be8.jpg",
-      "link": "https://wutheringwaves.kurogames.com/zh/main/news/detail/5779",
-      "start": "2026-12-03T10:00:00+08:00",
-      "end": "2026-12-17T03:59:00+08:00",
-      "status": "进行中",
-      "remain": "剩2天5时",
-      "progress": 83.7,
-      "days": {
-        "elapsedDays": 11.5,
-        "remainDays": 2.2,
-        "totalDays": 13.7
-      },
-      "hasSchedule": true,
-      "kind": "live",
-      "fuzzy": false,
-      "category": "event",
       "allRanges": [],
       "summary": ""
     }
