@@ -1,13 +1,11 @@
 {
   "game": "原神",
   "source": "https://hk4e-api.mihoyo.com/common/hk4e_cn/announcement/api/getAnnList",
-  "fetchedAt": "2026-12-15T21:56:33.034768+08:00",
+  "fetchedAt": "2026-12-16T16:33:49.773334+08:00",
   "timezone": "Asia/Shanghai",
-  "count": 18,
+  "count": 16,
   "notes": [
-    "跳过 7.3版本更新维护预告",
-    "跳过总览 全新内容一览：角色·祈愿·武器·地区·剧情等",
-    "跳过 「坏灭肇始之时」7.2版本更新说明",
+    "跳过 「她所眷爱的世界」7.3版本更新说明",
     "跳过 游戏更新修复与优化说明",
     "跳过 米游社原神区「每日签到」有奖活动开启",
     "常驻跳过 游戏调研",
@@ -24,98 +22,6 @@
   ],
   "events": [
     {
-      "id": "21969",
-      "title": "「全域镇卫·逆捍谬罚」活动：参与自选邀请4星角色",
-      "header": "「「全域镇卫·逆捍谬罚」」",
-      "banner": "./covers/genshin-21969-f68ae546.png",
-      "link": "https://ys.mihoyo.com/",
-      "start": "2026-11-02T12:00:00+08:00",
-      "end": "2026-12-16T07:00:00+08:00",
-      "status": "进行中",
-      "remain": "剩9小时",
-      "progress": 99.1,
-      "days": {
-        "elapsedDays": 43.4,
-        "remainDays": 0.4,
-        "totalDays": 43.8
-      },
-      "hasSchedule": true,
-      "kind": "live",
-      "fuzzy": false,
-      "category": "combat",
-      "allRanges": [],
-      "summary": "「全域镇卫·逆捍谬罚」"
-    },
-    {
-      "id": "20834",
-      "title": "「七圣召唤」铸境研炼：无量疾战",
-      "header": "「「七圣召唤」铸境研炼」",
-      "banner": "./covers/genshin-20834-143c0ec3.jpg",
-      "link": "https://ys.mihoyo.com/",
-      "start": "2026-11-02T12:00:00+08:00",
-      "end": "2026-12-16T07:00:00+08:00",
-      "status": "进行中",
-      "remain": "剩9小时",
-      "progress": 99.1,
-      "days": {
-        "elapsedDays": 43.4,
-        "remainDays": 0.4,
-        "totalDays": 43.8
-      },
-      "hasSchedule": true,
-      "kind": "live",
-      "fuzzy": false,
-      "category": "combat",
-      "allRanges": [],
-      "summary": "「七圣召唤」铸境研炼"
-    },
-    {
-      "id": "21993",
-      "title": "「覆音赛季」赛季开启公告说明",
-      "header": "「「覆音赛季」」",
-      "banner": "./covers/genshin-21993-33c106a7.jpg",
-      "link": "https://ys.mihoyo.com/",
-      "start": "2026-11-02T12:00:00+08:00",
-      "end": "2026-12-16T07:00:00+08:00",
-      "status": "进行中",
-      "remain": "剩9小时",
-      "progress": 99.1,
-      "days": {
-        "elapsedDays": 43.4,
-        "remainDays": 0.4,
-        "totalDays": 43.8
-      },
-      "hasSchedule": true,
-      "kind": "live",
-      "fuzzy": false,
-      "category": "combat",
-      "allRanges": [],
-      "summary": "「覆音赛季」"
-    },
-    {
-      "id": "21991",
-      "title": "「绮衣珍赏·赫炽」参与获得自选奇偶装扮套装「奇珍缀趣」",
-      "header": "「「绮衣珍赏·赫炽」」",
-      "banner": "./covers/genshin-21991-38cb92d3.jpg",
-      "link": "https://ys.mihoyo.com/",
-      "start": "2026-11-02T12:00:00+08:00",
-      "end": "2026-12-16T07:00:00+08:00",
-      "status": "进行中",
-      "remain": "剩9小时",
-      "progress": 99.1,
-      "days": {
-        "elapsedDays": 43.4,
-        "remainDays": 0.4,
-        "totalDays": 43.8
-      },
-      "hasSchedule": true,
-      "kind": "live",
-      "fuzzy": false,
-      "category": "combat",
-      "allRanges": [],
-      "summary": "「绮衣珍赏·赫炽」"
-    },
-    {
       "id": "22062",
       "title": "原神·提瓦特纪念站开启，一起阅览「提瓦特」的点滴切片。",
       "header": "「原神·提瓦特纪念站上线！」",
@@ -124,11 +30,11 @@
       "start": "2026-12-04T20:30:00+08:00",
       "end": "2027-01-14T23:59:59+08:00",
       "status": "进行中",
-      "remain": "剩30天2时",
-      "progress": 26.9,
+      "remain": "剩29天7时",
+      "progress": 28.8,
       "days": {
-        "elapsedDays": 11.1,
-        "remainDays": 30.1,
+        "elapsedDays": 11.8,
+        "remainDays": 29.3,
         "totalDays": 41.1
       },
       "hasSchedule": true,
@@ -147,11 +53,11 @@
       "start": "2026-12-14T12:00:00+08:00",
       "end": "2027-01-26T14:59:59+08:00",
       "status": "进行中",
-      "remain": "剩41天17时",
-      "progress": 3.3,
+      "remain": "剩40天22时",
+      "progress": 5.1,
       "days": {
-        "elapsedDays": 1.4,
-        "remainDays": 41.7,
+        "elapsedDays": 2.2,
+        "remainDays": 40.9,
         "totalDays": 43.1
       },
       "hasSchedule": true,
@@ -170,11 +76,11 @@
       "start": "2026-12-14T12:00:00+08:00",
       "end": "2027-01-27T07:00:00+08:00",
       "status": "进行中",
-      "remain": "剩42天9时",
-      "progress": 3.2,
+      "remain": "剩41天14时",
+      "progress": 5.0,
       "days": {
-        "elapsedDays": 1.4,
-        "remainDays": 42.4,
+        "elapsedDays": 2.2,
+        "remainDays": 41.6,
         "totalDays": 43.8
       },
       "hasSchedule": true,
@@ -193,11 +99,11 @@
       "start": "2026-12-14T12:00:00+08:00",
       "end": "2026-12-30T23:59:59+08:00",
       "status": "进行中",
-      "remain": "剩15天2时",
-      "progress": 8.6,
+      "remain": "剩14天7时",
+      "progress": 13.3,
       "days": {
-        "elapsedDays": 1.4,
-        "remainDays": 15.1,
+        "elapsedDays": 2.2,
+        "remainDays": 14.3,
         "totalDays": 16.5
       },
       "hasSchedule": true,
@@ -216,11 +122,11 @@
       "start": "2026-12-14T12:00:00+08:00",
       "end": "2027-01-25T03:59:59+08:00",
       "status": "进行中",
-      "remain": "剩40天6时",
-      "progress": 3.4,
+      "remain": "剩39天11时",
+      "progress": 5.3,
       "days": {
-        "elapsedDays": 1.4,
-        "remainDays": 40.3,
+        "elapsedDays": 2.2,
+        "remainDays": 39.5,
         "totalDays": 41.7
       },
       "hasSchedule": true,
@@ -239,11 +145,11 @@
       "start": "2026-12-14T12:00:00+08:00",
       "end": "2027-01-27T07:00:00+08:00",
       "status": "进行中",
-      "remain": "剩42天9时",
-      "progress": 3.2,
+      "remain": "剩41天14时",
+      "progress": 5.0,
       "days": {
-        "elapsedDays": 1.4,
-        "remainDays": 42.4,
+        "elapsedDays": 2.2,
+        "remainDays": 41.6,
         "totalDays": 43.8
       },
       "hasSchedule": true,
@@ -262,11 +168,11 @@
       "start": "2026-12-14T12:00:00+08:00",
       "end": "2027-01-27T07:00:00+08:00",
       "status": "进行中",
-      "remain": "剩42天9时",
-      "progress": 3.2,
+      "remain": "剩41天14时",
+      "progress": 5.0,
       "days": {
-        "elapsedDays": 1.4,
-        "remainDays": 42.4,
+        "elapsedDays": 2.2,
+        "remainDays": 41.6,
         "totalDays": 43.8
       },
       "hasSchedule": true,
@@ -285,11 +191,11 @@
       "start": "2026-12-14T12:00:00+08:00",
       "end": "2027-01-27T07:00:00+08:00",
       "status": "进行中",
-      "remain": "剩42天9时",
-      "progress": 3.2,
+      "remain": "剩41天14时",
+      "progress": 5.0,
       "days": {
-        "elapsedDays": 1.4,
-        "remainDays": 42.4,
+        "elapsedDays": 2.2,
+        "remainDays": 41.6,
         "totalDays": 43.8
       },
       "hasSchedule": true,
@@ -308,11 +214,11 @@
       "start": "2026-12-14T12:00:00+08:00",
       "end": "2027-01-25T03:59:59+08:00",
       "status": "进行中",
-      "remain": "剩40天6时",
-      "progress": 3.4,
+      "remain": "剩39天11时",
+      "progress": 5.3,
       "days": {
-        "elapsedDays": 1.4,
-        "remainDays": 40.3,
+        "elapsedDays": 2.2,
+        "remainDays": 39.5,
         "totalDays": 41.7
       },
       "hasSchedule": true,
@@ -331,11 +237,11 @@
       "start": "2026-12-14T12:00:00+08:00",
       "end": "2027-01-25T03:59:59+08:00",
       "status": "进行中",
-      "remain": "剩40天6时",
-      "progress": 3.4,
+      "remain": "剩39天11时",
+      "progress": 5.3,
       "days": {
-        "elapsedDays": 1.4,
-        "remainDays": 40.3,
+        "elapsedDays": 2.2,
+        "remainDays": 39.5,
         "totalDays": 41.7
       },
       "hasSchedule": true,
@@ -346,6 +252,29 @@
       "summary": "「奇域秘藏·巧阵角弈」"
     },
     {
+      "id": "22044",
+      "title": "「详寻殊异之理」活动：差异校对挑战",
+      "header": "「「详寻殊异之理」」",
+      "banner": "./covers/genshin-22044-642c743f.jpg",
+      "link": "https://ys.mihoyo.com/",
+      "start": "2026-12-16T12:00:00+08:00",
+      "end": "2026-12-28T03:59:59+08:00",
+      "status": "进行中",
+      "remain": "剩11天11时",
+      "progress": 1.6,
+      "days": {
+        "elapsedDays": 0.2,
+        "remainDays": 11.5,
+        "totalDays": 11.7
+      },
+      "hasSchedule": true,
+      "kind": "live",
+      "fuzzy": false,
+      "category": "combat",
+      "allRanges": [],
+      "summary": "「详寻殊异之理」"
+    },
+    {
       "id": "22037",
       "title": "「极夜初晓时」祈愿：「霜冕昭苏·安娜丝塔夏(冰)」概率UP！",
       "header": "「「极夜初晓时」祈愿」",
@@ -354,11 +283,11 @@
       "start": "2026-12-14T12:00:00+08:00",
       "end": "2027-01-05T17:59:00+08:00",
       "status": "进行中",
-      "remain": "剩20天20时",
-      "progress": 6.4,
+      "remain": "剩20天1时",
+      "progress": 9.8,
       "days": {
-        "elapsedDays": 1.4,
-        "remainDays": 20.8,
+        "elapsedDays": 2.2,
+        "remainDays": 20.1,
         "totalDays": 22.2
       },
       "hasSchedule": true,
@@ -377,11 +306,11 @@
       "start": "2026-12-14T12:00:00+08:00",
       "end": "2027-01-05T17:59:00+08:00",
       "status": "进行中",
-      "remain": "剩20天20时",
-      "progress": 6.4,
+      "remain": "剩20天1时",
+      "progress": 9.8,
       "days": {
-        "elapsedDays": 1.4,
-        "remainDays": 20.8,
+        "elapsedDays": 2.2,
+        "remainDays": 20.1,
         "totalDays": 22.2
       },
       "hasSchedule": true,
@@ -400,11 +329,11 @@
       "start": "2026-12-14T12:00:00+08:00",
       "end": "2027-01-05T17:59:00+08:00",
       "status": "进行中",
-      "remain": "剩20天20时",
-      "progress": 6.4,
+      "remain": "剩20天1时",
+      "progress": 9.8,
       "days": {
-        "elapsedDays": 1.4,
-        "remainDays": 20.8,
+        "elapsedDays": 2.2,
+        "remainDays": 20.1,
         "totalDays": 22.2
       },
       "hasSchedule": true,
@@ -415,27 +344,50 @@
       "summary": "「神铸赋形」祈愿"
     },
     {
-      "id": "22070",
-      "title": "「长夜」网页活动开启，预约新版本并收集七国「长夜剪影」，集齐可获120原石！",
-      "header": "「「长夜」——《原神》网页活动上线！」",
-      "banner": "./covers/genshin-22070-906e599b.jpg",
+      "id": "22088",
+      "title": "「千星创作赛·汇星季」活动正式开启！",
+      "header": "「「千星创作赛·汇星季」活动正式开启！」",
+      "banner": "./covers/genshin-22088-6ecd2559.png",
       "link": "https://ys.mihoyo.com/",
-      "start": "2026-12-04T12:00:00+08:00",
-      "end": "2026-12-15T23:59:59+08:00",
+      "start": "2026-12-16T10:00:00+08:00",
+      "end": "2027-01-18T11:59:00+08:00",
       "status": "进行中",
-      "remain": "剩2小时",
-      "progress": 99.3,
+      "remain": "剩32天19时",
+      "progress": 0.8,
       "days": {
-        "elapsedDays": 11.4,
-        "remainDays": 0.1,
-        "totalDays": 11.5
+        "elapsedDays": 0.3,
+        "remainDays": 32.8,
+        "totalDays": 33.1
       },
       "hasSchedule": true,
       "kind": "live",
       "fuzzy": false,
-      "category": "web",
+      "category": "event",
       "allRanges": [],
-      "summary": "「长夜」——《原神》网页活动上线！"
+      "summary": "「千星创作赛·汇星季」活动正式开启！"
+    },
+    {
+      "id": "22081",
+      "title": "7.3版本「她所眷爱的世界」创作者激励计划现已开启",
+      "header": "「7.3版本「她所眷爱的世界」创作者激励计划现已开启」",
+      "banner": "./covers/genshin-22081-2abb53c3.png",
+      "link": "https://ys.mihoyo.com/",
+      "start": "2026-12-16T11:00:00+08:00",
+      "end": "2027-01-25T23:59:59+08:00",
+      "status": "进行中",
+      "remain": "剩40天7时",
+      "progress": 0.6,
+      "days": {
+        "elapsedDays": 0.2,
+        "remainDays": 40.3,
+        "totalDays": 40.5
+      },
+      "hasSchedule": true,
+      "kind": "live",
+      "fuzzy": false,
+      "category": "event",
+      "allRanges": [],
+      "summary": "7.3版本「她所眷爱的世界」创作者激励计划现已开启"
     }
   ]
 }
