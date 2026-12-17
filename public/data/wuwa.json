@@ -1,7 +1,7 @@
 {
   "game": "鸣潮",
   "pending": false,
-  "fetchedAt": "2026-12-17T13:52:37.279295+08:00",
+  "fetchedAt": "2026-12-17T21:04:43.704632+08:00",
   "count": 3,
   "events": [
     {
@@ -13,11 +13,11 @@
       "start": "2026-12-03T10:00:00+08:00",
       "end": "2026-12-21T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩3天14时",
-      "progress": 79.8,
+      "remain": "剩3天6时",
+      "progress": 81.5,
       "days": {
-        "elapsedDays": 14.2,
-        "remainDays": 3.6,
+        "elapsedDays": 14.5,
+        "remainDays": 3.3,
         "totalDays": 17.7
       },
       "hasSchedule": true,
@@ -36,11 +36,11 @@
       "start": "2026-11-12T04:00:00+08:00",
       "end": "2026-12-21T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩3天14时",
-      "progress": 90.8,
+      "remain": "剩3天6时",
+      "progress": 91.6,
       "days": {
-        "elapsedDays": 35.4,
-        "remainDays": 3.6,
+        "elapsedDays": 35.7,
+        "remainDays": 3.3,
         "totalDays": 39.0
       },
       "hasSchedule": true,
@@ -59,11 +59,11 @@
       "start": "2026-11-12T04:00:00+08:00",
       "end": "2026-12-21T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩3天14时",
-      "progress": 90.8,
+      "remain": "剩3天6时",
+      "progress": 91.6,
       "days": {
-        "elapsedDays": 35.4,
-        "remainDays": 3.6,
+        "elapsedDays": 35.7,
+        "remainDays": 3.3,
         "totalDays": 39.0
       },
       "hasSchedule": true,
