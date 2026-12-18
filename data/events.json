@@ -1,9 +1,9 @@
 {
   "game": "明日方舟",
   "source": "https://ak-webview.hypergryph.com/api/game/bulletinList?target=Android",
-  "fetchedAt": "2026-12-18T20:45:25.491719+08:00",
+  "fetchedAt": "2026-12-19T05:59:05.003791+08:00",
   "timezone": "Asia/Shanghai",
-  "count": 6,
+  "count": 5,
   "notes": [
     "2927 跳过：星星不愿入睡 历程报告",
     "7574 解析寻访「现实之上六百米」时段",
@@ -66,11 +66,11 @@
       "start": "2026-12-02T12:00:00+08:00",
       "end": "2026-12-23T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩4天7时",
-      "progress": 79.2,
+      "remain": "剩3天21时",
+      "progress": 81.0,
       "days": {
-        "elapsedDays": 16.4,
-        "remainDays": 4.3,
+        "elapsedDays": 16.7,
+        "remainDays": 3.9,
         "totalDays": 20.7
       },
       "hasSchedule": true,
@@ -101,11 +101,11 @@
       "start": "2026-12-10T16:00:00+08:00",
       "end": "2026-12-24T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩5天7时",
-      "progress": 60.7,
+      "remain": "剩4天21时",
+      "progress": 63.6,
       "days": {
-        "elapsedDays": 8.2,
-        "remainDays": 5.3,
+        "elapsedDays": 8.6,
+        "remainDays": 4.9,
         "totalDays": 13.5
       },
       "hasSchedule": true,
@@ -149,11 +149,11 @@
       "start": "2026-12-16T04:00:00+08:00",
       "end": "2026-12-30T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩11天7时",
-      "progress": 19.3,
+      "remain": "剩10天21时",
+      "progress": 22.0,
       "days": {
-        "elapsedDays": 2.7,
-        "remainDays": 11.3,
+        "elapsedDays": 3.1,
+        "remainDays": 10.9,
         "totalDays": 14.0
       },
       "hasSchedule": true,
@@ -184,11 +184,11 @@
       "start": "2026-12-16T16:00:00+08:00",
       "end": "2026-12-30T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩11天7时",
-      "progress": 16.3,
+      "remain": "剩10天21时",
+      "progress": 19.1,
       "days": {
-        "elapsedDays": 2.2,
-        "remainDays": 11.3,
+        "elapsedDays": 2.6,
+        "remainDays": 10.9,
         "totalDays": 13.5
       },
       "hasSchedule": true,
@@ -220,11 +220,11 @@
       "start": "2026-12-17T16:00:00+08:00",
       "end": "2026-12-31T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩12天7时",
-      "progress": 8.9,
+      "remain": "剩11天21时",
+      "progress": 11.7,
       "days": {
-        "elapsedDays": 1.2,
-        "remainDays": 12.3,
+        "elapsedDays": 1.6,
+        "remainDays": 11.9,
         "totalDays": 13.5
       },
       "hasSchedule": true,
@@ -233,34 +233,6 @@
       "playable": false,
       "category": "gacha",
       "fuzzy": true
-    },
-    {
-      "id": "6765",
-      "title": "12月17日 闪断更新公告",
-      "header": "12月17日18:00闪断更新公告",
-      "type": "活动",
-      "banner": "./covers/6765.png",
-      "link": "https://ak.hypergryph.com/",
-      "updatedAt": "2026-12-17T15:14:15+08:00",
-      "primaryLabel": null,
-      "allRanges": [],
-      "summary": "",
-      "textPreview": "感谢您对《明日方舟》的关注与支持。《明日方舟》计划将于 2026年12月17日18:00 ~ 18:10 期间进行服务器闪断更新。届时将造成玩家强制掉线，无法登录等问题。为确保您的游戏内账号数据正常，请在本次闪断更新时提前结束关卡。本次更新给各位玩家带来的不便，敬请谅解！\n \n 闪断更新时间： \n 2026年12月17日18:00 ~ 18:10 期间\n \n 更新内容： \n ◆修复SideStory「未许之地」活动关卡中，特定情况下“可浮空区块”上浮或下沉时，区块上的干员会异常消失的问题\n ◆修复SideStory「未许之地」活动关卡中，敌人【热气球】、【强力热气球】受到的灼燃损伤爆发效果异常的问题\n \n \n 闪断补偿： 合成玉*200\n 补偿范围： 2026年12月17日18:00更新前所有注册并创建角色的玩家\n \n *本次维护不排除延迟开启的可能，如若延迟则请关注官方发布的具体开服时间*\n \n 【明日方舟】运营组\n 2026年12月17日",
-      "start": null,
-      "end": null,
-      "status": "进行中",
-      "remain": "时间未知",
-      "progress": 0.0,
-      "days": {
-        "elapsedDays": 0,
-        "remainDays": 0,
-        "totalDays": 0
-      },
-      "hasSchedule": false,
-      "kind": "live",
-      "bannerRemote": "https://web.hycdn.cn/announce/images/20190501/d7d37158f351f6ed75323418564c6782.png",
-      "playable": true,
-      "category": "combat"
     }
   ]
 }
