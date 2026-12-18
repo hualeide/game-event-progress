@@ -1,42 +1,12 @@
 {
   "game": "少女前线2：追放",
   "source": "https://gf2-web-preregister-api.sunborngame.com/website/news_list",
-  "fetchedAt": "2026-12-18T13:28:44.614130+08:00",
+  "fetchedAt": "2026-12-18T20:51:14.769562+08:00",
   "timezone": "Asia/Shanghai",
   "pending": false,
-  "count": 4,
+  "count": 3,
   "notes": [],
   "events": [
-    {
-      "id": "2356",
-      "title": "【限时活动】「艾莫号放映机」网页活动现已开启！",
-      "header": "【限时活动】「艾莫号放映机」网页活动现已开启！",
-      "banner": "./covers/gfl2-2356-2def12cb.jpg",
-      "link": "https://gf2-cn.sunborngame.com/news/2356",
-      "start": "2026-12-15T12:30:00+08:00",
-      "end": "2026-12-29T12:30:00+08:00",
-      "status": "进行中",
-      "remain": "剩10天23时",
-      "progress": 21.7,
-      "days": {
-        "elapsedDays": 3.0,
-        "remainDays": 11.0,
-        "totalDays": 14.0
-      },
-      "hasSchedule": true,
-      "kind": "live",
-      "fuzzy": true,
-      "category": "web",
-      "allRanges": [
-        {
-          "label": "估时",
-          "start": "2026-12-15T12:30:00+08:00",
-          "end": "2026-12-29T12:30:00+08:00",
-          "raw": "Date+14d"
-        }
-      ],
-      "summary": "【限时活动】「艾莫号放映机」网页活动现已开启！"
-    },
     {
       "id": "2360",
       "title": "【限时活动】「巧思茶歇」现已开启！",
@@ -46,11 +16,11 @@
       "start": "2026-12-15T14:30:00+08:00",
       "end": "2026-12-29T14:30:00+08:00",
       "status": "进行中",
-      "remain": "剩11天1时",
-      "progress": 21.1,
+      "remain": "剩10天17时",
+      "progress": 23.3,
       "days": {
-        "elapsedDays": 3.0,
-        "remainDays": 11.0,
+        "elapsedDays": 3.3,
+        "remainDays": 10.7,
         "totalDays": 14.0
       },
       "hasSchedule": true,
@@ -76,11 +46,11 @@
       "start": "2026-12-15T10:00:00+08:00",
       "end": "2026-12-31T04:00:00+08:00",
       "status": "进行中",
-      "remain": "剩12天14时",
-      "progress": 20.0,
+      "remain": "剩12天7时",
+      "progress": 21.9,
       "days": {
-        "elapsedDays": 3.1,
-        "remainDays": 12.6,
+        "elapsedDays": 3.5,
+        "remainDays": 12.3,
         "totalDays": 15.8
       },
       "hasSchedule": true,
@@ -98,34 +68,34 @@
       "summary": "【天命终轨】官方社区周年特别奖励上新！"
     },
     {
-      "id": "2355",
-      "title": "【周年福利】三周年「天命终轨」福利活动一览",
-      "header": "【周年福利】三周年「天命终轨」福利活动一览",
-      "banner": "./covers/gfl2-2355-843e6c5b.jpg",
-      "link": "https://gf2-cn.sunborngame.com/news/2355",
-      "start": "2026-12-21T05:00:00+08:00",
-      "end": "2027-01-26T08:59:00+08:00",
+      "id": "2369",
+      "title": "【慢直播】「艾莫号“百万”撤离大作战」即将开启！",
+      "header": "【慢直播】「艾莫号“百万”撤离大作战」即将开启！",
+      "banner": "./covers/gfl2-2369-104cbb9d.jpg",
+      "link": "https://gf2-cn.sunborngame.com/news/2369",
+      "start": "2026-12-21T10:00:00+08:00",
+      "end": "2026-12-27T04:00:00+08:00",
       "status": "即将开始",
       "remain": "2天后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 38.8,
-        "totalDays": 36.2
+        "remainDays": 8.3,
+        "totalDays": 5.8
       },
       "hasSchedule": true,
       "kind": "preview",
       "fuzzy": false,
-      "category": "combat",
+      "category": "event",
       "allRanges": [
         {
-          "label": "活动时间",
-          "start": "2026-12-21T05:00:00+08:00",
-          "end": "2027-01-26T08:59:00+08:00",
-          "raw": "\n2026年12月21日 5:00~2027年1月26日 8:59"
+          "label": "✦直播时间",
+          "start": "2026-12-21T10:00:00+08:00",
+          "end": "2026-12-27T04:00:00+08:00",
+          "raw": "✦直播时间：12月21日~12月27日"
         }
       ],
-      "summary": "【周年福利】三周年「天命终轨」福利活动一览"
+      "summary": "【慢直播】「艾莫号“百万”撤离大作战」即将开启！"
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "game": "终末地",
   "source": "https://endfield.hypergryph.com/news",
-  "fetchedAt": "2026-12-17T05:04:09.088038+08:00",
+  "fetchedAt": "2026-12-18T20:45:38.335857+08:00",
   "timezone": "Asia/Shanghai",
-  "count": 18,
+  "count": 16,
   "notes": [
     "当前版本开启估：2026-11-25T12:00:00+08:00",
     "1157 跳过：「穿越甚大蘑境与你相逢」版本研发通讯",
@@ -22,11 +22,11 @@
       "start": "2026-11-25T12:00:00+08:00",
       "end": "2026-12-23T11:59:00+08:00",
       "status": "进行中",
-      "remain": "剩6天6时",
-      "progress": 77.5,
+      "remain": "剩4天15时",
+      "progress": 83.5,
       "days": {
-        "elapsedDays": 21.7,
-        "remainDays": 6.3,
+        "elapsedDays": 23.4,
+        "remainDays": 4.6,
         "totalDays": 28.0
       },
       "hasSchedule": true,
@@ -56,11 +56,11 @@
       "start": "2026-11-25T12:00:00+08:00",
       "end": "2026-12-19T12:00:00+08:00",
       "status": "进行中",
-      "remain": "剩2天6时",
-      "progress": 90.5,
+      "remain": "剩15小时",
+      "progress": 97.4,
       "days": {
-        "elapsedDays": 21.7,
-        "remainDays": 2.3,
+        "elapsedDays": 23.4,
+        "remainDays": 0.6,
         "totalDays": 24.0
       },
       "hasSchedule": true,
@@ -89,11 +89,11 @@
       "start": "2026-12-16T11:59:00+08:00",
       "end": "2026-12-30T11:59:00+08:00",
       "status": "进行中",
-      "remain": "剩13天6时",
-      "progress": 5.1,
+      "remain": "剩11天15时",
+      "progress": 16.9,
       "days": {
-        "elapsedDays": 0.7,
-        "remainDays": 13.3,
+        "elapsedDays": 2.4,
+        "remainDays": 11.6,
         "totalDays": 14.0
       },
       "hasSchedule": true,
@@ -121,11 +121,11 @@
       "start": "2026-12-16T12:00:00+08:00",
       "end": "2026-12-30T12:00:00+08:00",
       "status": "进行中",
-      "remain": "剩13天6时",
-      "progress": 5.1,
+      "remain": "剩11天15时",
+      "progress": 16.9,
       "days": {
-        "elapsedDays": 0.7,
-        "remainDays": 13.3,
+        "elapsedDays": 2.4,
+        "remainDays": 11.6,
         "totalDays": 14.0
       },
       "hasSchedule": true,
@@ -154,11 +154,11 @@
       "start": "2026-12-16T12:00:00+08:00",
       "end": "2026-12-30T12:00:00+08:00",
       "status": "进行中",
-      "remain": "剩13天6时",
-      "progress": 5.1,
+      "remain": "剩11天15时",
+      "progress": 16.9,
       "days": {
-        "elapsedDays": 0.7,
-        "remainDays": 13.3,
+        "elapsedDays": 2.4,
+        "remainDays": 11.6,
         "totalDays": 14.0
       },
       "hasSchedule": true,
@@ -178,39 +178,6 @@
       "updatedAt": "2026-12-15T18:30:00+08:00"
     },
     {
-      "id": "5979-gacha-飘行申领",
-      "title": "「飘行申领」",
-      "header": "「飘行申领」",
-      "banner": "./covers/ef-gacha-5979-2f27ef37ab-286d6f91.jpg",
-      "link": "https://endfield.hypergryph.com/news/5979",
-      "start": "2026-11-25T12:00:00+08:00",
-      "end": "2026-12-16T11:59:00+08:00",
-      "status": "已结束",
-      "remain": "已结束",
-      "progress": 100.0,
-      "days": {
-        "elapsedDays": 21.0,
-        "remainDays": 0.0,
-        "totalDays": 21.0
-      },
-      "hasSchedule": true,
-      "kind": "done",
-      "fuzzy": true,
-      "category": "gacha",
-      "allRanges": [
-        {
-          "label": "卡池 · 飘行申领",
-          "start": "2026-11-25T12:00:00+08:00",
-          "end": "2026-12-16T11:59:00+08:00",
-          "raw": "「穿越甚大蘑境与你相逢」版本更新后 - 2026/12/16 11:59",
-          "fuzzy": false,
-          "category": "gacha"
-        }
-      ],
-      "summary": "飘行申领 · 「飘行申领」重构申领1中，概率提升的6星武器为【使命必达（施术单元）】，全部可能出现的6星武器包括：使命必达（施术单元）/骑士精神（施术单元）/遗忘（施术单元）/楔子（手铳）/热熔切割器（单手剑）/白 · 奖励：【使命必达（施术单元）】",
-      "body": "· 开放时间：「穿越甚大蘑境与你相逢」版本更新后 - 2026/12/16 11:59（服务器时间）\n · 申领说明：「飘行申领」重构申领1中，概率提升的6星武器为【使命必达（施术单元）】，全部可能出现的6星武器包括：使命必达（施术单元）/骑士精神（施术单元）/遗忘（施术单元）/楔子（手铳）/热熔切割器（单手剑）/白夜新星（单手剑）/典范（双手剑）。\n \n 5.「绯红瑰宝」重构寻访1"
-    },
-    {
       "id": "5979-combat-丰碑揭示暴虐",
       "title": "「丰碑揭示·暴虐」",
       "header": "「丰碑揭示·暴虐」",
@@ -219,11 +186,11 @@
       "start": "2026-12-02T12:00:00+08:00",
       "end": "2026-12-23T04:00:00+08:00",
       "status": "进行中",
-      "remain": "剩5天22时",
-      "progress": 71.2,
+      "remain": "剩4天7时",
+      "progress": 79.2,
       "days": {
-        "elapsedDays": 14.7,
-        "remainDays": 6.0,
+        "elapsedDays": 16.4,
+        "remainDays": 4.3,
         "totalDays": 20.7
       },
       "hasSchedule": true,
@@ -251,11 +218,11 @@
       "start": "2026-12-27T12:00:00+08:00",
       "end": "2027-01-10T12:00:00+08:00",
       "status": "即将开始",
-      "remain": "10天后",
+      "remain": "8天后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 24.3,
+        "remainDays": 22.6,
         "totalDays": 14.0
       },
       "hasSchedule": true,
@@ -284,11 +251,11 @@
       "start": "2026-11-25T12:00:00+08:00",
       "end": "2026-12-23T11:59:00+08:00",
       "status": "进行中",
-      "remain": "剩6天6时",
-      "progress": 77.5,
+      "remain": "剩4天15时",
+      "progress": 83.5,
       "days": {
-        "elapsedDays": 21.7,
-        "remainDays": 6.3,
+        "elapsedDays": 23.4,
+        "remainDays": 4.6,
         "totalDays": 28.0
       },
       "hasSchedule": true,
@@ -317,11 +284,11 @@
       "start": "2026-11-25T12:00:00+08:00",
       "end": "2026-12-23T12:00:00+08:00",
       "status": "进行中",
-      "remain": "剩6天6时",
-      "progress": 77.5,
+      "remain": "剩4天15时",
+      "progress": 83.5,
       "days": {
-        "elapsedDays": 21.7,
-        "remainDays": 6.3,
+        "elapsedDays": 23.4,
+        "remainDays": 4.6,
         "totalDays": 28.0
       },
       "hasSchedule": true,
@@ -350,11 +317,11 @@
       "start": "2026-11-25T12:00:00+08:00",
       "end": "2026-12-23T12:00:00+08:00",
       "status": "进行中",
-      "remain": "剩6天6时",
-      "progress": 77.5,
+      "remain": "剩4天15时",
+      "progress": 83.5,
       "days": {
-        "elapsedDays": 21.7,
-        "remainDays": 6.3,
+        "elapsedDays": 23.4,
+        "remainDays": 4.6,
         "totalDays": 28.0
       },
       "hasSchedule": true,
@@ -376,22 +343,6 @@
           "end": "2026-12-19T12:00:00+08:00",
           "raw": "「穿越甚大蘑境与你相逢」版本更新后开启，于3次「特许寻访」后结束（从「锻砧、行囊与蜜糖」起计算）",
           "fuzzy": true,
-          "category": "gacha"
-        },
-        {
-          "label": "卡池 · 致每一个飘游之愿",
-          "start": "2026-11-25T12:00:00+08:00",
-          "end": "2026-12-16T11:59:00+08:00",
-          "raw": "「穿越甚大蘑境与你相逢」版本更新后 - 2026/12/16 11:59",
-          "fuzzy": false,
-          "category": "gacha"
-        },
-        {
-          "label": "卡池 · 飘行申领",
-          "start": "2026-11-25T12:00:00+08:00",
-          "end": "2026-12-16T11:59:00+08:00",
-          "raw": "「穿越甚大蘑境与你相逢」版本更新后 - 2026/12/16 11:59",
-          "fuzzy": false,
           "category": "gacha"
         },
         {
@@ -456,6 +407,22 @@
           "raw": "开放时间：2026/12/16 12:00 - 版本更新维护前",
           "fuzzy": true,
           "category": "event"
+        },
+        {
+          "label": "活动 · 分拣吧！管礼员",
+          "start": "2026-12-23T12:00:00+08:00",
+          "end": "2027-01-06T12:00:00+08:00",
+          "raw": "开放时间：2026/12/23 12:00 - 版本更新维护前",
+          "fuzzy": true,
+          "category": "event"
+        },
+        {
+          "label": "活动 · 警觉赛季",
+          "start": "2026-12-16T12:00:00+08:00",
+          "end": "2026-12-30T12:00:00+08:00",
+          "raw": "开放时间：2026/12/16 12:00 - 版本更新维护前",
+          "fuzzy": true,
+          "category": "event"
         }
       ],
       "summary": "终于……终于……一切的相逢在穿越“蘑境”之后。亲爱的管理员：欢迎来到全新版本「穿越甚大蘑境与你相逢」！▼//更新维护及补偿说明■ 更新维护时间2026/11/25 06:00 - 2026/11/25",
@@ -471,11 +438,11 @@
       "start": "2026-12-16T12:00:00+08:00",
       "end": "2026-12-30T12:00:00+08:00",
       "status": "进行中",
-      "remain": "剩13天6时",
-      "progress": 5.1,
+      "remain": "剩11天15时",
+      "progress": 16.9,
       "days": {
-        "elapsedDays": 0.7,
-        "remainDays": 13.3,
+        "elapsedDays": 2.4,
+        "remainDays": 11.6,
         "totalDays": 14.0
       },
       "hasSchedule": true,
@@ -504,11 +471,11 @@
       "start": "2026-12-16T12:00:00+08:00",
       "end": "2026-12-30T12:00:00+08:00",
       "status": "进行中",
-      "remain": "剩13天6时",
-      "progress": 5.1,
+      "remain": "剩11天15时",
+      "progress": 16.9,
       "days": {
-        "elapsedDays": 0.7,
-        "remainDays": 13.3,
+        "elapsedDays": 2.4,
+        "remainDays": 11.6,
         "totalDays": 14.0
       },
       "hasSchedule": true,
@@ -537,11 +504,11 @@
       "start": "2026-12-16T12:00:00+08:00",
       "end": "2026-12-30T12:00:00+08:00",
       "status": "进行中",
-      "remain": "剩13天6时",
-      "progress": 5.1,
+      "remain": "剩11天15时",
+      "progress": 16.9,
       "days": {
-        "elapsedDays": 0.7,
-        "remainDays": 13.3,
+        "elapsedDays": 2.4,
+        "remainDays": 11.6,
         "totalDays": 14.0
       },
       "hasSchedule": true,
@@ -565,16 +532,16 @@
       "id": "5979-event-警觉赛季",
       "title": "「警觉赛季」",
       "header": "「警觉赛季」",
-      "banner": "./covers/ef-event-5979-233c078baa-7f973a48.jpg",
+      "banner": "./covers/ef-event-5979-233c078baa-15d4f334.jpg",
       "link": "https://endfield.hypergryph.com/news/5979",
       "start": "2026-12-16T12:00:00+08:00",
       "end": "2026-12-30T12:00:00+08:00",
       "status": "进行中",
-      "remain": "剩13天6时",
-      "progress": 5.1,
+      "remain": "剩11天15时",
+      "progress": 16.9,
       "days": {
-        "elapsedDays": 0.7,
-        "remainDays": 13.3,
+        "elapsedDays": 2.4,
+        "remainDays": 11.6,
         "totalDays": 14.0
       },
       "hasSchedule": true,
@@ -603,11 +570,11 @@
       "start": "2026-12-23T12:00:00+08:00",
       "end": "2027-01-06T12:00:00+08:00",
       "status": "即将开始",
-      "remain": "6天后",
+      "remain": "4天后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 20.3,
+        "remainDays": 18.6,
         "totalDays": 14.0
       },
       "hasSchedule": true,
@@ -636,11 +603,11 @@
       "start": "2026-12-31T04:00:00+08:00",
       "end": "2027-01-07T04:00:00+08:00",
       "status": "即将开始",
-      "remain": "13天后",
+      "remain": "12天后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 21.0,
+        "remainDays": 19.3,
         "totalDays": 7.0
       },
       "hasSchedule": true,
@@ -665,39 +632,6 @@
       ],
       "summary": "理智补给 · 活动期间，每日完成指定任务即可领取理智补给奖励【理智消耗许可】及【应急理智加强剂】。 · 奖励：【理智消耗许可】、【应急理智加强剂】",
       "body": "· 活动时间：\n 2026/12/09 04:00 - 2026/12/16 04:00（服务器时间）\n 2026/12/31 04:00 - 2027/01/07 04:00（服务器时间）\n · 活动说明：活动期间，每日完成指定任务即可领取理智补给奖励【理智消耗许可】及【应急理智加强剂】。\n \n 6.「方兴！竞技大会！」挑战活动"
-    },
-    {
-      "id": "5979-event-游离赛季",
-      "title": "「游离赛季」",
-      "header": "「游离赛季」",
-      "banner": "./covers/ef-event-5979-6770828948-15d4f334.jpg",
-      "link": "https://endfield.hypergryph.com/news/5979",
-      "start": "2026-11-25T12:00:00+08:00",
-      "end": "2026-12-16T11:59:00+08:00",
-      "status": "已结束",
-      "remain": "已结束",
-      "progress": 100.0,
-      "days": {
-        "elapsedDays": 21.0,
-        "remainDays": 0.0,
-        "totalDays": 21.0
-      },
-      "hasSchedule": true,
-      "kind": "done",
-      "fuzzy": true,
-      "category": "event",
-      "allRanges": [
-        {
-          "label": "活动 · 游离赛季",
-          "start": "2026-11-25T12:00:00+08:00",
-          "end": "2026-12-16T11:59:00+08:00",
-          "raw": "「穿越甚大蘑境与你相逢」版本更新后 - 2026/12/16 11:59",
-          "fuzzy": false,
-          "category": "event"
-        }
-      ],
-      "summary": "游离赛季 · 奖励：【嵌晶玉】",
-      "body": "· 赛季更新：「穿越甚大蘑境与你相逢」版本更新后 - 2026/12/16 11:59（服务器时间）\n · 更新说明：全新赛季「游离赛季」开放，该赛季分为3个轮换周期，每个轮换周期包含3个关卡。「游离赛季」新增3个关卡，完成所有新增关卡的普通难度即可领取【嵌晶玉】×300等奖励。\n ○「警觉赛季」"
     }
   ]
 }
