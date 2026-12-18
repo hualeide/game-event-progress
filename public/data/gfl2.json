@@ -1,7 +1,7 @@
 {
   "game": "少女前线2：追放",
   "source": "https://gf2-web-preregister-api.sunborngame.com/website/news_list",
-  "fetchedAt": "2026-12-18T06:05:05.395926+08:00",
+  "fetchedAt": "2026-12-18T13:28:44.614130+08:00",
   "timezone": "Asia/Shanghai",
   "pending": false,
   "count": 4,
@@ -16,11 +16,11 @@
       "start": "2026-12-15T12:30:00+08:00",
       "end": "2026-12-29T12:30:00+08:00",
       "status": "进行中",
-      "remain": "剩11天6时",
-      "progress": 19.5,
+      "remain": "剩10天23时",
+      "progress": 21.7,
       "days": {
-        "elapsedDays": 2.7,
-        "remainDays": 11.3,
+        "elapsedDays": 3.0,
+        "remainDays": 11.0,
         "totalDays": 14.0
       },
       "hasSchedule": true,
@@ -46,11 +46,11 @@
       "start": "2026-12-15T14:30:00+08:00",
       "end": "2026-12-29T14:30:00+08:00",
       "status": "进行中",
-      "remain": "剩11天8时",
-      "progress": 18.9,
+      "remain": "剩11天1时",
+      "progress": 21.1,
       "days": {
-        "elapsedDays": 2.6,
-        "remainDays": 11.4,
+        "elapsedDays": 3.0,
+        "remainDays": 11.0,
         "totalDays": 14.0
       },
       "hasSchedule": true,
@@ -76,11 +76,11 @@
       "start": "2026-12-15T10:00:00+08:00",
       "end": "2026-12-31T04:00:00+08:00",
       "status": "进行中",
-      "remain": "剩12天21时",
-      "progress": 18.0,
+      "remain": "剩12天14时",
+      "progress": 20.0,
       "days": {
-        "elapsedDays": 2.8,
-        "remainDays": 12.9,
+        "elapsedDays": 3.1,
+        "remainDays": 12.6,
         "totalDays": 15.8
       },
       "hasSchedule": true,
@@ -110,7 +110,7 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 39.1,
+        "remainDays": 38.8,
         "totalDays": 36.2
       },
       "hasSchedule": true,
