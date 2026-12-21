@@ -1,9 +1,9 @@
 {
   "game": "崩坏：星穹铁道",
   "source": "https://hkrpg-api.mihoyo.com/common/hkrpg_cn/announcement/api/getAnnList + https://api.ennead.cc/mihoyo/starrail/calendar",
-  "fetchedAt": "2026-12-21T05:37:15.967704+08:00",
+  "fetchedAt": "2026-12-21T13:41:15.741710+08:00",
   "timezone": "Asia/Shanghai",
-  "count": 16,
+  "count": 18,
   "notes": [
     "跳过 「星间游梦记」主题绘画征集活动已开启！",
     "跳过 4.7版本「此刻，将群星付之一笑」版本更新说明",
@@ -26,11 +26,11 @@
       "start": "2026-11-09T13:00:00+08:00",
       "end": "2026-12-23T06:00:00+08:00",
       "status": "进行中",
-      "remain": "剩2天",
-      "progress": 95.4,
+      "remain": "剩1天16时",
+      "progress": 96.2,
       "days": {
-        "elapsedDays": 41.7,
-        "remainDays": 2.0,
+        "elapsedDays": 42.0,
+        "remainDays": 1.7,
         "totalDays": 43.7
       },
       "hasSchedule": true,
@@ -49,11 +49,11 @@
       "start": "2026-11-09T13:15:00+08:00",
       "end": "2026-12-23T06:00:00+08:00",
       "status": "进行中",
-      "remain": "剩2天",
-      "progress": 95.4,
+      "remain": "剩1天16时",
+      "progress": 96.2,
       "days": {
-        "elapsedDays": 41.7,
-        "remainDays": 2.0,
+        "elapsedDays": 42.0,
+        "remainDays": 1.7,
         "totalDays": 43.7
       },
       "hasSchedule": true,
@@ -72,11 +72,11 @@
       "start": "2026-11-09T13:30:00+08:00",
       "end": "2026-12-23T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩1天22时",
-      "progress": 95.6,
+      "remain": "剩1天14时",
+      "progress": 96.3,
       "days": {
-        "elapsedDays": 41.7,
-        "remainDays": 1.9,
+        "elapsedDays": 42.0,
+        "remainDays": 1.6,
         "totalDays": 43.6
       },
       "hasSchedule": true,
@@ -95,11 +95,11 @@
       "start": "2026-12-10T12:00:00+08:00",
       "end": "2026-12-23T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩1天22时",
-      "progress": 84.7,
+      "remain": "剩1天14时",
+      "progress": 87.4,
       "days": {
-        "elapsedDays": 10.7,
-        "remainDays": 1.9,
+        "elapsedDays": 11.1,
+        "remainDays": 1.6,
         "totalDays": 12.7
       },
       "hasSchedule": true,
@@ -110,6 +110,52 @@
       "summary": "「异器盈界」活动说明"
     },
     {
+      "id": "1495",
+      "title": "「来自胶卷的旅客」任务说明",
+      "header": "「「来自胶卷的旅客」任务说明」",
+      "banner": "./covers/starrail-1495-19010219.png",
+      "link": "https://sr.mihoyo.com/",
+      "start": "2026-12-21T11:00:00+08:00",
+      "end": "2027-02-01T06:00:00+08:00",
+      "status": "进行中",
+      "remain": "剩41天16时",
+      "progress": 0.3,
+      "days": {
+        "elapsedDays": 0.1,
+        "remainDays": 41.7,
+        "totalDays": 41.8
+      },
+      "hasSchedule": true,
+      "kind": "live",
+      "fuzzy": false,
+      "category": "combat",
+      "allRanges": [],
+      "summary": "「来自胶卷的旅客」任务说明"
+    },
+    {
+      "id": "1514",
+      "title": "「列车贪吃派对（测试版）」：边打牌边自由聊天！",
+      "header": "「「列车贪吃派对（测试版）」试验玩法说明」",
+      "banner": "./covers/starrail-1514-a06022c9.jpg",
+      "link": "https://sr.mihoyo.com/",
+      "start": "2026-12-21T12:00:00+08:00",
+      "end": "2027-02-01T05:59:00+08:00",
+      "status": "进行中",
+      "remain": "剩41天16时",
+      "progress": 0.2,
+      "days": {
+        "elapsedDays": 0.1,
+        "remainDays": 41.7,
+        "totalDays": 41.7
+      },
+      "hasSchedule": true,
+      "kind": "live",
+      "fuzzy": false,
+      "category": "combat",
+      "allRanges": [],
+      "summary": "「列车贪吃派对（测试版）」试验玩法说明"
+    },
+    {
       "id": "sr-banner-105",
       "title": "跃迁·Aeon ★ Aha / Asta",
       "header": "跃迁·Aeon ★ Aha / Asta",
@@ -118,11 +164,11 @@
       "start": "2026-11-11T10:00:00+08:00",
       "end": "2026-12-22T22:00:00+08:00",
       "status": "进行中",
-      "remain": "剩1天16时",
-      "progress": 95.9,
+      "remain": "剩1天8时",
+      "progress": 96.8,
       "days": {
-        "elapsedDays": 39.8,
-        "remainDays": 1.7,
+        "elapsedDays": 40.2,
+        "remainDays": 1.3,
         "totalDays": 41.5
       },
       "hasSchedule": true,
@@ -141,11 +187,11 @@
       "start": "2026-11-11T10:00:00+08:00",
       "end": "2026-12-22T22:00:00+08:00",
       "status": "进行中",
-      "remain": "剩1天16时",
-      "progress": 95.9,
+      "remain": "剩1天8时",
+      "progress": 96.8,
       "days": {
-        "elapsedDays": 39.8,
-        "remainDays": 1.7,
+        "elapsedDays": 40.2,
+        "remainDays": 1.3,
         "totalDays": 41.5
       },
       "hasSchedule": true,
@@ -164,11 +210,11 @@
       "start": "2026-12-02T19:00:00+08:00",
       "end": "2026-12-22T22:00:00+08:00",
       "status": "进行中",
-      "remain": "剩1天16时",
-      "progress": 91.6,
+      "remain": "剩1天8时",
+      "progress": 93.3,
       "days": {
-        "elapsedDays": 18.4,
-        "remainDays": 1.7,
+        "elapsedDays": 18.8,
+        "remainDays": 1.3,
         "totalDays": 20.1
       },
       "hasSchedule": true,
@@ -187,11 +233,11 @@
       "start": "2026-12-02T19:00:00+08:00",
       "end": "2026-12-22T22:00:00+08:00",
       "status": "进行中",
-      "remain": "剩1天16时",
-      "progress": 91.6,
+      "remain": "剩1天8时",
+      "progress": 93.3,
       "days": {
-        "elapsedDays": 18.4,
-        "remainDays": 1.7,
+        "elapsedDays": 18.8,
+        "remainDays": 1.3,
         "totalDays": 20.1
       },
       "hasSchedule": true,
@@ -210,11 +256,11 @@
       "start": "2026-10-30T20:55:00+08:00",
       "end": "2026-12-23T06:00:00+08:00",
       "status": "进行中",
-      "remain": "剩2天",
-      "progress": 96.2,
+      "remain": "剩1天16时",
+      "progress": 96.9,
       "days": {
-        "elapsedDays": 51.4,
-        "remainDays": 2.0,
+        "elapsedDays": 51.7,
+        "remainDays": 1.7,
         "totalDays": 53.4
       },
       "hasSchedule": true,
@@ -233,11 +279,11 @@
       "start": "2026-12-19T13:00:00+08:00",
       "end": "2027-02-01T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩41天22时",
-      "progress": 3.9,
+      "remain": "剩41天14时",
+      "progress": 4.7,
       "days": {
-        "elapsedDays": 1.7,
-        "remainDays": 41.9,
+        "elapsedDays": 2.0,
+        "remainDays": 41.6,
         "totalDays": 43.6
       },
       "hasSchedule": true,
@@ -256,11 +302,11 @@
       "start": "2026-12-23T10:00:00+08:00",
       "end": "2027-02-01T03:59:00+08:00",
       "status": "即将开始",
-      "remain": "2天后",
+      "remain": "1天后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 41.9,
+        "remainDays": 41.6,
         "totalDays": 39.7
       },
       "hasSchedule": true,
@@ -279,11 +325,11 @@
       "start": "2026-12-23T10:00:00+08:00",
       "end": "2027-01-13T18:59:00+08:00",
       "status": "即将开始",
-      "remain": "2天后",
+      "remain": "1天后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 23.6,
+        "remainDays": 23.2,
         "totalDays": 21.4
       },
       "hasSchedule": true,
@@ -302,11 +348,11 @@
       "start": "2026-12-23T10:00:00+08:00",
       "end": "2027-01-13T18:59:00+08:00",
       "status": "即将开始",
-      "remain": "2天后",
+      "remain": "1天后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 23.6,
+        "remainDays": 23.2,
         "totalDays": 21.4
       },
       "hasSchedule": true,
@@ -325,11 +371,11 @@
       "start": "2026-12-23T10:00:00+08:00",
       "end": "2027-02-01T03:59:00+08:00",
       "status": "即将开始",
-      "remain": "2天后",
+      "remain": "1天后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 41.9,
+        "remainDays": 41.6,
         "totalDays": 39.7
       },
       "hasSchedule": true,
@@ -352,7 +398,7 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 41.9,
+        "remainDays": 41.6,
         "totalDays": 18.4
       },
       "hasSchedule": true,
@@ -375,7 +421,7 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 41.9,
+        "remainDays": 41.6,
         "totalDays": 18.4
       },
       "hasSchedule": true,
