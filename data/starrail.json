@@ -1,14 +1,12 @@
 {
   "game": "崩坏：星穹铁道",
   "source": "https://hkrpg-api.mihoyo.com/common/hkrpg_cn/announcement/api/getAnnList + https://api.ennead.cc/mihoyo/starrail/calendar",
-  "fetchedAt": "2026-12-22T22:00:22.780649+08:00",
+  "fetchedAt": "2026-12-23T07:06:39.677821+08:00",
   "timezone": "Asia/Shanghai",
-  "count": 14,
+  "count": 9,
   "notes": [
-    "跳过 4.8版本更新维护预告",
+    "跳过 4.8版本「来自胶卷的旅客」版本更新说明",
     "跳过 「星间游梦记」主题绘画征集活动已开启！",
-    "跳过 4.7版本「此刻，将群星付之一笑」版本更新说明",
-    "跳过 4.7版本游戏优化及已知问题说明",
     "跳过 跃迁记录统计上线！前往小程序，查看专属跃迁档案",
     "常驻跳过 Fate[UBW] 联动跃迁说明",
     "跳过 「有奖问卷」完成问卷可获得50星琼~",
@@ -19,98 +17,6 @@
   ],
   "events": [
     {
-      "id": "1449",
-      "title": "「此刻，将群星付之一笑」任务说明",
-      "header": "「「此刻，将群星付之一笑」任务说明」",
-      "banner": "./covers/starrail-1449-5b4c114d.png",
-      "link": "https://sr.mihoyo.com/",
-      "start": "2026-11-09T13:00:00+08:00",
-      "end": "2026-12-23T06:00:00+08:00",
-      "status": "进行中",
-      "remain": "剩7小时",
-      "progress": 99.2,
-      "days": {
-        "elapsedDays": 43.4,
-        "remainDays": 0.3,
-        "totalDays": 43.7
-      },
-      "hasSchedule": true,
-      "kind": "live",
-      "fuzzy": false,
-      "category": "combat",
-      "allRanges": [],
-      "summary": "「此刻，将群星付之一笑」任务说明"
-    },
-    {
-      "id": "1450",
-      "title": "4.7版本新增关卡",
-      "header": "「4.7版本新增关卡」",
-      "banner": "./covers/starrail-1450-086a0eb9.png",
-      "link": "https://sr.mihoyo.com/",
-      "start": "2026-11-09T13:15:00+08:00",
-      "end": "2026-12-23T06:00:00+08:00",
-      "status": "进行中",
-      "remain": "剩7小时",
-      "progress": 99.2,
-      "days": {
-        "elapsedDays": 43.4,
-        "remainDays": 0.3,
-        "totalDays": 43.7
-      },
-      "hasSchedule": true,
-      "kind": "live",
-      "fuzzy": false,
-      "category": "combat",
-      "allRanges": [],
-      "summary": "4.7版本新增关卡"
-    },
-    {
-      "id": "1451",
-      "title": "「奇库寻遗」：参与活动获取+15五星遗器！",
-      "header": "「「奇库寻遗」活动说明」",
-      "banner": "./covers/starrail-1451-343056a0.png",
-      "link": "https://sr.mihoyo.com/",
-      "start": "2026-11-09T13:30:00+08:00",
-      "end": "2026-12-23T03:59:00+08:00",
-      "status": "进行中",
-      "remain": "剩5小时",
-      "progress": 99.4,
-      "days": {
-        "elapsedDays": 43.4,
-        "remainDays": 0.2,
-        "totalDays": 43.6
-      },
-      "hasSchedule": true,
-      "kind": "live",
-      "fuzzy": false,
-      "category": "combat",
-      "allRanges": [],
-      "summary": "「奇库寻遗」活动说明"
-    },
-    {
-      "id": "1454",
-      "title": "「异器盈界」活动：隧洞遗器限时双倍掉落",
-      "header": "「「异器盈界」活动说明」",
-      "banner": "./covers/starrail-1454-b5a1447a.png",
-      "link": "https://sr.mihoyo.com/",
-      "start": "2026-12-10T12:00:00+08:00",
-      "end": "2026-12-23T03:59:00+08:00",
-      "status": "进行中",
-      "remain": "剩5小时",
-      "progress": 98.0,
-      "days": {
-        "elapsedDays": 12.4,
-        "remainDays": 0.2,
-        "totalDays": 12.7
-      },
-      "hasSchedule": true,
-      "kind": "live",
-      "fuzzy": false,
-      "category": "combat",
-      "allRanges": [],
-      "summary": "「异器盈界」活动说明"
-    },
-    {
       "id": "1495",
       "title": "「来自胶卷的旅客」任务说明",
       "header": "「「来自胶卷的旅客」任务说明」",
@@ -119,11 +25,11 @@
       "start": "2026-12-21T11:00:00+08:00",
       "end": "2027-02-01T06:00:00+08:00",
       "status": "进行中",
-      "remain": "剩40天7时",
-      "progress": 3.5,
+      "remain": "剩39天22时",
+      "progress": 4.4,
       "days": {
-        "elapsedDays": 1.5,
-        "remainDays": 40.3,
+        "elapsedDays": 1.8,
+        "remainDays": 40.0,
         "totalDays": 41.8
       },
       "hasSchedule": true,
@@ -142,11 +48,11 @@
       "start": "2026-12-21T12:00:00+08:00",
       "end": "2027-02-01T05:59:00+08:00",
       "status": "进行中",
-      "remain": "剩40天7时",
-      "progress": 3.4,
+      "remain": "剩39天22时",
+      "progress": 4.3,
       "days": {
-        "elapsedDays": 1.4,
-        "remainDays": 40.3,
+        "elapsedDays": 1.8,
+        "remainDays": 40.0,
         "totalDays": 41.7
       },
       "hasSchedule": true,
@@ -157,29 +63,6 @@
       "summary": "「列车贪吃派对（测试版）」试验玩法说明"
     },
     {
-      "id": "1455",
-      "title": "4.7版本商店上新",
-      "header": "「4.7版本商店上新」",
-      "banner": "./covers/starrail-1455-77afcd9f.png",
-      "link": "https://sr.mihoyo.com/",
-      "start": "2026-10-30T20:55:00+08:00",
-      "end": "2026-12-23T06:00:00+08:00",
-      "status": "进行中",
-      "remain": "剩7小时",
-      "progress": 99.4,
-      "days": {
-        "elapsedDays": 53.0,
-        "remainDays": 0.3,
-        "totalDays": 53.4
-      },
-      "hasSchedule": true,
-      "kind": "live",
-      "fuzzy": false,
-      "category": "event",
-      "allRanges": [],
-      "summary": "4.7版本商店上新"
-    },
-    {
       "id": "1520",
       "title": "4.8版本「无名勋礼」更新",
       "header": "「「无名勋礼」更新说明」",
@@ -188,11 +71,11 @@
       "start": "2026-12-19T13:00:00+08:00",
       "end": "2027-02-01T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩40天5时",
-      "progress": 7.7,
+      "remain": "剩39天20时",
+      "progress": 8.6,
       "days": {
-        "elapsedDays": 3.4,
-        "remainDays": 40.2,
+        "elapsedDays": 3.8,
+        "remainDays": 39.9,
         "totalDays": 43.6
       },
       "hasSchedule": true,
@@ -211,11 +94,11 @@
       "start": "2026-12-23T10:00:00+08:00",
       "end": "2027-02-01T03:59:00+08:00",
       "status": "即将开始",
-      "remain": "11小时后",
+      "remain": "2小时后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 40.2,
+        "remainDays": 39.9,
         "totalDays": 39.7
       },
       "hasSchedule": true,
@@ -234,11 +117,11 @@
       "start": "2026-12-23T10:00:00+08:00",
       "end": "2027-01-13T18:59:00+08:00",
       "status": "即将开始",
-      "remain": "11小时后",
+      "remain": "2小时后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 21.9,
+        "remainDays": 21.5,
         "totalDays": 21.4
       },
       "hasSchedule": true,
@@ -257,11 +140,11 @@
       "start": "2026-12-23T10:00:00+08:00",
       "end": "2027-01-13T18:59:00+08:00",
       "status": "即将开始",
-      "remain": "11小时后",
+      "remain": "2小时后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 21.9,
+        "remainDays": 21.5,
         "totalDays": 21.4
       },
       "hasSchedule": true,
@@ -280,11 +163,11 @@
       "start": "2026-12-23T10:00:00+08:00",
       "end": "2027-02-01T03:59:00+08:00",
       "status": "即将开始",
-      "remain": "11小时后",
+      "remain": "2小时后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 40.2,
+        "remainDays": 39.9,
         "totalDays": 39.7
       },
       "hasSchedule": true,
@@ -307,7 +190,7 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 40.2,
+        "remainDays": 39.9,
         "totalDays": 18.4
       },
       "hasSchedule": true,
@@ -330,7 +213,7 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 40.2,
+        "remainDays": 39.9,
         "totalDays": 18.4
       },
       "hasSchedule": true,
