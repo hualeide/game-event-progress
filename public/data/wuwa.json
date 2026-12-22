@@ -1,9 +1,125 @@
 {
   "game": "鸣潮",
   "pending": false,
-  "fetchedAt": "2026-12-21T23:21:27.006374+08:00",
-  "count": 0,
-  "events": [],
+  "fetchedAt": "2026-12-22T22:00:31.095300+08:00",
+  "count": 5,
+  "events": [
+    {
+      "id": "wuwa-6045-战域交锋",
+      "title": "战域交锋",
+      "header": "战域交锋·战斗活动",
+      "banner": "./covers/wuwa-6045-5dc8690223-2118c861.jpg",
+      "link": "https://wutheringwaves.kurogames.com/zh/main/news/detail/6045",
+      "start": "2027-01-14T10:00:00+08:00",
+      "end": "2027-02-01T03:59:00+08:00",
+      "status": "即将开始",
+      "remain": "22天后",
+      "progress": 0.0,
+      "days": {
+        "elapsedDays": 0.0,
+        "remainDays": 40.2,
+        "totalDays": 17.7
+      },
+      "hasSchedule": true,
+      "kind": "preview",
+      "fuzzy": false,
+      "category": "combat",
+      "allRanges": [],
+      "summary": ""
+    },
+    {
+      "id": "wuwa-6045-沉溺猩红夜色",
+      "title": "沉溺猩红夜色",
+      "header": "沉溺猩红夜色·唤取",
+      "banner": "./covers/wuwa-6045-238bee9d58-f8090b92.jpg",
+      "link": "https://wutheringwaves.kurogames.com/zh/main/news/detail/6045",
+      "start": "2026-12-22T04:00:00+08:00",
+      "end": "2027-02-01T03:59:00+08:00",
+      "status": "进行中",
+      "remain": "剩40天5时",
+      "progress": 1.8,
+      "days": {
+        "elapsedDays": 0.8,
+        "remainDays": 40.2,
+        "totalDays": 41.0
+      },
+      "hasSchedule": true,
+      "kind": "live",
+      "fuzzy": true,
+      "category": "gacha",
+      "allRanges": [],
+      "summary": ""
+    },
+    {
+      "id": "wuwa-6045-沙与泪的晨曲",
+      "title": "沙与泪的晨曲",
+      "header": "沙与泪的晨曲·唤取",
+      "banner": "./covers/wuwa-6045-1f2fcffcf4-99411747.jpg",
+      "link": "https://wutheringwaves.kurogames.com/zh/main/news/detail/6045",
+      "start": "2026-12-22T04:00:00+08:00",
+      "end": "2027-02-01T03:59:00+08:00",
+      "status": "进行中",
+      "remain": "剩40天5时",
+      "progress": 1.8,
+      "days": {
+        "elapsedDays": 0.8,
+        "remainDays": 40.2,
+        "totalDays": 41.0
+      },
+      "hasSchedule": true,
+      "kind": "live",
+      "fuzzy": true,
+      "category": "gacha",
+      "allRanges": [],
+      "summary": ""
+    },
+    {
+      "id": "wuwa-6045-魇欲",
+      "title": "魇欲",
+      "header": "魇欲·唤取",
+      "banner": "./covers/wuwa-6045-58d96dbd4d-f8090b92.jpg",
+      "link": "https://wutheringwaves.kurogames.com/zh/main/news/detail/6045",
+      "start": "2026-12-22T04:00:00+08:00",
+      "end": "2027-02-01T03:59:00+08:00",
+      "status": "进行中",
+      "remain": "剩40天5时",
+      "progress": 1.8,
+      "days": {
+        "elapsedDays": 0.8,
+        "remainDays": 40.2,
+        "totalDays": 41.0
+      },
+      "hasSchedule": true,
+      "kind": "live",
+      "fuzzy": true,
+      "category": "gacha",
+      "allRanges": [],
+      "summary": ""
+    },
+    {
+      "id": "wuwa-6045-喵呜",
+      "title": "喵呜",
+      "header": "喵呜·唤取",
+      "banner": "./covers/wuwa-6045-21e76542ff-99411747.jpg",
+      "link": "https://wutheringwaves.kurogames.com/zh/main/news/detail/6045",
+      "start": "2026-12-22T04:00:00+08:00",
+      "end": "2027-02-01T03:59:00+08:00",
+      "status": "进行中",
+      "remain": "剩40天5时",
+      "progress": 1.8,
+      "days": {
+        "elapsedDays": 0.8,
+        "remainDays": 40.2,
+        "totalDays": 41.0
+      },
+      "hasSchedule": true,
+      "kind": "live",
+      "fuzzy": true,
+      "category": "gacha",
+      "allRanges": [],
+      "summary": ""
+    }
+  ],
   "source": "https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/ArticleMenu.json",
   "notes": [
     "封面：独立公告 > Fandom 角色/武器图 > GameKee 系列图；不用版本总图凑数"
