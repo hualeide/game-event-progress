@@ -1,7 +1,7 @@
 {
   "game": "鸣潮",
   "pending": false,
-  "fetchedAt": "2026-12-23T21:49:18.023588+08:00",
+  "fetchedAt": "2026-12-24T14:04:58.278414+08:00",
   "count": 5,
   "events": [
     {
@@ -13,11 +13,11 @@
       "start": "2027-01-14T10:00:00+08:00",
       "end": "2027-02-01T03:59:00+08:00",
       "status": "即将开始",
-      "remain": "21天后",
+      "remain": "20天后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 39.3,
+        "remainDays": 38.6,
         "totalDays": 17.7
       },
       "hasSchedule": true,
@@ -31,16 +31,16 @@
       "id": "wuwa-6045-沉溺猩红夜色",
       "title": "沉溺猩红夜色",
       "header": "沉溺猩红夜色·唤取",
-      "banner": "./covers/wuwa-6045-238bee9d58-f8090b92.jpg",
+      "banner": "./covers/wuwa-6045-238bee9d58-47092d21.jpg",
       "link": "https://wutheringwaves.kurogames.com/zh/main/news/detail/6045",
       "start": "2026-12-22T04:00:00+08:00",
       "end": "2027-02-01T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩39天6时",
-      "progress": 4.3,
+      "remain": "剩38天13时",
+      "progress": 5.9,
       "days": {
-        "elapsedDays": 1.7,
-        "remainDays": 39.3,
+        "elapsedDays": 2.4,
+        "remainDays": 38.6,
         "totalDays": 41.0
       },
       "hasSchedule": true,
@@ -59,11 +59,11 @@
       "start": "2026-12-22T04:00:00+08:00",
       "end": "2027-02-01T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩39天6时",
-      "progress": 4.3,
+      "remain": "剩38天13时",
+      "progress": 5.9,
       "days": {
-        "elapsedDays": 1.7,
-        "remainDays": 39.3,
+        "elapsedDays": 2.4,
+        "remainDays": 38.6,
         "totalDays": 41.0
       },
       "hasSchedule": true,
@@ -77,16 +77,16 @@
       "id": "wuwa-6045-魇欲",
       "title": "魇欲",
       "header": "魇欲·唤取",
-      "banner": "./covers/wuwa-6045-58d96dbd4d-f8090b92.jpg",
+      "banner": "./covers/wuwa-6045-58d96dbd4d-47092d21.jpg",
       "link": "https://wutheringwaves.kurogames.com/zh/main/news/detail/6045",
       "start": "2026-12-22T04:00:00+08:00",
       "end": "2027-02-01T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩39天6时",
-      "progress": 4.3,
+      "remain": "剩38天13时",
+      "progress": 5.9,
       "days": {
-        "elapsedDays": 1.7,
-        "remainDays": 39.3,
+        "elapsedDays": 2.4,
+        "remainDays": 38.6,
         "totalDays": 41.0
       },
       "hasSchedule": true,
@@ -105,11 +105,11 @@
       "start": "2026-12-22T04:00:00+08:00",
       "end": "2027-02-01T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩39天6时",
-      "progress": 4.3,
+      "remain": "剩38天13时",
+      "progress": 5.9,
       "days": {
-        "elapsedDays": 1.7,
-        "remainDays": 39.3,
+        "elapsedDays": 2.4,
+        "remainDays": 38.6,
         "totalDays": 41.0
       },
       "hasSchedule": true,
