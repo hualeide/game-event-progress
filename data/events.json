@@ -1,12 +1,11 @@
 {
   "game": "明日方舟",
   "source": "https://ak-webview.hypergryph.com/api/game/bulletinList?target=Android",
-  "fetchedAt": "2026-12-25T21:46:36.279960+08:00",
+  "fetchedAt": "2026-12-26T06:55:10.987382+08:00",
   "timezone": "Asia/Shanghai",
   "count": 9,
   "notes": [
     "6752 跳过：卫戍协议：规程 玩法调研",
-    "6751 跳过：12月24日 闪断更新公告",
     "9100 跳过：《星愿入笺》 网页活动开启",
     "3345 跳过：忒斯特收藏 Part.1",
     "9117 跳过：忒斯特收藏 Part.2",
@@ -73,11 +72,11 @@
       "start": "2026-12-16T04:00:00+08:00",
       "end": "2026-12-30T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩4天6时",
-      "progress": 69.6,
+      "remain": "剩3天21时",
+      "progress": 72.3,
       "days": {
-        "elapsedDays": 9.7,
-        "remainDays": 4.3,
+        "elapsedDays": 10.1,
+        "remainDays": 3.9,
         "totalDays": 14.0
       },
       "hasSchedule": true,
@@ -108,11 +107,11 @@
       "start": "2026-12-16T16:00:00+08:00",
       "end": "2026-12-30T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩4天6时",
-      "progress": 68.5,
+      "remain": "剩3天21时",
+      "progress": 71.3,
       "days": {
-        "elapsedDays": 9.2,
-        "remainDays": 4.3,
+        "elapsedDays": 9.6,
+        "remainDays": 3.9,
         "totalDays": 13.5
       },
       "hasSchedule": true,
@@ -144,11 +143,11 @@
       "start": "2026-12-17T16:00:00+08:00",
       "end": "2026-12-31T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩5天6时",
-      "progress": 61.0,
+      "remain": "剩4天21时",
+      "progress": 63.9,
       "days": {
-        "elapsedDays": 8.2,
-        "remainDays": 5.3,
+        "elapsedDays": 8.6,
+        "remainDays": 4.9,
         "totalDays": 13.5
       },
       "hasSchedule": true,
@@ -184,9 +183,9 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0,
-        "remainDays": 6.8,
+        "remainDays": 6.4,
         "totalDays": 8.0,
-        "untilStartDays": 6.8
+        "untilStartDays": 6.4
       },
       "hasSchedule": true,
       "kind": "preview",
@@ -222,13 +221,13 @@
       "start": "2027-01-01T00:00:00+08:00",
       "end": "2027-01-15T03:59:00+08:00",
       "status": "即将开始",
-      "remain": "6天后",
+      "remain": "5天后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0,
-        "remainDays": 6.1,
+        "remainDays": 5.7,
         "totalDays": 14.2,
-        "untilStartDays": 6.1
+        "untilStartDays": 5.7
       },
       "hasSchedule": true,
       "kind": "preview",
@@ -258,13 +257,13 @@
       "start": "2027-01-01T00:00:00+08:00",
       "end": "2027-01-15T03:59:00+08:00",
       "status": "即将开始",
-      "remain": "6天后",
+      "remain": "5天后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0,
-        "remainDays": 6.1,
+        "remainDays": 5.7,
         "totalDays": 14.2,
-        "untilStartDays": 6.1
+        "untilStartDays": 5.7
       },
       "hasSchedule": true,
       "kind": "preview",
@@ -295,13 +294,13 @@
       "start": "2027-01-01T00:00:00+08:00",
       "end": "2027-01-15T03:59:00+08:00",
       "status": "即将开始",
-      "remain": "6天后",
+      "remain": "5天后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0,
-        "remainDays": 6.1,
+        "remainDays": 5.7,
         "totalDays": 14.2,
-        "untilStartDays": 6.1
+        "untilStartDays": 5.7
       },
       "hasSchedule": true,
       "kind": "preview",
@@ -336,9 +335,9 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0,
-        "remainDays": 16.8,
+        "remainDays": 16.4,
         "totalDays": 8.0,
-        "untilStartDays": 16.8
+        "untilStartDays": 16.4
       },
       "hasSchedule": true,
       "kind": "preview",
