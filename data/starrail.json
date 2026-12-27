@@ -1,7 +1,7 @@
 {
   "game": "崩坏：星穹铁道",
   "source": "https://hkrpg-api.mihoyo.com/common/hkrpg_cn/announcement/api/getAnnList + https://api.ennead.cc/mihoyo/starrail/calendar",
-  "fetchedAt": "2026-12-27T05:50:10.060607+08:00",
+  "fetchedAt": "2026-12-27T21:17:02.741545+08:00",
   "timezone": "Asia/Shanghai",
   "count": 11,
   "notes": [
@@ -27,11 +27,11 @@
       "start": "2026-12-21T11:00:00+08:00",
       "end": "2027-02-01T06:00:00+08:00",
       "status": "进行中",
-      "remain": "剩36天",
-      "progress": 13.8,
+      "remain": "剩35天8时",
+      "progress": 15.4,
       "days": {
-        "elapsedDays": 5.8,
-        "remainDays": 36.0,
+        "elapsedDays": 6.4,
+        "remainDays": 35.4,
         "totalDays": 41.8
       },
       "hasSchedule": true,
@@ -50,11 +50,11 @@
       "start": "2026-12-21T12:00:00+08:00",
       "end": "2027-02-01T05:59:00+08:00",
       "status": "进行中",
-      "remain": "剩36天",
-      "progress": 13.8,
+      "remain": "剩35天8时",
+      "progress": 15.3,
       "days": {
-        "elapsedDays": 5.7,
-        "remainDays": 36.0,
+        "elapsedDays": 6.4,
+        "remainDays": 35.4,
         "totalDays": 41.7
       },
       "hasSchedule": true,
@@ -73,11 +73,11 @@
       "start": "2026-12-23T12:00:00+08:00",
       "end": "2026-12-30T00:00:00+08:00",
       "status": "进行中",
-      "remain": "剩2天18时",
-      "progress": 57.6,
+      "remain": "剩2天2时",
+      "progress": 67.5,
       "days": {
-        "elapsedDays": 3.7,
-        "remainDays": 2.8,
+        "elapsedDays": 4.4,
+        "remainDays": 2.1,
         "totalDays": 6.5
       },
       "hasSchedule": true,
@@ -96,11 +96,11 @@
       "start": "2026-12-24T12:00:00+08:00",
       "end": "2026-12-31T12:00:00+08:00",
       "status": "进行中",
-      "remain": "剩4天6时",
-      "progress": 39.2,
+      "remain": "剩3天14时",
+      "progress": 48.4,
       "days": {
-        "elapsedDays": 2.7,
-        "remainDays": 4.3,
+        "elapsedDays": 3.4,
+        "remainDays": 3.6,
         "totalDays": 7.0
       },
       "hasSchedule": true,
@@ -119,11 +119,11 @@
       "start": "2026-12-23T10:00:00+08:00",
       "end": "2027-01-13T18:59:00+08:00",
       "status": "进行中",
-      "remain": "剩17天13时",
-      "progress": 17.9,
+      "remain": "剩16天21时",
+      "progress": 20.9,
       "days": {
-        "elapsedDays": 3.8,
-        "remainDays": 17.5,
+        "elapsedDays": 4.5,
+        "remainDays": 16.9,
         "totalDays": 21.4
       },
       "hasSchedule": true,
@@ -142,11 +142,11 @@
       "start": "2026-12-23T10:00:00+08:00",
       "end": "2027-02-01T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩35天22时",
-      "progress": 9.6,
+      "remain": "剩35天6时",
+      "progress": 11.2,
       "days": {
-        "elapsedDays": 3.8,
-        "remainDays": 35.9,
+        "elapsedDays": 4.5,
+        "remainDays": 35.3,
         "totalDays": 39.7
       },
       "hasSchedule": true,
@@ -165,11 +165,11 @@
       "start": "2026-12-23T10:00:00+08:00",
       "end": "2027-01-13T18:59:00+08:00",
       "status": "进行中",
-      "remain": "剩17天13时",
-      "progress": 17.9,
+      "remain": "剩16天21时",
+      "progress": 20.9,
       "days": {
-        "elapsedDays": 3.8,
-        "remainDays": 17.5,
+        "elapsedDays": 4.5,
+        "remainDays": 16.9,
         "totalDays": 21.4
       },
       "hasSchedule": true,
@@ -188,11 +188,11 @@
       "start": "2026-12-23T10:00:00+08:00",
       "end": "2027-02-01T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩35天22时",
-      "progress": 9.6,
+      "remain": "剩35天6时",
+      "progress": 11.2,
       "days": {
-        "elapsedDays": 3.8,
-        "remainDays": 35.9,
+        "elapsedDays": 4.5,
+        "remainDays": 35.3,
         "totalDays": 39.7
       },
       "hasSchedule": true,
@@ -211,11 +211,11 @@
       "start": "2026-12-19T13:00:00+08:00",
       "end": "2027-02-01T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩35天22时",
-      "progress": 17.7,
+      "remain": "剩35天6时",
+      "progress": 19.1,
       "days": {
-        "elapsedDays": 7.7,
-        "remainDays": 35.9,
+        "elapsedDays": 8.3,
+        "remainDays": 35.3,
         "totalDays": 43.6
       },
       "hasSchedule": true,
@@ -234,11 +234,11 @@
       "start": "2027-01-13T19:00:00+08:00",
       "end": "2027-02-01T03:59:00+08:00",
       "status": "即将开始",
-      "remain": "17天后",
+      "remain": "16天后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 35.9,
+        "remainDays": 35.3,
         "totalDays": 18.4
       },
       "hasSchedule": true,
@@ -257,11 +257,11 @@
       "start": "2027-01-13T19:00:00+08:00",
       "end": "2027-02-01T03:59:00+08:00",
       "status": "即将开始",
-      "remain": "17天后",
+      "remain": "16天后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 35.9,
+        "remainDays": 35.3,
         "totalDays": 18.4
       },
       "hasSchedule": true,
