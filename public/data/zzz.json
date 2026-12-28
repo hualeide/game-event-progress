@@ -1,9 +1,9 @@
 {
   "game": "绝区零",
   "source": "https://announcement-api.mihoyo.com/common/nap_cn/announcement/api/getAnnList",
-  "fetchedAt": "2026-12-28T06:16:35.654090+08:00",
+  "fetchedAt": "2026-12-28T14:33:12.020520+08:00",
   "timezone": "Asia/Shanghai",
-  "count": 12,
+  "count": 13,
   "notes": [
     "跳过 3.4版本「长日终尽」更新公告",
     "跳过 已知问题及游戏优化说明",
@@ -26,11 +26,11 @@
       "start": "2026-11-30T19:00:00+08:00",
       "end": "2027-01-13T05:59:59+08:00",
       "status": "进行中",
-      "remain": "剩15天23时",
-      "progress": 63.2,
+      "remain": "剩15天15时",
+      "progress": 64.0,
       "days": {
-        "elapsedDays": 27.5,
-        "remainDays": 16.0,
+        "elapsedDays": 27.8,
+        "remainDays": 15.6,
         "totalDays": 43.5
       },
       "hasSchedule": true,
@@ -49,11 +49,11 @@
       "start": "2026-12-01T16:10:00+08:00",
       "end": "2027-01-12T03:59:59+08:00",
       "status": "进行中",
-      "remain": "剩14天21时",
-      "progress": 64.1,
+      "remain": "剩14天13时",
+      "progress": 64.9,
       "days": {
-        "elapsedDays": 26.6,
-        "remainDays": 14.9,
+        "elapsedDays": 26.9,
+        "remainDays": 14.6,
         "totalDays": 41.5
       },
       "hasSchedule": true,
@@ -72,11 +72,11 @@
       "start": "2026-12-01T16:20:00+08:00",
       "end": "2027-01-11T03:59:59+08:00",
       "status": "进行中",
-      "remain": "剩13天21时",
-      "progress": 65.7,
+      "remain": "剩13天13时",
+      "progress": 66.5,
       "days": {
-        "elapsedDays": 26.6,
-        "remainDays": 13.9,
+        "elapsedDays": 26.9,
+        "remainDays": 13.6,
         "totalDays": 40.5
       },
       "hasSchedule": true,
@@ -95,11 +95,11 @@
       "start": "2026-12-01T16:40:00+08:00",
       "end": "2027-01-13T05:59:59+08:00",
       "status": "进行中",
-      "remain": "剩15天23时",
-      "progress": 62.4,
+      "remain": "剩15天15时",
+      "progress": 63.2,
       "days": {
-        "elapsedDays": 26.6,
-        "remainDays": 16.0,
+        "elapsedDays": 26.9,
+        "remainDays": 15.6,
         "totalDays": 42.6
       },
       "hasSchedule": true,
@@ -118,11 +118,11 @@
       "start": "2026-12-02T10:00:00+08:00",
       "end": "2027-01-13T05:59:59+08:00",
       "status": "进行中",
-      "remain": "剩15天23时",
-      "progress": 61.8,
+      "remain": "剩15天15时",
+      "progress": 62.6,
       "days": {
-        "elapsedDays": 25.8,
-        "remainDays": 16.0,
+        "elapsedDays": 26.2,
+        "remainDays": 15.6,
         "totalDays": 41.8
       },
       "hasSchedule": true,
@@ -141,11 +141,11 @@
       "start": "2026-12-07T12:00:00+08:00",
       "end": "2027-01-04T03:59:59+08:00",
       "status": "进行中",
-      "remain": "剩6天21时",
-      "progress": 75.0,
+      "remain": "剩6天13时",
+      "progress": 76.3,
       "days": {
-        "elapsedDays": 20.8,
-        "remainDays": 6.9,
+        "elapsedDays": 21.1,
+        "remainDays": 6.6,
         "totalDays": 27.7
       },
       "hasSchedule": true,
@@ -164,11 +164,11 @@
       "start": "2026-12-14T12:00:00+08:00",
       "end": "2027-01-04T03:59:59+08:00",
       "status": "进行中",
-      "remain": "剩6天21时",
-      "progress": 66.6,
+      "remain": "剩6天13时",
+      "progress": 68.3,
       "days": {
-        "elapsedDays": 13.8,
-        "remainDays": 6.9,
+        "elapsedDays": 14.1,
+        "remainDays": 6.6,
         "totalDays": 20.7
       },
       "hasSchedule": true,
@@ -187,11 +187,11 @@
       "start": "2026-12-21T12:00:00+08:00",
       "end": "2027-01-12T03:59:59+08:00",
       "status": "进行中",
-      "remain": "剩14天21时",
-      "progress": 31.2,
+      "remain": "剩14天13时",
+      "progress": 32.8,
       "days": {
-        "elapsedDays": 6.8,
-        "remainDays": 14.9,
+        "elapsedDays": 7.1,
+        "remainDays": 14.6,
         "totalDays": 21.7
       },
       "hasSchedule": true,
@@ -210,11 +210,11 @@
       "start": "2026-12-21T12:15:00+08:00",
       "end": "2027-01-12T03:59:59+08:00",
       "status": "进行中",
-      "remain": "剩14天21时",
-      "progress": 31.2,
+      "remain": "剩14天13时",
+      "progress": 32.8,
       "days": {
-        "elapsedDays": 6.8,
-        "remainDays": 14.9,
+        "elapsedDays": 7.1,
+        "remainDays": 14.6,
         "totalDays": 21.7
       },
       "hasSchedule": true,
@@ -233,11 +233,11 @@
       "start": "2026-12-21T12:30:00+08:00",
       "end": "2027-01-12T03:59:59+08:00",
       "status": "进行中",
-      "remain": "剩14天21时",
-      "progress": 31.1,
+      "remain": "剩14天13时",
+      "progress": 32.7,
       "days": {
-        "elapsedDays": 6.7,
-        "remainDays": 14.9,
+        "elapsedDays": 7.1,
+        "remainDays": 14.6,
         "totalDays": 21.6
       },
       "hasSchedule": true,
@@ -248,6 +248,29 @@
       "summary": "「满格音浪大作战」活动说明"
     },
     {
+      "id": "1396",
+      "title": "养成指南上新丨卡芙卡养成材料预告",
+      "header": "「卡芙卡养成材料预告」",
+      "banner": "./covers/zzz-1396-d72f7e87.jpg",
+      "link": "https://zzz.mihoyo.com/",
+      "start": "2026-12-26T10:00:00+08:00",
+      "end": "2026-12-31T23:59:59+08:00",
+      "status": "进行中",
+      "remain": "剩3天9时",
+      "progress": 39.2,
+      "days": {
+        "elapsedDays": 2.2,
+        "remainDays": 3.4,
+        "totalDays": 5.6
+      },
+      "hasSchedule": true,
+      "kind": "live",
+      "fuzzy": false,
+      "category": "combat",
+      "allRanges": [],
+      "summary": "卡芙卡养成材料预告"
+    },
+    {
       "id": "1357",
       "title": "「卓越搭档」上新说明",
       "header": "「「卓越搭档」上新说明」",
@@ -256,11 +279,11 @@
       "start": "2026-12-01T16:30:00+08:00",
       "end": "2027-01-13T05:59:59+08:00",
       "status": "进行中",
-      "remain": "剩15天23时",
-      "progress": 62.4,
+      "remain": "剩15天15时",
+      "progress": 63.2,
       "days": {
-        "elapsedDays": 26.6,
-        "remainDays": 16.0,
+        "elapsedDays": 26.9,
+        "remainDays": 15.6,
         "totalDays": 42.6
       },
       "hasSchedule": true,
@@ -279,11 +302,11 @@
       "start": "2026-12-02T00:00:00+08:00",
       "end": "2027-01-13T06:00:00+08:00",
       "status": "进行中",
-      "remain": "剩15天23时",
-      "progress": 62.2,
+      "remain": "剩15天15时",
+      "progress": 63.0,
       "days": {
-        "elapsedDays": 26.3,
-        "remainDays": 16.0,
+        "elapsedDays": 26.6,
+        "remainDays": 15.6,
         "totalDays": 42.2
       },
       "hasSchedule": true,
