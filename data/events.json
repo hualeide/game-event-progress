@@ -1,10 +1,11 @@
 {
   "game": "明日方舟",
   "source": "https://ak-webview.hypergryph.com/api/game/bulletinList?target=Android",
-  "fetchedAt": "2026-12-31T03:32:07.672891+08:00",
+  "fetchedAt": "2026-12-31T14:21:03.564290+08:00",
   "timezone": "Asia/Shanghai",
-  "count": 7,
+  "count": 8,
   "notes": [
+    "9109 解析寻访「千端之丝，万终之结」时段",
     "4825 跳过：元旦未成年人 游戏限时通知",
     "9100 跳过：《星愿入笺》 网页活动开启",
     "3345 跳过：忒斯特收藏 Part.1",
@@ -19,11 +20,11 @@
     "2087 跳过：生息演算 使用声明",
     "2037 跳过：个人信息保护 双清单查询指引",
     "7738 跳过：《明日方舟》 公平运营申明",
+    "1053 寻访「常驻标准寻访」用展示日估时",
     "5689 寻访「跨年欢庆·中坚」对齐正文活动时间",
     "5689 寻访「跨年欢庆·中坚」对齐长公告时段",
     "8202 寻访「跨年欢庆·同心」对齐正文活动时间",
-    "8202 寻访「跨年欢庆·同心」对齐长公告时段",
-    "0499 寻访「常驻标准寻访」用展示日估时"
+    "8202 寻访「跨年欢庆·同心」对齐长公告时段"
   ],
   "analysis": {
     "method": "官方游戏内公告 API + 正则抽取活动时间段",
@@ -36,42 +37,6 @@
     ]
   },
   "events": [
-    {
-      "id": "0499",
-      "title": "常驻标准寻访 限时出率上升",
-      "header": "「常驻标准寻访」限时寻访",
-      "type": "寻访",
-      "banner": "./covers/gacha-0499.jpg",
-      "link": "uniwebview://move?target=recruit&param1=DOUBLE_80_0_4",
-      "updatedAt": "2026-12-07T19:28:59+08:00",
-      "primaryLabel": "估时（纯图公告）",
-      "allRanges": [
-        {
-          "label": "估时（纯图公告）",
-          "start": "2026-12-17T16:00:00+08:00",
-          "end": "2026-12-31T03:59:00+08:00",
-          "raw": "displayTime=2026-12-17"
-        }
-      ],
-      "summary": "卡池「常驻标准寻访」",
-      "textPreview": "",
-      "start": "2026-12-17T16:00:00+08:00",
-      "end": "2026-12-31T03:59:00+08:00",
-      "status": "进行中",
-      "remain": "剩26分",
-      "progress": 99.9,
-      "days": {
-        "elapsedDays": 13.5,
-        "remainDays": 0.0,
-        "totalDays": 13.5
-      },
-      "hasSchedule": true,
-      "kind": "live",
-      "bannerRemote": "https://web.hycdn.cn/announce/images/20261207/2daf5baeb42362732159b8122f83f9e4.jpg",
-      "playable": false,
-      "category": "gacha",
-      "fuzzy": true
-    },
     {
       "id": "6764-f0",
       "title": "预告·再造霸迩萨",
@@ -98,14 +63,51 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0,
-        "remainDays": 1.5,
+        "remainDays": 1.1,
         "totalDays": 8.0,
-        "untilStartDays": 1.5
+        "untilStartDays": 1.1
       },
       "hasSchedule": true,
       "kind": "preview",
       "playable": true,
       "category": "combat",
+      "fuzzy": true
+    },
+    {
+      "id": "1053",
+      "title": "常驻标准寻访 限时出率上升",
+      "header": "「常驻标准寻访」限时寻访",
+      "type": "寻访",
+      "banner": "./covers/gacha-1053.png",
+      "link": "uniwebview://move?target=recruit&param1=DOUBLE_80_0_5",
+      "updatedAt": "2026-12-18T16:39:29+08:00",
+      "primaryLabel": "估时（纯图公告）",
+      "allRanges": [
+        {
+          "label": "估时（纯图公告）",
+          "start": "2026-12-31T16:00:00+08:00",
+          "end": "2027-01-14T03:59:00+08:00",
+          "raw": "displayTime=2026-12-31"
+        }
+      ],
+      "summary": "卡池「常驻标准寻访」",
+      "textPreview": "",
+      "start": "2026-12-31T16:00:00+08:00",
+      "end": "2027-01-14T03:59:00+08:00",
+      "status": "即将开始",
+      "remain": "1小时后",
+      "progress": 0.0,
+      "days": {
+        "elapsedDays": 0,
+        "remainDays": 0.1,
+        "totalDays": 13.5,
+        "untilStartDays": 0.1
+      },
+      "hasSchedule": true,
+      "kind": "preview",
+      "bannerRemote": "https://web.hycdn.cn/announce/images/20261218/7f95c30da8fb969e066d6b1cfb459694.png",
+      "playable": false,
+      "category": "gacha",
       "fuzzy": true
     },
     {
@@ -136,13 +138,13 @@
       "start": "2027-01-01T00:00:00+08:00",
       "end": "2027-01-15T03:59:00+08:00",
       "status": "即将开始",
-      "remain": "20小时后",
+      "remain": "9小时后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0,
-        "remainDays": 0.9,
+        "remainDays": 0.4,
         "totalDays": 14.2,
-        "untilStartDays": 0.9
+        "untilStartDays": 0.4
       },
       "hasSchedule": true,
       "kind": "preview",
@@ -172,13 +174,13 @@
       "start": "2027-01-01T00:00:00+08:00",
       "end": "2027-01-15T03:59:00+08:00",
       "status": "即将开始",
-      "remain": "20小时后",
+      "remain": "9小时后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0,
-        "remainDays": 0.9,
+        "remainDays": 0.4,
         "totalDays": 14.2,
-        "untilStartDays": 0.9
+        "untilStartDays": 0.4
       },
       "hasSchedule": true,
       "kind": "preview",
@@ -209,13 +211,13 @@
       "start": "2027-01-01T00:00:00+08:00",
       "end": "2027-01-15T03:59:00+08:00",
       "status": "即将开始",
-      "remain": "20小时后",
+      "remain": "9小时后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0,
-        "remainDays": 0.9,
+        "remainDays": 0.4,
         "totalDays": 14.2,
-        "untilStartDays": 0.9
+        "untilStartDays": 0.4
       },
       "hasSchedule": true,
       "kind": "preview",
@@ -250,15 +252,62 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0,
-        "remainDays": 11.5,
+        "remainDays": 11.1,
         "totalDays": 8.0,
-        "untilStartDays": 11.5
+        "untilStartDays": 11.1
       },
       "hasSchedule": true,
       "kind": "preview",
       "playable": true,
       "category": "combat",
       "fuzzy": true
+    },
+    {
+      "id": "9109",
+      "title": "【再造霸迩萨】 活动即将开启",
+      "header": "SideStory「再造霸迩萨」限时活动即将开启",
+      "type": "活动",
+      "banner": "./covers/9109.jpg",
+      "link": "https://ak.hypergryph.com/",
+      "updatedAt": "2026-12-29T17:37:19+08:00",
+      "primaryLabel": "活动时间",
+      "allRanges": [
+        {
+          "label": "活动时间",
+          "start": "2026-01-05T12:00:00+08:00",
+          "end": "2026-01-26T03:59:00+08:00",
+          "raw": " 活动时间： 01月05日 12:00 - 01月26日 03:59"
+        },
+        {
+          "label": "◆「绳结往事」开启时间",
+          "start": "2026-01-05T12:00:00+08:00",
+          "end": "2026-01-19T03:59:00+08:00",
+          "raw": " ◆「绳结往事」开启时间： 01月05日 12:00 - 01月19日 03:59"
+        },
+        {
+          "label": "◆「织补未来」开启时间",
+          "start": "2026-01-12T16:00:00+08:00",
+          "end": "2026-01-19T03:59:00+08:00",
+          "raw": " ◆「织补未来」开启时间： 01月12日 16:00 - 01月19日 03:59"
+        }
+      ],
+      "summary": "",
+      "textPreview": "一、全新SideStory「再造霸迩萨」，活动关卡开启 \n 活动时间： 01月05日 12:00 - 01月26日 03:59\n 解锁条件： 通关主线1-10\n 活动说明： 活动期间将开放「再造霸迩萨」活动关卡，玩家可通过活动关卡作战、完成相关活动任务以及活动商店获取相关活动奖励\n \n 活动关卡将进行分段式开启： \n ◆「绳结往事」开启时间： 01月05日 12:00 - 01月19日 03:59\n ◆「织补未来」开启时间： 01月12日 16:00 - 01月19日 03:59\n \n ◆本次活动开启时间存在提前或延迟的可能，详情请关注后续公告\n \n 【课后作业】 \n 活动说明： 活动期间，玩家可通过活动关卡作战完成【课后作业】中相关任务获取奖励\n 主要奖励： 活动干员 【★★★★★：语迹】 、 【巫妖的休息室】家具（部分） 、模组养成材料、「故障终端」等\n \n 【小方块商店】 \n 开放时间： 01月05日 12:00 - 01月26日 03:59\n 兑换说明： 活动期间，玩家可通过活动关卡作战及【课后作业】获取「故障终端」，消耗「故障终端」来交易【小方块商店】中物品\n 主要物品： 【语迹】信物 、 【巫妖的休息室】家具（部分） 、 寻访凭证 、时装 【斗争血脉系列 - 破冰 - 霜叶】 、模组养成材料、高级养成素材、龙门币、作战记录等\n \n ◆本次活动期间【情报处理室】将无法浏览当期活动剧情，活动结束后该活动剧情将收录至【情报处理室】中 \n \n 二、【千端之丝，万终之结】限时寻访开启 \n 活动时间： 01月05日 12:00 - 01月19日 03:59\n 活动说明： 活动期间【千端之丝，万终之结】限时寻访开启，该寻访中以下干员获得概率提升\n ★★★★★★：埃芒加德（占6★出率的50%） \n ★★★★★：埃塔 / 空构（占5★出率的50%） \n ★★★★：猛钳（占4★出率的20%） \n 注意： \n ◆本次活动【千端之丝，万终之结】寻访为【标准寻访】，如果连续150次没有获得该限时寻访中出率上升的六星干员，则下一次招募到的六星干员必定为该限时寻访中出率上升的六星干员\n \n 三、新干员登场，信赖获取提升 \n 新增干员： \n ★★★★★★：埃芒加德 \n ★★★★★：埃塔 \n ★★★★★：语迹 \n ★★★★：猛钳 \n 注意： \n ◆新增干员【语迹】仅在本次「再造霸迩萨」活动中获取。暂不加入【千端之丝，万终之结】及任何【标准寻访】、【中坚寻访】\n ◆新增干员【埃芒加德】、【埃塔】、【猛钳】除加入【千端之丝，万终之结】寻访外，将在01月14日04:00后加入并常驻其余【标准寻访】卡池\n ◆本次活动关卡内以上新增干员信赖获取提升\n \n 四、【时代】&【冰原信使】系列，新装限时上架 \n 活动时间： 01月05日 12:00 - 01月19日 03:59\n 活动说明： 活动期间以下干员新增时装将在时装商店上架并限时贩售：\n ◆【时代】系列 - 新芽 - 娜斯提 \n ◆【时代】系列 - 默然抗争 - 锏 \n ◆【冰原信使】系列 - 新雪速递 - 撷英调香师 \n \n 五、复刻时装限时上架，时装回顾展限时开启 \n 活动时间： 01月05日 12:00 - 01月19日 03:59\n 活动说明： 活动期间以下干员时装将在时装商店上架并限时贩售：\n ◆【寒武纪】系列 - 夜归人 - 烛煌 \n ◆【寒武纪】系列 - 耀目之蓝 - 隐德来希 \n \n ◆【时代】系列 - 博物 - 焰影苇草 \n ◆【时代】系列 - 留影 - 行箸 \n ◆【时代】系列 - 万顷阳光 - 万顷 \n ◆时装回顾展VI \n \n 注意： \n ◆时装回顾展使用合成玉参与，参与后可随机获得指定范围内的一件时装，每个玩家在活动期间可参与6次【时装回顾展VI】；已获得时装回顾展包含的全部时装时，参与时装回顾展",
+      "start": "2026-01-05T12:00:00+08:00",
+      "end": "2026-01-26T03:59:00+08:00",
+      "status": "已结束",
+      "remain": "已结束",
+      "progress": 100.0,
+      "days": {
+        "elapsedDays": 20.7,
+        "remainDays": 0,
+        "totalDays": 20.7
+      },
+      "hasSchedule": true,
+      "kind": "done",
+      "bannerRemote": "https://web.hycdn.cn/announce/images/20261229/caecb7a22e057ad58a71bb169094fe7b.jpg",
+      "playable": true,
+      "category": "combat"
     },
     {
       "id": "4830",
