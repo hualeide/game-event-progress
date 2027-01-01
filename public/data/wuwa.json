@@ -1,7 +1,7 @@
 {
   "game": "鸣潮",
   "pending": false,
-  "fetchedAt": "2027-01-01T14:56:58.145189+08:00",
+  "fetchedAt": "2027-01-02T03:52:51.180401+08:00",
   "count": 5,
   "events": [
     {
@@ -17,7 +17,7 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 30.5,
+        "remainDays": 30.0,
         "totalDays": 17.7
       },
       "hasSchedule": true,
@@ -36,11 +36,11 @@
       "start": "2026-12-22T04:00:00+08:00",
       "end": "2027-02-01T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩30天13时",
-      "progress": 25.5,
+      "remain": "剩30天",
+      "progress": 26.8,
       "days": {
-        "elapsedDays": 10.5,
-        "remainDays": 30.5,
+        "elapsedDays": 11.0,
+        "remainDays": 30.0,
         "totalDays": 41.0
       },
       "hasSchedule": true,
@@ -59,11 +59,11 @@
       "start": "2026-12-22T04:00:00+08:00",
       "end": "2027-02-01T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩30天13时",
-      "progress": 25.5,
+      "remain": "剩30天",
+      "progress": 26.8,
       "days": {
-        "elapsedDays": 10.5,
-        "remainDays": 30.5,
+        "elapsedDays": 11.0,
+        "remainDays": 30.0,
         "totalDays": 41.0
       },
       "hasSchedule": true,
@@ -82,11 +82,11 @@
       "start": "2026-12-22T04:00:00+08:00",
       "end": "2027-02-01T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩30天13时",
-      "progress": 25.5,
+      "remain": "剩30天",
+      "progress": 26.8,
       "days": {
-        "elapsedDays": 10.5,
-        "remainDays": 30.5,
+        "elapsedDays": 11.0,
+        "remainDays": 30.0,
         "totalDays": 41.0
       },
       "hasSchedule": true,
@@ -105,11 +105,11 @@
       "start": "2026-12-22T04:00:00+08:00",
       "end": "2027-02-01T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩30天13时",
-      "progress": 25.5,
+      "remain": "剩30天",
+      "progress": 26.8,
       "days": {
-        "elapsedDays": 10.5,
-        "remainDays": 30.5,
+        "elapsedDays": 11.0,
+        "remainDays": 30.0,
         "totalDays": 41.0
       },
       "hasSchedule": true,

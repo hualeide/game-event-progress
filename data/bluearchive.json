@@ -1,7 +1,7 @@
 {
   "game": "蔚蓝档案",
   "source": "https://bluearchive-cn.com/api/news/list",
-  "fetchedAt": "2027-01-01T14:54:46.798537+08:00",
+  "fetchedAt": "2027-01-02T03:52:15.285810+08:00",
   "timezone": "Asia/Shanghai",
   "count": 1,
   "notes": [
@@ -51,16 +51,16 @@
       "id": "2051",
       "title": "【预告】大决战：希罗尼穆斯 • 街区战",
       "header": "「大决战·希罗尼穆斯 • 街区战」",
-      "banner": "",
+      "banner": "./covers/ba-2051-71bcbeb5.png",
       "link": "https://bluearchive-cn.com/news/2051",
       "start": "2027-01-06T00:00:00+08:00",
       "end": "2027-01-16T13:59:00+08:00",
       "status": "即将开始",
-      "remain": "4天后",
+      "remain": "3天后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 15.0,
+        "remainDays": 14.4,
         "totalDays": 10.6
       },
       "hasSchedule": true,
