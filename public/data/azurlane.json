@@ -1,23 +1,23 @@
 {
   "game": "碧蓝航线",
   "pending": false,
-  "fetchedAt": "2027-01-01T03:52:10.911517+08:00",
+  "fetchedAt": "2027-01-01T14:57:06.598787+08:00",
   "count": 1,
   "events": [
     {
       "id": "al-世界巡游-1201",
       "title": "世界巡游",
       "header": "开启新一期·世界巡游",
-      "banner": "",
+      "banner": "./covers/al-388105d19f-2854d911.png",
       "link": "https://wiki.biligame.com/blhx/2026%E5%B9%B411%E6%9C%8824%E6%97%A510%3A00%E6%B8%AF%E5%8C%BA%E6%94%B9%E5%BB%BA",
       "start": "2026-12-01T00:00:00+08:00",
       "end": "2027-01-31T23:59:00+08:00",
       "status": "进行中",
-      "remain": "剩30天20时",
-      "progress": 50.3,
+      "remain": "剩30天9时",
+      "progress": 51.0,
       "days": {
-        "elapsedDays": 31.2,
-        "remainDays": 30.8,
+        "elapsedDays": 31.6,
+        "remainDays": 30.4,
         "totalDays": 62.0
       },
       "hasSchedule": true,
@@ -34,7 +34,6 @@
     "可能漏抓：含「自动步兵」的进行中活动",
     "可能漏抓：含「特别竞拍」的进行中活动",
     "可能漏抓：含「怪谈纪实」的进行中活动",
-    "可能漏抓：信标·META（长线挑战）",
-    "无配图：世界巡游"
+    "可能漏抓：信标·META（长线挑战）"
   ]
 }

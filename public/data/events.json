@@ -1,7 +1,7 @@
 {
   "game": "明日方舟",
   "source": "https://ak-webview.hypergryph.com/api/game/bulletinList?target=Android",
-  "fetchedAt": "2027-01-01T03:51:03.822595+08:00",
+  "fetchedAt": "2027-01-01T14:54:46.806346+08:00",
   "timezone": "Asia/Shanghai",
   "count": 8,
   "notes": [
@@ -60,11 +60,11 @@
       "start": "2026-12-31T16:00:00+08:00",
       "end": "2027-01-14T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩13天",
-      "progress": 3.7,
+      "remain": "剩12天13时",
+      "progress": 7.1,
       "days": {
-        "elapsedDays": 0.5,
-        "remainDays": 13.0,
+        "elapsedDays": 1.0,
+        "remainDays": 12.5,
         "totalDays": 13.5
       },
       "hasSchedule": true,
@@ -102,11 +102,11 @@
       "start": "2027-01-01T00:00:00+08:00",
       "end": "2027-01-15T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩14天",
-      "progress": 1.1,
+      "remain": "剩13天13时",
+      "progress": 4.4,
       "days": {
-        "elapsedDays": 0.2,
-        "remainDays": 14.0,
+        "elapsedDays": 0.6,
+        "remainDays": 13.5,
         "totalDays": 14.2
       },
       "hasSchedule": true,
@@ -137,11 +137,11 @@
       "start": "2027-01-01T00:00:00+08:00",
       "end": "2027-01-15T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩14天",
-      "progress": 1.1,
+      "remain": "剩13天13时",
+      "progress": 4.4,
       "days": {
-        "elapsedDays": 0.2,
-        "remainDays": 14.0,
+        "elapsedDays": 0.6,
+        "remainDays": 13.5,
         "totalDays": 14.2
       },
       "hasSchedule": true,
@@ -173,11 +173,11 @@
       "start": "2027-01-01T00:00:00+08:00",
       "end": "2027-01-15T03:59:00+08:00",
       "status": "进行中",
-      "remain": "剩14天",
-      "progress": 1.1,
+      "remain": "剩13天13时",
+      "progress": 4.4,
       "days": {
-        "elapsedDays": 0.2,
-        "remainDays": 14.0,
+        "elapsedDays": 0.6,
+        "remainDays": 13.5,
         "totalDays": 14.2
       },
       "hasSchedule": true,
@@ -209,13 +209,13 @@
       "start": "2027-01-01T16:00:00+08:00",
       "end": "2027-01-09T16:00:00+08:00",
       "status": "即将开始",
-      "remain": "12小时后",
+      "remain": "1小时后",
       "progress": 0.0,
       "days": {
         "elapsedDays": 0,
-        "remainDays": 0.5,
+        "remainDays": 0.0,
         "totalDays": 8.0,
-        "untilStartDays": 0.5
+        "untilStartDays": 0.0
       },
       "hasSchedule": true,
       "kind": "preview",
@@ -249,9 +249,9 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0,
-        "remainDays": 10.5,
+        "remainDays": 10.0,
         "totalDays": 8.0,
-        "untilStartDays": 10.5
+        "untilStartDays": 10.0
       },
       "hasSchedule": true,
       "kind": "preview",
