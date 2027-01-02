@@ -1,7 +1,7 @@
 {
   "game": "蔚蓝档案",
   "source": "https://bluearchive-cn.com/api/news/list",
-  "fetchedAt": "2027-01-02T03:52:15.285810+08:00",
+  "fetchedAt": "2027-01-02T14:14:27.354833+08:00",
   "timezone": "Asia/Shanghai",
   "count": 1,
   "notes": [
@@ -60,7 +60,7 @@
       "progress": 0.0,
       "days": {
         "elapsedDays": 0.0,
-        "remainDays": 14.4,
+        "remainDays": 14.0,
         "totalDays": 10.6
       },
       "hasSchedule": true,
